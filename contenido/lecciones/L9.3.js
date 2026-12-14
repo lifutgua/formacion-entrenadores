@@ -22,8 +22,8 @@ export default {
     {
       titulo: 'Un menor no se cede ni se vende',
       html: `<ul>
-          <li>Solo los clubes pueden tener derechos deportivos, y su valor nunca puede entregarse a otra persona (Ley 181 de 1995, art. 32). La Corte Constitucional dijo además que <b>no hay derechos deportivos sin un contrato de trabajo vigente</b> (Sentencia C-320 de 1997).</li>
-          <li>Un menor de 15 años no puede trabajar, salvo excepciones autorizadas por el inspector de trabajo (Ley 1098 de 2006, art. 35). Así que una “cesión de derechos deportivos” de un jugador aficionado de 13 años no tiene respaldo.</li>
+          <li>Un club solo tiene derechos deportivos sobre un jugador <b>mientras exista un contrato de trabajo vigente</b> con él, y los propios jugadores pueden ser titulares de sus derechos deportivos (Ley 181 de 1995, art. 32; Corte Constitucional, Sentencia C-320 de 1997). Un tercero, sea un “empresario”, un familiar o un directivo, no puede ser dueño de los derechos de un jugador.</li>
+          <li>Un menor de 15 años no puede trabajar, salvo excepciones autorizadas por el inspector de trabajo (Ley 1098 de 2006, art. 35). Así que un jugador aficionado de 13 años no tiene derechos deportivos que el club pueda ceder: una “cesión de derechos deportivos” no tiene respaldo.</li>
           <li>El jugador aficionado puede pedir su transferencia por escrito (Estatuto del Jugador, art. 11). La Corte ha protegido a jugadores frente a clubes que los retenían, y ha advertido que un jugador no puede tratarse como un simple activo (Sentencias T-498 de 1994 y T-740 de 2010).</li>
           <li>El entrenador tiene prohibido limitar la libertad de elección de los deportistas (Ley 2521 de 2025, art. 7).</li>
         </ul>
@@ -32,11 +32,12 @@ export default {
     {
       titulo: 'Empresarios y agentes',
       html: `<div class="cards">
-          <div><h4>Sin porcentajes</h4><p>Nadie distinto del jugador y los clubes puede tener participación en una transferencia futura (Reglamento sobre el Estatuto y la Transferencia de Jugadores de la FIFA, art. 18ter; Estatuto del Jugador, art. 15 bis).</p></div>
-          <div><h4>No antes de tiempo</h4><p>Un agente no puede acercarse a un menor ni a su familia hasta seis meses antes de la edad en que puede firmar su primer contrato profesional, y necesita autorización escrita de los padres (Reglamento de Agentes de Fútbol de la FIFA, art. 13).</p></div>
+          <div><h4>Sin porcentajes</h4><p>Nadie distinto del jugador y los clubes puede tener participación en una transferencia futura (Reglamento sobre el Estatuto y la Transferencia de Jugadores de la FIFA, edición de julio de 2025, art. 18ter; Estatuto del Jugador, art. 15 bis).</p></div>
+          <div><h4>No antes de tiempo</h4><p>Un agente no puede acercarse a un menor ni a su familia hasta seis meses antes de la edad en que puede firmar su primer contrato profesional, y necesita autorización escrita de los padres (Reglamento de Agentes de Fútbol de la FIFA, vigente desde enero de 2025, art. 13). La FIFA ha ajustado este reglamento varias veces: confirma con la liga las reglas vigentes.</p></div>
           <div><h4>Con licencia</h4><p>Los agentes deben tener licencia de la FIFA. La Federación ha pedido a los clubes aficionados no trabajar con agentes sin licencia (circular del 19 de mayo de 2026).</p></div>
         </div>
-        <p class="tip">Señales de alerta: piden dinero a la familia, prometen un club extranjero, piden firmar un porcentaje o exclusividad, o hablan con el jugador a espaldas de sus padres.</p>`
+        <p class="tip">Señales de alerta: piden dinero a la familia, prometen un club extranjero, piden firmar un porcentaje o exclusividad, o hablan con el jugador a espaldas de sus padres.</p>
+        <div class="oscuro"><h4>Si alguien quiere sacar a un jugador del país</h4><p>Un menor solo puede salir de Colombia con el permiso autenticado del padre o la madre que no viaja con él, o de ambos si viaja con otra persona, con destino, propósito y fechas (Ley 1098 de 2006, art. 110). Si un “empresario” ofrece llevarlo, pide plata o quiere que viaje sin su familia, no es solo una posible estafa: puede ser trata de personas, que es un delito (Código Penal, art. 188A). Avisa a la familia y denuncia ante el ICBF (141) o la Fiscalía (122). Es la ruta de protección de la lección L4.3.</p></div>`
     },
     {
       titulo: 'Pruebas, viajes y primer contrato',
@@ -60,13 +61,14 @@ export default {
     requeridos: ['responsable'],
     grupos: [
       { nombre: 'Antes', items: [
-        { t: 'Al inscribir, el club informa a las familias que nunca cobra, cede ni vende jugadores.', nota: 'Ponlo en el reglamento del club.' },
+        { t: 'Al inscribir, el club informa a las familias que nunca cobra, cede ni vende jugadores.', nota: 'Ponlo en los estatutos o el reglamento del club y en el formato de inscripción.' },
         { t: 'Los entrenadores saben que todo contacto de un ojeador o agente se remite al responsable.', nota: 'Nadie negocia por su cuenta.' }
       ] },
       { nombre: 'Cuando aparece alguien', items: [
         { t: 'Pedimos identificación, a quién representa y su licencia de agente, y lo verificamos con la liga o la Federación.', nota: 'Sin licencia, no se trabaja con él.' },
         { t: 'Informamos a los padres y nunca dejamos al jugador a solas con el ojeador.', nota: 'Lección L4.1.' },
-        { t: 'Advertimos a la familia que no pague nada ni firme porcentajes o exclusividades.', nota: 'Reglamento FIFA, art. 18ter.' }
+        { t: 'Advertimos a la familia que no pague nada ni firme porcentajes o exclusividades.', nota: 'Reglamento FIFA, art. 18ter.' },
+        { t: 'Si piden dinero, ofrecen viajes al exterior o buscan al jugador a espaldas de la familia, avisamos a la familia y activamos la ruta de protección.', nota: 'Lección L4.3: ICBF 141, Fiscalía 122.' }
       ] },
       { nombre: 'Si firma como profesional', items: [
         { t: 'Le pedimos al club contratante la indemnización por formación, consignada en la cuenta del club.', nota: 'Estatuto del Jugador, arts. 34 y 35.' },
@@ -84,7 +86,7 @@ export default {
       q: 'Un “empresario” le pide a la mamá de un jugador de 13 años que firme un contrato que le da el 20% de cualquier venta futura, y $1.500.000 para una prueba en Brasil. ¿Qué es correcto?',
       o: [
         ['Firmar, si el empresario muestra que ha llevado jugadores al exterior.', 0, 'El porcentaje está prohibido aunque sea un agente con experiencia (FIFA, art. 18ter).'],
-        ['No firmar ni pagar: nadie puede tener un porcentaje de transferencias futuras, un agente no puede acercarse a un menor de esa edad y a los 13 años no puede ir a prueba en el exterior.', 1, 'Correcto (FIFA, arts. 18ter y 19ter; Reglamento de Agentes, art. 13).'],
+        ['No firmar ni pagar: nadie puede tener un porcentaje de transferencias futuras, un agente no puede acercarse a un menor de esa edad y a los 13 años no puede ir a prueba en el exterior.', 1, 'Correcto (FIFA, arts. 18ter y 19ter; Reglamento de Agentes, art. 13). Y pedir plata a la familia para llevar a un menor al exterior es una señal de posible trata: activa la ruta de protección (lección L4.3).'],
         ['Firmar, pero negociar un porcentaje menor.', 0, 'El problema no es el porcentaje, sino que está prohibido.']
       ]
     },
@@ -92,7 +94,7 @@ export default {
       q: 'El presidente quiere que las familias firmen una “cesión de derechos deportivos” de sus hijos de 12 a 15 años hasta que cumplan 18. ¿Qué es correcto?',
       o: [
         ['Es válido si lo firman los dos padres.', 0, 'Sin contrato de trabajo no hay derechos deportivos (C-320 de 1997), y un menor de 15 años no puede trabajar.'],
-        ['No tiene respaldo: los jugadores aficionados no tienen derechos deportivos que ceder, y pueden pedir su transferencia.', 1, 'Así es. Lo que protege al club es la indemnización por formación y un buen expediente.'],
+        ['No tiene respaldo: sin contrato de trabajo el club no tiene derechos deportivos que ceder, y el jugador aficionado puede pedir su transferencia.', 1, 'Así es: el jugador es titular de sus propios derechos deportivos (C-320 de 1997). Lo que protege al club es la indemnización por formación y un buen expediente.'],
         ['Es válido si el club no cobra nada por la cesión.', 0, 'Que no haya cobro no cambia que la cesión no tiene respaldo legal.']
       ]
     }
@@ -104,7 +106,7 @@ export default {
     tareas: [
       'Completa el protocolo y compártelo con todos los entrenadores del club.',
       'Explica a las familias, en la próxima reunión, qué no deben firmar ni pagar.',
-      'Revisa si el club tiene algún documento de “cesión” firmado y déjalo sin efecto con la familia.'
+      'Revisa si el club tiene algún documento de “cesión” firmado y déjalo sin efecto con una carta del club a la familia que diga que ese documento no tiene valor.'
     ]
   }
 };

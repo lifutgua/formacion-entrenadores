@@ -24,9 +24,9 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>Que el club existía y estaba al día</h4><p>Afiliación a la liga, inscripción en el Sistema Comet y reconocimiento deportivo vigente en cada temporada y al reclamar (Estatuto del Jugador, art. 34, num. 1.3).</p></div></li>
           <li><div><h4>Que el jugador estaba inscrito</h4><p>La inscripción del jugador con el club en una competición oficial, temporada por temporada (art. 34, num. 1.4). Las fotos, las listas de asistencia y los testimonios no la reemplazan.</p></div></li>
-          <li><div><h4>Que el club puede recibir el pago</h4><p>Una cuenta bancaria a nombre del club (art. 35). Para eso el club necesita estar legalizado y tener NIT (lecciones L2.1 y L7.1).</p></div></li>
+          <li><div><h4>Que el club puede recibir el pago</h4><p>Una cuenta bancaria a nombre del club (art. 35). Para eso el club necesita personería jurídica y NIT: el reconocimiento deportivo solo no basta para abrir una cuenta a su nombre (lecciones L2.1 y L7.1).</p></div></li>
         </ol>
-        <p class="tip">La Cámara Nacional de Resolución de Disputas de la Federación ha negado indemnizaciones a clubes aficionados por no probar la inscripción en una competición oficial (por ejemplo, el laudo 012 de 2021).</p>`
+        <p class="tip">La Cámara Nacional de Resolución de Disputas de la Federación ha negado indemnizaciones a clubes aficionados por no probar la inscripción en una competición oficial (por ejemplo, el laudo CNRD 012 de 2021, del 13 de agosto de 2021).</p>`
     },
     {
       titulo: 'Qué guardar de cada jugador',
@@ -41,7 +41,7 @@ export default {
       titulo: 'Cuánto tiempo y con qué cuidado',
       html: `<ul>
           <li>Hay dos años para reclamar (art. 36), y la indemnización se puede causar hasta la temporada en que el jugador cumple 23. Como ejemplo, guarda el expediente por lo menos hasta dos años después de esa temporada.</li>
-          <li>Son datos personales de un menor. Guárdalos con acceso restringido e incluye esta finalidad en la autorización de datos (lecciones L6.1 y L6.2).</li>
+          <li>Son datos personales de un menor. Guárdalos con acceso restringido e incluye esta finalidad y este plazo en la política de datos y en la autorización, que también debe mencionar los servicios en la nube que usa el club (lecciones L6.1 y L6.2).</li>
           <li>Si un club profesional quiere pactar otro valor, el acuerdo debe ser escrito y registrarse ante la Federación (art. 34, num. 2). Revísalo con un abogado deportivo antes de firmar.</li>
         </ul>
         <p class="tip">Si tu club no tiene dónde guardar los papeles, empieza con una carpeta por jugador y una copia escaneada en la nube del club, nunca en el celular personal del entrenador.</p>`

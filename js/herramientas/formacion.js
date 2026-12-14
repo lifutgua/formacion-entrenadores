@@ -46,10 +46,10 @@ CÁLCULO
 • De 12 a 15 años: ${r.menores} temporada(s) × 6 salarios mínimos = ${r.menores * 6}
 • De 16 a 21 años: ${r.mayores} temporada(s) × 12 salarios mínimos = ${r.mayores * 12}${d.seleccion === 'si' ? '\n• Jugó con una selección Colombia en competición oficial de la CONMEBOL o la FIFA: el valor se duplica.' : ''}
 • Total: ${r.salarios} salarios mínimos × ${pesos(r.smmlv)} = ${pesos(r.pesos)}
-(Se usa el salario mínimo del momento en que firme y se inscriba como profesional; aquí, ${pesos(r.smmlv)}.)
+(Se usa el salario mínimo del momento en que firme y se inscriba como profesional; aquí, ${pesos(r.smmlv)}.)${d.reconocimiento === 'si' ? '' : '\n\nOJO: no marcaste que el club tuvo reconocimiento deportivo vigente en todas esas temporadas. Las temporadas sin reconocimiento vigente pueden no contar (art. 34, num. 1.3): quítalas del cálculo o verifica con la liga.'}${d.pruebas === 'si' ? '' : '\nOJO: no marcaste que tienes las constancias de inscripción de cada temporada. Sin ellas, la temporada no se puede probar (lección L9.2).'}
 
 CUÁNDO SE COBRA
-• Solo si el jugador firma su primer contrato como profesional y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador FCF, art. 34).
+• Solo si el jugador firma su primer contrato como profesional y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador FCF, versión con modificaciones hasta 2021, art. 34).
 • La paga el club que lo contrata, dentro de los 30 días siguientes, y solo en una cuenta a nombre del club formador (art. 35).
 • Los clubes pueden pactar otra cosa por escrito; el acuerdo se registra ante la Federación (art. 34, num. 2).
 • Hay dos años para reclamar ante la Federación (art. 36).
@@ -81,6 +81,8 @@ export function montar(el, ctx) {
         ${EDADES.map(e => caja('t' + e, `Temporada de sus ${e} años`)).join('')}
       </fieldset>
       ${caja('seleccion', 'Ha jugado con una selección Colombia en una competición oficial de la CONMEBOL o la FIFA')}
+      ${caja('reconocimiento', 'El club tuvo reconocimiento deportivo vigente en todas las temporadas marcadas')}
+      ${caja('pruebas', 'Tengo las constancias de inscripción en competición oficial de cada temporada marcada')}
     </form>
     ${salida()}
   </div>`;
@@ -89,7 +91,7 @@ export function montar(el, ctx) {
   const cambio = () => {
     Object.assign(d, leerCampos(form));
     EDADES.forEach(e => { d['t' + e] = form.querySelector('#t' + e).checked ? 'si' : ''; });
-    d.seleccion = form.querySelector('#seleccion').checked ? 'si' : '';
+    ['seleccion', 'reconocimiento', 'pruebas'].forEach(id => { d[id] = form.querySelector('#' + id).checked ? 'si' : ''; });
     pintar();
     ctx.guardar(Object.assign({}, d));
   };

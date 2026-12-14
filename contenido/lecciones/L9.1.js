@@ -22,7 +22,7 @@ export default {
     {
       titulo: 'Qué es y cuándo se causa',
       html: `<ul>
-          <li>La indemnización por formación se causa cuando un jugador <b>firma su primer contrato como profesional</b> y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador de la Federación Colombiana de Fútbol, art. 34, modificado por la Resolución 3600 de 2017).</li>
+          <li>La indemnización por formación se causa cuando un jugador <b>firma su primer contrato como profesional</b> y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador de la Federación Colombiana de Fútbol (versión con las modificaciones hasta la Resolución 4251 de 2021), art. 34). Si el jugador tiene entre 15 y 17 años, su contrato necesita además la autorización del inspector de trabajo y tiene límites de jornada (Ley 1098 de 2006, arts. 113 y 114; lección L9.3).</li>
           <li>La paga el club que lo contrata a los clubes que lo formaron. Se cuentan las temporadas desde la de sus 12 años hasta la de sus 21.</li>
           <li>Solo cobran los clubes afiliados a una liga, inscritos en el Sistema Comet y con <b>reconocimiento deportivo vigente</b> durante esas temporadas y al momento de reclamar (art. 34, num. 1.3).</li>
           <li><b>No se cuentan las temporadas en que el jugador no estuvo inscrito en una competición oficial</b> (art. 34, num. 1.4). Los amistosos y los festivales no cuentan.</li>
@@ -42,9 +42,9 @@ export default {
     {
       titulo: 'Cuando el jugador sale del país',
       html: `<ul>
-          <li>Si el jugador firma su primer contrato profesional en otro país, aplican las reglas de la FIFA: la indemnización por formación (Reglamento sobre el Estatuto y la Transferencia de Jugadores, art. 20 y anexo 4).</li>
+          <li>Si el jugador firma su primer contrato profesional en otro país, aplican las reglas de la FIFA: la indemnización por formación (Reglamento sobre el Estatuto y la Transferencia de Jugadores, edición de julio de 2025, art. 20 y anexo 4).</li>
           <li>Cuando un profesional cambia de club antes de que venza su contrato, el 5% de lo que se paga por él se reparte entre los clubes que lo formaron: es el <b>mecanismo de solidaridad</b> (art. 21 y anexo 5). Aplica en transferencias entre países, o dentro de un país si el club formador es de otro.</li>
-          <li>El reglamento habla de todos los clubes en que estuvo inscrito el jugador, sin excluir a los aficionados. Estos pagos se tramitan por la Cámara de Compensación de la FIFA, a partir del historial que reporta la Federación. Si llega el caso, busca un abogado deportivo.</li>
+          <li>El reglamento habla de todos los clubes en que estuvo inscrito el jugador, sin excluir a los aficionados. Estos pagos se tramitan por la Cámara de Compensación de la FIFA, a partir del historial oficial que reporta la Federación: el club solo cobra si aparece en ese historial, y para eso el jugador tiene que haber estado inscrito (lección L9.2). Si llega el caso, busca un abogado deportivo.</li>
         </ul>
         <p class="tip">Ningún derecho de formación se le cobra a la familia o al jugador, ni se cobra en la carta de libertad (lección L3.2). Lo paga el club que contrata como profesional.</p>`
     }
@@ -70,7 +70,7 @@ export default {
       o: [
         ['Aceptar, si la junta lo autoriza por escrito.', 0, 'El Estatuto prohíbe consignarla en cuentas de personas distintas al club formador (art. 35).'],
         ['Exigir que se consigne en una cuenta a nombre del club formador.', 1, 'Así es (art. 35). Por eso el club necesita su propia cuenta bancaria.'],
-        ['Aceptar, porque lo importante es que el dinero llegue.', 0, 'Además del riesgo de pérdida, la ley prohíbe entregar ese valor a alguien distinto del club (Ley 181 de 1995, art. 32).']
+        ['Aceptar, porque lo importante es que el dinero llegue.', 0, 'Además del riesgo de pérdida, el Estatuto del Jugador prohíbe consignarla a alguien distinto del club formador (art. 35). Y en la cuenta de una persona puede convertirse en un problema tributario para ella (lección L7.1).']
       ]
     },
     {
