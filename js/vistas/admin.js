@@ -23,7 +23,7 @@ export async function render(el) {
     </div>
     <div class="filtros"><label style="flex:1;max-width:420px">Buscar<input type="search" id="buscar" placeholder="Nombre, usuario, club o municipio"></label></div>
     <p class="sub" id="cuenta" style="margin:10px 0 0"></p>
-    <div class="tabla-wrap"><table class="tabla">
+    <div class="tabla-wrap"><table class="tabla tarjetas">
       <thead><tr><th>Usuario</th><th>Club y municipio</th><th>Rol</th><th>Estado</th><th>Registro</th><th>Último acceso</th><th>Contraseña</th></tr></thead>
       <tbody id="filas"></tbody>
     </table></div>
@@ -42,13 +42,13 @@ export async function render(el) {
     tbody.innerHTML = fs.map(u => {
       const propio = u.id === yo.id;
       return `<tr data-id="${esc(u.id)}">
-        <td><b>${esc(u.nombre)}</b><br><span class="note">${esc(u.usuario)}${propio ? ' · tú' : ''}</span></td>
-        <td>${esc(u.club || '—')}<br><span class="note">${esc(u.municipio || '')}</span></td>
-        <td><select data-rol aria-label="Rol de ${esc(u.nombre)}" ${propio ? 'disabled' : ''}>${Object.entries(ROLES).map(([k, t]) => `<option value="${k}" ${u.rol === k ? 'selected' : ''}>${t}</option>`).join('')}</select></td>
-        <td><button type="button" class="ghost chico" data-estado ${propio ? 'disabled' : ''}>${u.estado === 'activo' ? 'Activa · desactivar' : 'Inactiva · activar'}</button></td>
-        <td>${fecha(u.creado)}</td>
-        <td>${u.ultimoAcceso ? hace(u.ultimoAcceso) : 'nunca'}</td>
-        <td><button type="button" class="ghost chico" data-clave>Asignar nueva</button></td>
+        <td data-titulo><b>${esc(u.nombre)}</b><br><span class="note">${esc(u.usuario)}${propio ? ' · tú' : ''}</span></td>
+        <td data-label="Club">${esc(u.club || '—')}<br><span class="note">${esc(u.municipio || '')}</span></td>
+        <td data-label="Rol"><select data-rol aria-label="Rol de ${esc(u.nombre)}" ${propio ? 'disabled' : ''}>${Object.entries(ROLES).map(([k, t]) => `<option value="${k}" ${u.rol === k ? 'selected' : ''}>${t}</option>`).join('')}</select></td>
+        <td data-label="Estado"><button type="button" class="ghost chico" data-estado ${propio ? 'disabled' : ''}>${u.estado === 'activo' ? 'Activa · desactivar' : 'Inactiva · activar'}</button></td>
+        <td data-label="Registro">${fecha(u.creado)}</td>
+        <td data-label="Último acceso">${u.ultimoAcceso ? hace(u.ultimoAcceso) : 'nunca'}</td>
+        <td data-label="Contraseña"><button type="button" class="ghost chico" data-clave>Asignar nueva</button></td>
       </tr>`;
     }).join('');
   }

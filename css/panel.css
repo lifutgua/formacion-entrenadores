@@ -16,7 +16,7 @@
 .filtros label{font-size:14px;gap:4px;min-width:170px}
 .filtros select,.filtros input{padding:8px 10px;min-height:42px}
 .pestanas{display:flex;gap:4px;border-bottom:1.5px solid var(--line);margin-top:22px;overflow-x:auto}
-.pestanas button{background:transparent;color:var(--soft);border-radius:10px 10px 0 0;border-bottom:3px solid transparent;white-space:nowrap}
+.pestanas button{flex:none;background:transparent;color:var(--soft);border-radius:10px 10px 0 0;border-bottom:3px solid transparent;white-space:nowrap}
 .pestanas button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--serie)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:12px;margin-top:20px}
 .kpi{background:var(--card);border-radius:14px;padding:14px 16px}

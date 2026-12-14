@@ -45,7 +45,7 @@ export async function render(el, { id }) {
   const ultima = eventos[0] ? eventos[0].fecha : u.ultimoAcceso;
 
   el.querySelector('main').innerHTML = `<div class="wrap" style="display:grid;gap:22px">
-    <div><a href="#/seguimiento">← Volver al panel</a></div>
+    <div><a class="btn ghost chico" href="#/seguimiento">← Volver al panel</a></div>
     <div class="panel-cab">
       <div>
         <h1>${esc(u.nombre)}</h1>
@@ -62,19 +62,19 @@ export async function render(el, { id }) {
     </div>
 
     <section class="caja"><h3>Avance por lección</h3>
-      <div class="tabla-wrap"><table class="tabla">
+      <div class="tabla-wrap"><table class="tabla tarjetas">
         <thead><tr><th>Lección</th><th>Estado</th><th>Quiz (último intento)</th><th class="n">Intentos</th><th class="n">Minutos</th><th>Reto</th><th>Completada</th></tr></thead>
         <tbody>${modulos.map(({ l }) => {
           const p = prog[l.id];
           const reto = p && Array.isArray(p.reto) ? p.reto.filter(Boolean).length : 0;
           return `<tr>
-            <td><b>${l.id}</b> · ${esc(l.titulo)}</td>
-            <td>${!p ? '<span class="chip">Sin empezar</span>' : p.estado === 'completada' ? '<span class="chip ok">Completada</span>' : '<span class="chip curso">En curso</span>'}</td>
-            <td>${p && p.respuestas && p.respuestas.length ? `<span class="respuestas">${p.respuestas.map((x, i) => `<i class="${x[1] ? '' : 'mal'}" title="Pregunta ${i + 1}: ${x[1] ? 'correcta' : 'incorrecta'}">${x[1] ? '✓' : '✗'}</i>`).join('')}</span>` : '—'}</td>
-            <td class="n">${p ? p.intentos || 0 : '—'}</td>
-            <td class="n">${p ? Math.round((p.segundos || 0) / 60) : '—'}</td>
-            <td>${p ? `${reto} de ${modulos.find(m => m.l.id === l.id).L.reto.tareas.length}` : '—'}</td>
-            <td>${p && p.completada ? fecha(p.completada) : '—'}</td>
+            <td data-titulo><b>${l.id}</b> · ${esc(l.titulo)}</td>
+            <td data-label="Estado">${!p ? '<span class="chip">Sin empezar</span>' : p.estado === 'completada' ? '<span class="chip ok">Completada</span>' : '<span class="chip curso">En curso</span>'}</td>
+            <td data-label="Quiz">${p && p.respuestas && p.respuestas.length ? `<span class="respuestas">${p.respuestas.map((x, i) => `<i class="${x[1] ? '' : 'mal'}" title="Pregunta ${i + 1}: ${x[1] ? 'correcta' : 'incorrecta'}">${x[1] ? '✓' : '✗'}</i>`).join('')}</span>` : '—'}</td>
+            <td data-label="Intentos" class="n">${p ? p.intentos || 0 : '—'}</td>
+            <td data-label="Minutos" class="n">${p ? Math.round((p.segundos || 0) / 60) : '—'}</td>
+            <td data-label="Reto">${p ? `${reto} de ${modulos.find(m => m.l.id === l.id).L.reto.tareas.length}` : '—'}</td>
+            <td data-label="Completada">${p && p.completada ? fecha(p.completada) : '—'}</td>
           </tr>`;
         }).join('')}</tbody>
       </table></div>

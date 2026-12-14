@@ -67,6 +67,8 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 | `css/app.css` | Barra superior, acceso, registro, dashboard del entrenador |
 | `css/leccion.css` | Lecciones: momentos, ideas, herramientas, quiz, reto |
 | `css/panel.css` | Panel de seguimiento, gráficos, tablas, administración |
+| `css/movil.css` | **Ajustes para celular y tableta**: barra de navegación inferior, tablas como tarjetas, diálogos como panel inferior, botones grandes |
+| `manifest.webmanifest` | Permite instalar el sitio en el celular como una app ("Agregar a pantalla de inicio") |
 | `js/config.js` | **URL del backend**, nombre de la liga, sigla y ruta del escudo |
 | `js/app.js` | Registro de rutas y arranque |
 | `js/router.js` | Navegación por `#/ruta` |
@@ -89,7 +91,7 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 3. Regístrala en `contenido/catalogo.js` y marca el bloque como `disponible: true`.
 
 ### Dónde buscar un error
-- Algo se ve mal → el `.css` de esa pantalla.
+- Algo se ve mal en el computador → el `.css` de esa pantalla. Si solo se ve mal en el celular → `css/movil.css`.
 - Una pantalla falla → su archivo en `js/vistas/`.
 - Un texto de lección está mal → `contenido/lecciones/`.
 - Un dato no se guarda o el servidor rechaza algo → `apps-script/` (el mensaje de error dice qué validación falló). Revisa también **Ejecuciones** en el editor de Apps Script.

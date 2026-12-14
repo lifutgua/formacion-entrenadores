@@ -112,10 +112,15 @@ const COLUMNAS = [
 function entrenadores() {
   return `<div class="filtros" style="justify-content:space-between">
       <label style="flex:1;max-width:420px">Buscar por nombre, usuario o club<input type="search" id="buscar" value="${esc(recuerdo.buscar)}" placeholder="Escribe para buscar"></label>
+      <label class="solo-movil">Ordenar por<select id="ordenMovil">
+        <option value="ultima,-1">Actividad más reciente</option><option value="nombre,1">Nombre (A-Z)</option>
+        <option value="pctInduccion,-1">Más avance en la inducción</option><option value="pctInduccion,1">Menos avance en la inducción</option>
+        <option value="aciertos,-1">Más aciertos</option><option value="minutos,-1">Más minutos de estudio</option><option value="club,1">Club (A-Z)</option>
+      </select></label>
       <button type="button" class="ghost chico" data-csv>Descargar CSV</button>
     </div>
     <p class="sub" id="cuenta" style="margin:10px 0 0"></p>
-    <div class="tabla-wrap"><table class="tabla">
+    <div class="tabla-wrap"><table class="tabla tarjetas">
       <thead><tr>${COLUMNAS.map(([k, t]) => `<th class="${['pctInduccion', 'aciertos', 'minutos', 'retos'].includes(k) ? 'n' : ''}"><button type="button" data-orden="${k}">${t}<span aria-hidden="true">${recuerdo.orden[0] === k ? (recuerdo.orden[1] > 0 ? '▲' : '▼') : ''}</span></button></th>`).join('')}</tr></thead>
       <tbody id="filas"></tbody>
     </table></div>`;
@@ -139,15 +144,22 @@ function montarTabla(cont, d) {
     const fs = visibles();
     cont.querySelector('#cuenta').textContent = `${fs.length} de ${todas.length} entrenadores. Haz clic en un nombre para ver su avance completo.`;
     tbody.innerHTML = fs.length ? fs.map(f => `<tr>
-      <td><a href="#/seguimiento/usuario/${encodeURIComponent(f.id)}">${esc(f.nombre)}</a><br><span class="note">${esc(f.usuario)}${f.estado !== 'activo' ? ' · <span class="etq inactivo">inactivo</span>' : ''}</span></td>
-      <td>${esc(f.club)}</td><td>${esc(f.municipio)}</td><td>${esc(f.categorias)}</td>
-      <td class="n"><span class="mini-prog"><i style="width:${f.pctInduccion}%"></i></span>${f.induccion}/${INDUCCION.length}</td>
-      <td class="n">${f.aciertos === null ? '—' : f.aciertos + '%'}</td>
-      <td class="n">${f.minutos}</td><td class="n">${f.retos}</td>
-      <td>${f.ultima ? hace(f.ultima) : 'nunca'}</td>
+      <td data-titulo><a href="#/seguimiento/usuario/${encodeURIComponent(f.id)}">${esc(f.nombre)}</a><br><span class="note">${esc(f.usuario)}${f.estado !== 'activo' ? ' · <span class="etq inactivo">inactivo</span>' : ''}</span></td>
+      <td data-label="Club">${esc(f.club)}</td><td data-label="Municipio">${esc(f.municipio)}</td><td data-label="Categorías">${esc(f.categorias)}</td>
+      <td data-label="Inducción" class="n"><span class="mini-prog"><i style="width:${f.pctInduccion}%"></i></span>${f.induccion}/${INDUCCION.length}</td>
+      <td data-label="Aciertos" class="n">${f.aciertos === null ? '—' : f.aciertos + '%'}</td>
+      <td data-label="Minutos" class="n">${f.minutos}</td><td data-label="Retos" class="n">${f.retos}</td>
+      <td data-label="Última actividad">${f.ultima ? hace(f.ultima) : 'nunca'}</td>
     </tr>`).join('') : `<tr><td colspan="${COLUMNAS.length}" class="vacio">Ningún entrenador coincide con la búsqueda.</td></tr>`;
   };
   buscar.addEventListener('input', () => { recuerdo.buscar = buscar.value; pintar(); });
+  const ordenMovil = cont.querySelector('#ordenMovil');
+  ordenMovil.value = recuerdo.orden.join(',');
+  ordenMovil.addEventListener('change', () => {
+    const [k, dir] = ordenMovil.value.split(',');
+    recuerdo.orden = [k, Number(dir)];
+    pintar();
+  });
   cont.querySelectorAll('[data-orden]').forEach(b => b.addEventListener('click', () => {
     const k = b.dataset.orden;
     recuerdo.orden = [k, recuerdo.orden[0] === k ? -recuerdo.orden[1] : (['nombre', 'club', 'municipio', 'categorias'].includes(k) ? 1 : -1)];
@@ -167,15 +179,15 @@ function montarTabla(cont, d) {
 function lecciones(d, quizzes) {
   const filas = E.porLeccion(d);
   const dificiles = E.preguntasDificiles(d, quizzes).slice(0, 6);
-  return `<div class="tabla-wrap" style="margin-top:20px"><table class="tabla">
+  return `<div class="tabla-wrap" style="margin-top:20px"><table class="tabla tarjetas">
       <thead><tr><th>Lección</th><th class="n">Empezaron</th><th class="n">Completaron</th><th class="n">Tasa</th><th class="n">Aciertos</th><th class="n">Minutos (mediana)</th><th class="n">Repitieron el quiz</th><th class="n">Retos cumplidos</th><th class="n">Con producto</th></tr></thead>
       <tbody>${filas.map(f => `<tr>
-        <td><b>${f.id}</b> · ${esc(f.titulo)}</td>
-        <td class="n">${f.iniciaron}</td><td class="n">${f.completaron}</td>
-        <td class="n">${f.tasa === null ? '—' : f.tasa + '%'}</td>
-        <td class="n">${f.aciertos === null ? '—' : f.aciertos + '%'}</td>
-        <td class="n">${f.minutosMediana === null ? '—' : f.minutosMediana + ' de ' + f.minutosPrevistos}</td>
-        <td class="n">${f.repitieron}</td><td class="n">${f.retos}</td><td class="n">${f.productos}</td>
+        <td data-titulo><b>${f.id}</b> · ${esc(f.titulo)}</td>
+        <td data-label="Empezaron" class="n">${f.iniciaron}</td><td data-label="Completaron" class="n">${f.completaron}</td>
+        <td data-label="Tasa" class="n">${f.tasa === null ? '—' : f.tasa + '%'}</td>
+        <td data-label="Aciertos" class="n">${f.aciertos === null ? '—' : f.aciertos + '%'}</td>
+        <td data-label="Minutos (mediana)" class="n">${f.minutosMediana === null ? '—' : f.minutosMediana + ' de ' + f.minutosPrevistos}</td>
+        <td data-label="Repitieron el quiz" class="n">${f.repitieron}</td><td data-label="Retos cumplidos" class="n">${f.retos}</td><td data-label="Con producto" class="n">${f.productos}</td>
       </tr>`).join('')}</tbody>
     </table></div>
     <p class="note" style="margin-top:8px">Tasa: de quienes abrieron la lección, cuántos terminaron el quiz. Minutos: tiempo con la lección abierta y visible, comparado con la duración prevista.</p>
@@ -187,11 +199,11 @@ function lecciones(d, quizzes) {
     </div>
     <section class="caja" style="margin-top:16px"><h3>Preguntas con más errores</h3>
       <p class="sub">Sirve para detectar ideas que la lección no está dejando claras, o preguntas que hay que reescribir.</p>
-      ${dificiles.length ? `<div class="tabla-wrap"><table class="tabla">
+      ${dificiles.length ? `<div class="tabla-wrap"><table class="tabla tarjetas">
         <thead><tr><th>Pregunta</th><th class="n">Fallaron</th><th>Respuesta incorrecta más elegida</th></tr></thead>
-        <tbody>${dificiles.map(q => `<tr><td><b>${q.leccionId} · P${q.n}</b> ${esc(q.pregunta)}</td>
-          <td class="n">${q.pct}% <span class="note">(${q.mal} de ${q.total})</span></td>
-          <td>${q.distractor ? esc(q.distractor.texto) + ` <span class="note">(${q.distractor.veces})</span>` : '—'}</td></tr>`).join('')}</tbody>
+        <tbody>${dificiles.map(q => `<tr><td data-titulo><b>${q.leccionId} · P${q.n}</b> ${esc(q.pregunta)}</td>
+          <td data-label="Fallaron" class="n">${q.pct}% <span class="note">(${q.mal} de ${q.total})</span></td>
+          <td data-label="Respuesta incorrecta más elegida">${q.distractor ? esc(q.distractor.texto) + ` <span class="note">(${q.distractor.veces})</span>` : '—'}</td></tr>`).join('')}</tbody>
       </table></div>` : '<p class="vacio">Todavía no hay quizzes respondidos.</p>'}
     </section>`;
 }

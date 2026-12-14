@@ -33,7 +33,7 @@ export function render(el) {
   const f = el.querySelector('#f');
   const err = el.querySelector('#err');
   const btn = el.querySelector('#btn');
-  el.querySelector('#usuario').focus();
+  if (matchMedia('(min-width: 900px) and (pointer: fine)').matches) el.querySelector('#usuario').focus();
 
   f.addEventListener('submit', async e => {
     e.preventDefault();

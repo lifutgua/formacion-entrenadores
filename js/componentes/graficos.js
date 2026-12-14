@@ -82,9 +82,11 @@ export function activarTooltips(raiz) {
   const ocultar = () => tt.classList.remove('visible');
   const mover = e => { const el = e.target.closest('[data-tt]'); if (el && raiz.contains(el)) mostrar(el, e.clientX, e.clientY); else ocultar(); };
   const foco = e => { const el = e.target.closest('[data-tt]'); if (el) { const r = el.getBoundingClientRect(); mostrar(el, r.left + r.width / 2, r.top); } };
+  const toque = e => { const el = e.target.closest('[data-tt]'); if (el && raiz.contains(el)) { const r = el.getBoundingClientRect(); mostrar(el, r.left + r.width / 2, r.top); clearTimeout(toque.t); toque.t = setTimeout(ocultar, 2500); } };
+  raiz.addEventListener('click', toque);
   raiz.addEventListener('mousemove', mover);
   raiz.addEventListener('mouseleave', ocultar);
   raiz.addEventListener('focusin', foco);
   raiz.addEventListener('focusout', ocultar);
-  return () => { ocultar(); raiz.removeEventListener('mousemove', mover); raiz.removeEventListener('mouseleave', ocultar); raiz.removeEventListener('focusin', foco); raiz.removeEventListener('focusout', ocultar); };
+  return () => { ocultar(); raiz.removeEventListener('click', toque); raiz.removeEventListener('mousemove', mover); raiz.removeEventListener('mouseleave', ocultar); raiz.removeEventListener('focusin', foco); raiz.removeEventListener('focusout', ocultar); };
 }

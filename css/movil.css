@@ -1,0 +1,169 @@
+/*
+ * Optimización para celulares y tabletas.
+ * Se carga al final, así ajusta lo definido en los demás archivos sin modificarlos.
+ *   ≤ 900 px  tabletas
+ *   ≤ 720 px  celulares: navegación abajo, tablas como tarjetas, diálogos como panel inferior
+ *   ≤ 340 px  celulares pequeños
+ */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,.btn,a,label,summary,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.solo-movil{display:none!important}
+.top .menu svg,.top .quien svg{display:none}
+.top nav a{min-height:44px}
+
+/* ---------- tabletas ---------- */
+@media (min-width:721px) and (max-width:1024px){
+  .top .wrap{flex-wrap:nowrap;gap:10px}
+  .top .quien>span{display:none}
+  .top nav a{padding:8px 10px}
+}
+@media (min-width:721px) and (max-width:900px){
+  .top .marca small{display:none}
+  nav.steps{position:sticky;top:60px}
+}
+
+/* ---------- celulares ---------- */
+@media (max-width:720px){
+  body{font-size:16px}
+  .solo-movil{display:grid!important}
+  .band{padding-left:16px;padding-right:16px;padding-block:26px}
+  h1{font-size:clamp(29px,8.5vw,40px)}
+  h2{font-size:clamp(25px,7vw,32px)}
+  h3{font-size:21px}
+  button.chico,.btn.chico{min-height:44px}
+
+  /* barra superior: una sola fila y sin quedarse pegada (la navegación va abajo) */
+  .top{position:relative;padding:env(safe-area-inset-top) 14px 0}
+  .top .wrap{min-height:58px;flex-wrap:nowrap;gap:10px}
+  .top .marca img{width:40px;height:40px}
+  .top .marca b{font-size:20px}
+  .top .quien>span{display:none}
+  .top .quien button{min-height:42px;padding:0 12px;gap:6px}
+  .top .quien button span{display:inline}
+  .top .quien svg{display:block;width:18px;height:18px}
+
+  /* barra de navegación inferior, al alcance del pulgar */
+  .top nav.menu{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;flex-wrap:nowrap;gap:4px;
+    background:var(--pitch2);padding:6px 8px calc(6px + env(safe-area-inset-bottom));
+    border-top:1px solid rgba(255,255,255,.14);box-shadow:0 -6px 24px rgba(0,0,0,.28)}
+  .top nav.menu a{flex:1 1 0;flex-direction:column;justify-content:center;gap:3px;min-height:56px;padding:6px 2px;
+    font-size:12px;line-height:1.1;border-radius:12px;text-align:center}
+  .top nav.menu svg{display:block;width:24px;height:24px}
+  .top nav.menu a.activa{background:rgba(255,255,255,.12);color:var(--gold)}
+  body:has(.top nav.menu){padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  body:has(.top nav.menu) #aviso{bottom:calc(86px + env(safe-area-inset-bottom))}
+
+  /* entrar y crear cuenta: el formulario aparece pronto, sin una portada enorme */
+  .auth{min-height:0}
+  .auth-arte{gap:12px;padding-block:20px}
+  .auth-arte .liga{gap:14px}
+  .auth-arte .liga img{width:78px;height:78px}
+  .auth-arte .liga b{font-size:26px}
+  .auth-arte .liga span{font-size:14px}
+  .auth-arte .marca{font-size:18px}
+  .auth-arte h1{font-size:25px}
+  .auth-arte .lead{font-size:16px}
+  .auth-form{align-items:flex-start}
+  .clave button{min-height:44px;bottom:2px}
+  .cats label{flex:1 1 calc(33% - 8px);justify-content:center}
+
+  /* inicio del entrenador */
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .tile{padding:12px 14px}
+  .tile b{font-size:28px}
+  .tile span{font-size:14px}
+  .avance{padding:16px}
+  .avance .cifra{font-size:40px}
+  .avance .btn{width:100%}
+  .lista-lecciones li{padding:12px;gap:12px}
+  .lista-lecciones h3{font-size:19px}
+  .producto .btn{width:100%}
+
+  /* lecciones */
+  .hero svg{display:none}
+  .hero p.lead{font-size:17px;margin:14px 0 16px}
+  .hchip{font-size:14px;padding:5px 12px}
+  nav.steps{position:sticky;top:0;z-index:15;padding:0 6px;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+  nav.steps .scroll{scrollbar-width:none}
+  nav.steps .scroll::-webkit-scrollbar{display:none}
+  nav.steps button{padding:12px;font-size:14px;min-height:48px}
+  nav.steps small{display:none}
+  .leccion section{scroll-margin-top:52px}
+  .story{margin-top:16px}
+  .story .q{padding:18px}
+  .say{font-size:21px}
+  .idea{padding:22px 0;gap:10px}
+  .idea .n{font-size:18px}
+  .cards > div{padding:14px 16px}
+  .ladder li{grid-template-columns:36px minmax(0,1fr);gap:12px;padding:14px}
+  .ladder li::before{width:36px;height:36px;font-size:19px}
+  .ladder h4{font-size:20px}
+  .oscuro{padding:18px}
+  .frase{padding:16px 18px}
+  .frase q{font-size:21px}
+  .herr{margin-top:16px}
+  .salida{padding:16px}
+  .salida pre{font-size:15px}
+  .salida .row button{flex:1 1 auto}
+  .opciones label{flex:1 1 auto;justify-content:center}
+  .qq{padding:16px}
+  .qq h3{font-size:20px}
+  .opts button{min-height:52px;font-size:16px;padding:12px}
+  .checks label{font-size:16px;padding:12px 14px}
+  .fin{margin-top:20px}
+  .fin .btn{width:100%}
+
+  /* panel de seguimiento */
+  .panel-cab{align-items:stretch}
+  .panel-cab>.row,.panel-cab>button{width:100%}
+  .panel-cab>.row>*{flex:1 1 auto}
+  .filtros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .filtros label{min-width:0;max-width:none!important}
+  .filtros>button,.filtros label:has(input[type=search]),.filtros .solo-movil{grid-column:1/-1}
+  .pestanas{scrollbar-width:none}
+  .pestanas button{flex:none;padding:0 14px}
+  .kpi{padding:12px 14px}
+  .kpi b{font-size:28px}
+  .rejilla{gap:12px}
+  .caja{padding:14px}
+  .columnas{grid-template-columns:30px minmax(0,1fr)}
+  .columnas .ejey,.columnas .area{height:150px}
+  .barras .fila{grid-template-columns:minmax(80px,38%) minmax(0,1fr) auto;gap:8px;font-size:13px;min-height:28px}
+  .calor{grid-template-columns:28px repeat(24,minmax(0,1fr));gap:1px;font-size:10px}
+  .linea-tiempo li{grid-template-columns:minmax(0,1fr);gap:2px}
+
+  /* tablas convertidas en tarjetas: cada fila es una tarjeta y cada dato lleva su etiqueta */
+  .tabla-wrap:has(.tarjetas){border:0;overflow:visible;border-radius:0}
+  .tabla.tarjetas thead{display:none}
+  .tabla.tarjetas,.tabla.tarjetas tbody,.tabla.tarjetas tr{display:block;width:100%}
+  .tabla.tarjetas tr{background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+  .tabla.tarjetas tbody tr:hover{background:var(--card)}
+  .tabla.tarjetas td{display:block;position:relative;min-height:34px;border:0;padding:6px 0 6px 42%;text-align:left!important}
+  .tabla.tarjetas td::before{content:attr(data-label);position:absolute;left:0;top:8px;width:calc(42% - 10px);
+    color:var(--soft);font-size:13px;font-weight:600;line-height:1.3}
+  .tabla.tarjetas td[data-titulo]{display:block;font-size:16px;padding:0 0 8px;min-height:0;margin-bottom:4px;border-bottom:1px solid var(--line)}
+  .tabla.tarjetas td[data-titulo]::before,.tabla.tarjetas td.vacio::before{content:none}
+  .tabla.tarjetas td.vacio{display:block;padding-left:0}
+  .tabla.tarjetas td button,.tabla select{width:100%;min-height:44px;font-size:16px}
+
+  /* diálogos: panel que sube desde abajo */
+  dialog{max-width:100%;width:100%;margin:auto 0 0;border-radius:20px 20px 0 0;max-height:92vh;max-height:92dvh;overflow:auto}
+  dialog form{padding:22px 16px calc(22px + env(safe-area-inset-bottom))}
+  dialog .row button{flex:1 1 auto}
+
+  .pie-sitio{padding:16px 16px 20px;font-size:13px}
+}
+
+/* ---------- celulares pequeños ---------- */
+@media (max-width:340px){
+  .band{padding-left:14px;padding-right:14px}
+  .top .marca small{display:none}
+  .top .quien button span{display:none}
+  .top .quien button{padding:0 10px}
+  .tile b,.kpi b{font-size:25px}
+  .filtros{grid-template-columns:minmax(0,1fr)}
+  .tabla.tarjetas td{padding-left:0;padding-top:24px}
+  .tabla.tarjetas td::before{top:4px;width:100%}
+  .tabla.tarjetas td[data-titulo]{padding-top:0}
+  .cats label{flex-basis:calc(50% - 8px)}
+}

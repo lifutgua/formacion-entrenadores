@@ -23,7 +23,7 @@ import { leccionPorId, siguienteLeccion, INDUCCION } from '../../contenido/catal
 export async function render(el, { id }, consulta) {
   const info = leccionPorId(id);
   if (!info) {
-    el.innerHTML = `${encabezado()}<main class="band"><div class="wrap narrow"><h2>Esta lección no existe o todavía no está publicada.</h2><a class="btn" href="#/inicio">Volver al inicio</a></div></main>`;
+    el.innerHTML = `${encabezado('/inicio')}<main class="band"><div class="wrap narrow"><h2>Esta lección no existe o todavía no está publicada.</h2><a class="btn" href="#/inicio">Volver al inicio</a></div></main>`;
     montarEncabezado(el);
     return;
   }
@@ -37,7 +37,7 @@ export async function render(el, { id }, consulta) {
 
   const sig = siguienteLeccion(id);
   const m = L.momentos || {};
-  el.innerHTML = `${encabezado()}
+  el.innerHTML = `${encabezado('/inicio')}
   <div class="leccion">
     <header class="band hero"><div class="wrap">
       <div>
@@ -117,6 +117,23 @@ export async function render(el, { id }, consulta) {
     el.querySelector('#' + b.dataset.ir).scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
 
+  // Marca en la barra de momentos la sección que se está leyendo (útil sobre todo en el celular).
+  const botonesPaso = [...el.querySelectorAll('[data-ir]')];
+  const observador = 'IntersectionObserver' in window ? new IntersectionObserver(entradas => {
+    entradas.filter(x => x.isIntersecting).forEach(x => {
+      botonesPaso.forEach(b => {
+        const activo = b.dataset.ir === x.target.id;
+        b.classList.toggle('activo', activo);
+        if (activo) {
+          b.setAttribute('aria-current', 'step');
+          const barra = b.parentElement;
+          barra.scrollTo({ left: b.offsetLeft - (barra.clientWidth - b.offsetWidth) / 2, behavior: 'smooth' });
+        } else b.removeAttribute('aria-current');
+      });
+    });
+  }, { rootMargin: '-35% 0px -60% 0px' }) : null;
+  if (observador) botonesPaso.forEach(b => observador.observe(el.querySelector('#' + b.dataset.ir)));
+
   // Siguiente paso
   const pintarSiguiente = () => {
     const actual = prog(id);
@@ -183,6 +200,7 @@ export async function render(el, { id }, consulta) {
   }
 
   return () => {
+    if (observador) observador.disconnect();
     clearInterval(reloj);
     clearInterval(envio);
     document.removeEventListener('visibilitychange', alOcultar);

@@ -13,7 +13,7 @@
 nav.steps{background:var(--pitch2);color:#fff;padding:0 max(5vw,16px);position:sticky;top:60px;z-index:5}
 nav.steps .scroll{display:flex;gap:4px;max-width:1180px;margin:0 auto;overflow-x:auto}
 nav.steps button{flex:none;background:transparent;color:#dcefe2;padding:14px;font-weight:600;font-size:15px;border-radius:0;border-bottom:3px solid transparent;min-height:48px}
-nav.steps button:hover,nav.steps button:focus-visible{color:#fff;border-color:var(--gold);outline:none}
+nav.steps button:hover,nav.steps button:focus-visible,nav.steps button.activo{color:#fff;border-color:var(--gold);outline:none}
 nav.steps small{font-weight:400;color:#a9cdb4;font-size:13px}
 @media(max-width:900px){nav.steps{top:0;position:relative}}
 .leccion section{border-bottom:1px solid var(--line);scroll-margin-top:120px}
