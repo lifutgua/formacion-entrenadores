@@ -26,6 +26,7 @@ export default {
           <li><div><h4>Qué anotar</h4><p>Fecha, hora y lugar; qué estaba haciendo el jugador; cómo pasó; qué primeros auxilios se dieron; a dónde lo llevaron y a qué hora se avisó a la familia; testigos.</p></div></li>
           <li><div><h4>Qué no anotar</h4><p>Diagnósticos que no te ha dado un médico ni opiniones sobre culpables. Escribe hechos.</p></div></li>
           <li><div><h4>Quién lo guarda</h4><p>Es información de salud de un menor: un dato sensible (Ley 1581 de 2012, art. 5). Lo guarda el responsable del club con reserva, y se le entrega copia a la familia.</p></div></li>
+          <li><div><h4>Cuánto se guarda</h4><p>El informe <b>no se destruye</b> cuando el jugador se va: es la prueba de cómo actuó el club. Una reclamación civil puede presentarse hasta diez años después (Código Civil, art. 2536), y la prescripción se suspende a favor de los incapaces (art. 2530). Guárdalo por lo menos varios años después de que el jugador cumpla la mayoría de edad.</p></div></li>
         </ol>
         <p class="tip">La herramienta de esta lección te deja un formato de informe de lesión para imprimir y llevar en el botiquín.</p>`
     },
@@ -61,9 +62,9 @@ export default {
     requeridos: ['responsable', 'aseguradora'],
     grupos: [
       { nombre: 'El mismo día', items: [
-        { t: 'Se llena el informe de lesión con hechos, no con diagnósticos ni culpables.', nota: 'Usa el formato del final de este producto.' },
+        { t: 'Se llena el informe de lesión con hechos, no con diagnósticos ni culpables.', nota: 'Usa el formato que aparece al final.' },
         { t: 'Se avisa a la familia y se le entrega copia del informe.', nota: 'El mismo día, por el canal acordado.' },
-        { t: 'El informe se guarda con reserva.', nota: 'Es un dato sensible: solo con acceso del responsable.' }
+        { t: 'El informe se guarda con reserva y no se destruye cuando el jugador se va.', nota: 'Es un dato sensible y, a la vez, la prueba de la diligencia del club.' }
       ] },
       { nombre: 'La reclamación', items: [
         { t: 'Tenemos copia de la póliza y el teléfono de la aseguradora en el botiquín.', nota: 'Pide la copia a la junta.' },
@@ -88,9 +89,12 @@ Primeros auxilios dados y por quién: ___________________________
 Se llamó al 123: [ ] sí  [ ] no   Trasladado a: ________________
 Hora de aviso a la familia: ______  Quién avisó: ________________
 Testigos: _____________________________________________________
+¿Volvía de una lesión anterior?  [ ] no  [ ] sí, con autorización médica  [ ] sí, sin autorización
 Si fue en un vehículo, placa: __________
 Responsable que llena el informe: ____________  Firma: __________
 Copia entregada a la familia: [ ] sí   Fecha: ___/___/______
+Firma del acudiente que recibe la copia: ____________________
+Conservar después de que el jugador se vaya del club.
 Documento reservado: contiene datos de salud de un menor (Ley 1581 de 2012).`
   },
 
