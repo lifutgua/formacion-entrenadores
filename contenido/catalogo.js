@@ -34,7 +34,10 @@ export const BLOQUES = [
       { id: 'L1.2', cap: 1, titulo: 'Dónde está tu club y qué te exige cada entidad', minutos: 11, producto: 'Obligaciones del club ante cada entidad' },
       { id: 'L2.1', cap: 2, titulo: 'Club de hecho o club legal: por qué legalizarse', minutos: 10, producto: 'Diagnóstico legal del club' },
       { id: 'L2.2', cap: 2, titulo: 'Reconocimiento deportivo paso a paso', minutos: 13, producto: 'Checklist del reconocimiento deportivo' },
-      { id: 'L2.3', cap: 2, titulo: 'Estatutos y junta directiva que funcionen de verdad', minutos: 15, producto: 'Estructura directiva del club' }
+      { id: 'L2.3', cap: 2, titulo: 'Estatutos y junta directiva que funcionen de verdad', minutos: 15, producto: 'Estructura directiva del club' },
+      { id: 'L3.1', cap: 3, titulo: 'Afiliar el club a la liga', minutos: 11, producto: 'Carpeta de afiliación a la liga' },
+      { id: 'L3.2', cap: 3, titulo: 'Afiliar jugadores al club', minutos: 12, producto: 'Expediente de afiliación del jugador' },
+      { id: 'L3.3', cap: 3, titulo: 'Inscribir jugadores en los torneos', minutos: 12, producto: 'Planilla de inscripción por categorías' }
     ]
   },
   {
