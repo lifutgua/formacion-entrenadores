@@ -6,7 +6,7 @@
  *     y se cargan cuentas y entrenadores de ejemplo. Sirve para probar sin backend.
  */
 export const CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbxKcDt-ZMxQZ1J7efya88UqyjqVWdLqw-RAtKYMumFR0RIwShH4gbRXfLaeo8J43kWR/exec',
   NOMBRE: 'Formación de entrenadores',
   CATEGORIAS: ['Sub-7', 'Sub-9', 'Sub-11', 'Sub-13', 'Sub-15', 'Sub-17'],
   TOTAL_LECCIONES_PROGRAMA: 94
