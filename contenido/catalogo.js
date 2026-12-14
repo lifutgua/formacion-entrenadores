@@ -52,7 +52,10 @@ export const BLOQUES = [
       { id: 'L7.3', cap: 7, titulo: 'Pagar a entrenadores, árbitros y proveedores: soportes y retenciones', minutos: 11, producto: 'Procedimiento de pagos del club' },
       { id: 'L8.1', cap: 8, titulo: 'Voluntario, contratista o trabajador: cómo vincular a quien entrena', minutos: 13, producto: 'Ficha de vinculación de cada persona' },
       { id: 'L8.2', cap: 8, titulo: 'El acuerdo por escrito: qué debe decir', minutos: 11, producto: 'Minuta de contrato o de acuerdo de voluntariado' },
-      { id: 'L8.3', cap: 8, titulo: 'Seguridad social, pagos y terminación', minutos: 12, producto: 'Lista de cumplimiento laboral del club' }
+      { id: 'L8.3', cap: 8, titulo: 'Seguridad social, pagos y terminación', minutos: 12, producto: 'Lista de cumplimiento laboral del club' },
+      { id: 'L9.1', cap: 9, titulo: 'Derechos de formación: qué son y cuándo se cobran', minutos: 12, producto: 'Cálculo de la indemnización por formación de un jugador' },
+      { id: 'L9.2', cap: 9, titulo: 'Las pruebas de la formación: el expediente de cada jugador', minutos: 11, producto: 'Expediente de formación del jugador' },
+      { id: 'L9.3', cap: 9, titulo: 'Ojeadores, empresarios y ofertas: lo que no se puede firmar', minutos: 12, producto: 'Protocolo del club ante ofertas por un jugador' }
     ]
   },
   {
