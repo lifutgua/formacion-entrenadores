@@ -349,11 +349,24 @@ const ACCIONES = {
     cerrarSesionesDe(u.id);
     evento(admin.id, 'admin_restablecer_clave', '', u.usuario);
     return {};
+  },
+
+  async eliminarUsuario(req, admin) {
+    const u = db.usuarios.find(x => x.id === String(req.id || ''));
+    if (!u) throw new ErrorApi('Usuario no encontrado.', 404);
+    if (u.id === admin.id) throw new ErrorApi('No puedes eliminar tu propia cuenta.');
+    if (String(req.confirmar || '') !== u.usuario) throw new ErrorApi('Escribe el usuario exacto para confirmar.');
+    cerrarSesionesDe(u.id);
+    db.progreso = db.progreso.filter(p => p.userId !== u.id);
+    db.eventos = db.eventos.filter(e => e.userId !== u.id);
+    db.usuarios = db.usuarios.filter(x => x.id !== u.id);
+    evento(admin.id, 'admin_eliminar_usuario', '', u.usuario);
+    return {};
   }
 };
 
 const PUBLICAS = ['registrar', 'entrar'];
-const PERMISOS = { panel: ['seguimiento', 'admin'], usuarioDetalle: ['seguimiento', 'admin'], crearUsuario: ['admin'], actualizarUsuario: ['admin'], restablecerClave: ['admin'] };
+const PERMISOS = { panel: ['seguimiento', 'admin'], usuarioDetalle: ['seguimiento', 'admin'], crearUsuario: ['admin'], actualizarUsuario: ['admin'], restablecerClave: ['admin'], eliminarUsuario: ['admin'] };
 
 export async function manejar(req) {
   await new Promise(r => setTimeout(r, 120));   // simula la espera de la red

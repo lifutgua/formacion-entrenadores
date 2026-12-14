@@ -12,7 +12,7 @@ export function render(el) {
     <section class="auth-arte band">
       <div class="liga"><img src="${CONFIG.LOGO}" alt="Escudo de la ${esc(CONFIG.LIGA)}" width="168" height="168"><div><b>${esc(CONFIG.SIGLA)}</b><span>${esc(CONFIG.LIGA)}</span><span class="marca">${esc(CONFIG.NOMBRE)}</span></div></div>
       <h1>Crea tu cuenta de entrenador</h1>
-      <p class="lead">Empiezas por la inducción (4 lecciones cortas y obligatorias). Después eliges tu ruta entre los bloques Legal, Administrativo y Deportivo.</p>
+      <p class="lead">Empiezas por la inducción, el primer bloque, que es obligatorio (4 lecciones cortas). Después eliges tu ruta entre los bloques Legal, Administrativo y Deportivo.</p>
     </section>
     <section class="auth-form band">
       <form id="f" class="tarjeta ancha" novalidate>

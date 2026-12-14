@@ -40,7 +40,7 @@ export async function render(el) {
     <section class="band saludo"><div class="wrap">
       <div>
         <h1>Hola, ${esc(primerNombre(u.nombre))}</h1>
-        ${u.rol === 'usuario' ? `<p class="perfil">${esc(u.club)} · ${esc(u.municipio)} · ${esc((u.categorias || []).join(', '))}</p>` : '<p class="perfil">Vista de lecciones como entrenador.</p>'}
+        ${u.rol === 'usuario' ? `<p class="perfil club-muni"><b>${esc(u.club)}</b><span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>${esc(u.municipio)}, La Guajira</span></p>` : '<p class="perfil">Vista de lecciones como entrenador.</p>'}
       </div>
       <div class="avance">
         <span>Inducción obligatoria</span>

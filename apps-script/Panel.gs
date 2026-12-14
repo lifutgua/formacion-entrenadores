@@ -97,3 +97,24 @@ function restablecerClave(req, admin) {
     return {};
   });
 }
+
+/**
+ * Elimina por completo una cuenta: la fila del usuario, sus sesiones, su progreso y sus eventos.
+ * No se puede deshacer. Para evitar errores, req.confirmar debe ser exactamente el usuario a borrar.
+ * Queda un evento del administrador con el nombre de usuario borrado, para saber quién lo hizo.
+ */
+function eliminarUsuario(req, admin) {
+  const id = String(req.id || '');
+  return conBloqueo(function () {
+    const u = buscarUsuarioPorId(id);
+    if (!u) throw new ErrorApi('Usuario no encontrado.', 404);
+    if (u.id === admin.id) throw new ErrorApi('No puedes eliminar tu propia cuenta.');
+    if (String(req.confirmar || '') !== u.usuario) throw new ErrorApi('Escribe el usuario exacto para confirmar.');
+    borrarFilasDonde(HOJAS.SESIONES, 'userId', u.id);
+    borrarFilasDonde(HOJAS.PROGRESO, 'userId', u.id);
+    borrarFilasDonde(HOJAS.EVENTOS, 'userId', u.id);
+    hoja(HOJAS.USUARIOS).deleteRow(u._fila);
+    registrarEventoInterno(admin.id, 'admin_eliminar_usuario', '', u.usuario);
+    return {};
+  });
+}

@@ -1,4 +1,4 @@
-/** Administración de usuarios: crear cuentas (con cualquier rol), cambiar rol, activar o desactivar y asignar contraseña. */
+/** Administración de usuarios: crear cuentas (con cualquier rol), cambiar rol, activar o desactivar, asignar contraseña y eliminar. */
 import { llamar } from '../api.js';
 import { sesion } from '../sesion.js';
 import { esc, fecha, hace, aviso, ocupado } from '../ui.js';
@@ -18,19 +18,20 @@ export async function render(el) {
   const main = el.querySelector('main');
   main.innerHTML = `<div class="wrap">
     <div class="panel-cab">
-      <div><h1>Usuarios</h1><p class="sub" style="margin:6px 0 0">Crea cuentas, cambia roles, desactiva el acceso o asigna una contraseña nueva a quien la olvidó.</p></div>
+      <div><h1>Usuarios</h1><p class="sub" style="margin:6px 0 0">Crea cuentas, cambia roles, desactiva o elimina cuentas y asigna una contraseña nueva a quien la olvidó.</p></div>
       <div class="row"><a class="btn ghost" href="#/seguimiento">Ir al panel</a><button type="button" data-nuevo>Crear cuenta</button></div>
     </div>
     <div class="filtros"><label style="flex:1;max-width:420px">Buscar<input type="search" id="buscar" placeholder="Nombre, usuario, club o municipio"></label></div>
     <p class="sub" id="cuenta" style="margin:10px 0 0"></p>
     <div class="tabla-wrap"><table class="tabla tarjetas">
-      <thead><tr><th>Usuario</th><th>Club y municipio</th><th>Rol</th><th>Estado</th><th>Registro</th><th>Último acceso</th><th>Contraseña</th></tr></thead>
+      <thead><tr><th>Usuario</th><th>Club y municipio</th><th>Rol</th><th>Estado</th><th>Registro</th><th>Último acceso</th><th>Contraseña</th><th>Eliminar</th></tr></thead>
       <tbody id="filas"></tbody>
     </table></div>
-    <p class="note" style="margin-top:10px">Desactivar una cuenta cierra sus sesiones y le impide entrar, pero conserva su avance. Para borrar datos de forma definitiva (por ejemplo, si un entrenador lo pide), elimina su fila en la hoja de cálculo.</p>
+    <p class="note" style="margin-top:10px"><b>Desactivar</b> cierra las sesiones de la cuenta y le impide entrar, pero conserva sus datos y su avance: se puede volver a activar. <b>Eliminar</b> borra para siempre la cuenta, su avance y su historial, y no se puede deshacer. Úsalo para cuentas de prueba o cuando un entrenador pida que borren sus datos.</p>
   </div>
   <dialog id="dlgNuevo"></dialog>
-  <dialog id="dlgClave"></dialog>`;
+  <dialog id="dlgClave"></dialog>
+  <dialog id="dlgEliminar"></dialog>`;
 
   const tbody = main.querySelector('#filas');
   function pintar() {
@@ -49,6 +50,7 @@ export async function render(el) {
         <td data-label="Registro">${fecha(u.creado)}</td>
         <td data-label="Último acceso">${u.ultimoAcceso ? hace(u.ultimoAcceso) : 'nunca'}</td>
         <td data-label="Contraseña"><button type="button" class="ghost chico" data-clave>Asignar nueva</button></td>
+        <td data-label="Eliminar">${propio ? '<span class="note">—</span>' : `<button type="button" class="peligro chico" data-eliminar aria-label="Eliminar la cuenta de ${esc(u.nombre)}">Eliminar</button>`}</td>
       </tr>`;
     }).join('');
   }
@@ -81,7 +83,40 @@ export async function render(el) {
       actualizar(u.id, { estado: nuevo }, e.target);
     }
     if (e.target.closest('[data-clave]')) abrirClave(u);
+    if (e.target.closest('[data-eliminar]')) abrirEliminar(u);
   });
+
+  // Eliminar cuenta (definitivo): hay que escribir el usuario para confirmar.
+  const dlgEliminar = main.querySelector('#dlgEliminar');
+  function abrirEliminar(u) {
+    dlgEliminar.innerHTML = `<form method="dialog" novalidate>
+      <h2>Eliminar cuenta</h2>
+      <p style="margin:0">Vas a eliminar la cuenta de <b>${esc(u.nombre)}</b> (${esc(u.usuario)}). Se borrarán para siempre la cuenta, su avance en las lecciones, lo que guardó en las herramientas y su historial. <b>No se puede deshacer.</b></p>
+      <p class="note" style="margin:0">Si solo quieres impedir que entre, cancela y usa "desactivar".</p>
+      <label for="confirmar">Para confirmar, escribe el usuario: <b>${esc(u.usuario)}</b><input id="confirmar" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+      <p class="error" id="errEliminar" role="alert"></p>
+      <div class="row"><button type="submit" class="peligro" id="btnEliminar" disabled>Eliminar para siempre</button><button type="button" class="ghost" data-cerrar>Cancelar</button></div>
+    </form>`;
+    const campo = dlgEliminar.querySelector('#confirmar');
+    const b = dlgEliminar.querySelector('#btnEliminar');
+    campo.oninput = () => { b.disabled = campo.value.trim().toLowerCase() !== u.usuario; };
+    dlgEliminar.querySelector('[data-cerrar]').onclick = () => dlgEliminar.close();
+    dlgEliminar.querySelector('form').onsubmit = async ev => {
+      ev.preventDefault();
+      if (b.disabled) return;
+      const err = dlgEliminar.querySelector('#errEliminar');
+      ocupado(b, true, 'Eliminando…');
+      try {
+        await llamar('eliminarUsuario', { id: u.id, confirmar: u.usuario });
+        usuarios = usuarios.filter(x => x.id !== u.id);
+        dlgEliminar.close();
+        pintar();
+        aviso(`Cuenta ${u.usuario} eliminada.`, 'ok');
+      } catch (e2) { err.textContent = e2.message; ocupado(b, false); }
+    };
+    dlgEliminar.showModal();
+    campo.focus();
+  }
 
   // Asignar contraseña
   const dlgClave = main.querySelector('#dlgClave');

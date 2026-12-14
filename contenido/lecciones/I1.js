@@ -33,7 +33,7 @@ export default {
     },
     {
       titulo: 'Primero la inducción, después tú eliges',
-      html: `<p>La inducción tiene 4 lecciones y es obligatoria, porque trabajas con menores desde el primer día: hay cosas sobre conducta, protección y emergencias que no pueden esperar.</p>
+      html: `<p>La inducción es el primer bloque y es obligatoria. Son 4 lecciones cortas que se hacen antes que todo lo demás, porque trabajas con menores desde el primer día: hay cosas sobre conducta, protección y emergencias que no pueden esperar.</p>
         <p>Después se abren tres bloques que avanzan <b>en paralelo</b>: puedes hacer una lección deportiva hoy y una administrativa mañana, sin que un bloque dependa del otro.</p>
         <div class="cards">
           <div><h4>Legal</h4><p>Legalización del club, afiliaciones, seguros, datos y contratación.</p></div>

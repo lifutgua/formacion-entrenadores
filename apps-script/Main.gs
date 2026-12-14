@@ -41,7 +41,8 @@ const ACCIONES = {
   usuarioDetalle:    { fn: usuarioDetalle, roles: ['seguimiento', 'admin'] },
   crearUsuario:      { fn: crearUsuarioAdmin, roles: ['admin'] },
   actualizarUsuario: { fn: actualizarUsuario, roles: ['admin'] },
-  restablecerClave:  { fn: restablecerClave, roles: ['admin'] }
+  restablecerClave:  { fn: restablecerClave, roles: ['admin'] },
+  eliminarUsuario:   { fn: eliminarUsuario, roles: ['admin'] }
 };
 
 function doPost(e) {

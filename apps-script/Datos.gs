@@ -54,6 +54,30 @@ function actualizarFila(nombre, fila, obj) {
   rango.setValues([aFila(nombre, obj)]);
 }
 
+/**
+ * Borra de una hoja todas las filas cuyo campo sea igual a valor. Reescribe la hoja de una vez
+ * (más rápido que borrar fila por fila). Llamar dentro de conBloqueo. Devuelve cuántas borró.
+ */
+function borrarFilasDonde(nombre, campo, valor) {
+  const h = hoja(nombre);
+  const n = h.getLastRow();
+  if (n < 2) return 0;
+  const cols = COLUMNAS[nombre].length;
+  const idx = COLUMNAS[nombre].indexOf(campo);
+  const rango = h.getRange(2, 1, n - 1, cols);
+  const filas = rango.getDisplayValues();
+  const quedan = filas.filter(function (f) { return f[idx] !== valor; });
+  const borradas = filas.length - quedan.length;
+  if (!borradas) return 0;
+  rango.clearContent();
+  if (quedan.length) {
+    const nuevo = h.getRange(2, 1, quedan.length, cols);
+    nuevo.setNumberFormat('@');
+    nuevo.setValues(quedan);
+  }
+  return borradas;
+}
+
 /** Ejecuta fn con un bloqueo global para evitar escrituras simultáneas. */
 function conBloqueo(fn) {
   const bloqueo = LockService.getScriptLock();
