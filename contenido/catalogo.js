@@ -37,7 +37,10 @@ export const BLOQUES = [
       { id: 'L2.3', cap: 2, titulo: 'Estatutos y junta directiva que funcionen de verdad', minutos: 15, producto: 'Estructura directiva del club' },
       { id: 'L3.1', cap: 3, titulo: 'Afiliar el club a la liga', minutos: 11, producto: 'Carpeta de afiliación a la liga' },
       { id: 'L3.2', cap: 3, titulo: 'Afiliar jugadores al club', minutos: 13, producto: 'Expediente de afiliación del jugador' },
-      { id: 'L3.3', cap: 3, titulo: 'Inscribir jugadores en los torneos', minutos: 15, producto: 'Planilla de inscripción por categorías' }
+      { id: 'L3.3', cap: 3, titulo: 'Inscribir jugadores en los torneos', minutos: 15, producto: 'Planilla de inscripción por categorías' },
+      { id: 'L4.1', cap: 4, titulo: 'Adultos de confianza: verificar a quien trabaja con los jugadores', minutos: 12, producto: 'Registro de adultos verificados' },
+      { id: 'L4.2', cap: 4, titulo: 'Entrenar sin maltrato', minutos: 12, producto: 'Revisión de prácticas del entrenamiento' },
+      { id: 'L4.3', cap: 4, titulo: 'Cuando hay un caso: denunciar, proteger y no revictimizar', minutos: 13, producto: 'Protocolo del club ante un caso' }
     ]
   },
   {
