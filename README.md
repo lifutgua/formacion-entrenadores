@@ -31,9 +31,10 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 3. Ve a **Configuración del proyecto → Propiedades de la secuencia de comandos** y agrega:
    - `ADMIN_USUARIO`: el usuario del administrador (por ejemplo, `admin`).
    - `ADMIN_CLAVE`: una contraseña temporal de al menos 8 caracteres. Se borra sola al terminar la configuración.
+   - Opcional, para dejar también la cuenta de seguimiento lista: `SEGUIMIENTO_USUARIO` (por ejemplo, `seguimiento`) y `SEGUIMIENTO_CLAVE` (también se borra sola). Si la plataforma ya estaba configurada, agrega estas dos y vuelve a ejecutar `configurarPlataforma`: no se pierden datos.
 4. En el editor, abre `Setup.gs`, selecciona la función `configurarPlataforma` y pulsa **Ejecutar**. Acepta los permisos que pide Google.
    - La función crea la hoja de cálculo "Plataforma formativa - Datos" en tu Drive, con las hojas Usuarios, Sesiones, Progreso y Eventos.
-   - También genera el `PEPPER` (el secreto que protege las contraseñas) y crea la cuenta de administrador.
+   - También genera el `PEPPER` (el secreto que protege las contraseñas) y crea la cuenta de administrador (y la de seguimiento, si la configuraste).
    - En el registro de ejecución aparece el enlace a la hoja.
 5. **Implementar → Nueva implementación → Tipo: Aplicación web.**
    - Ejecutar como: **Yo**.

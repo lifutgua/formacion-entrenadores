@@ -4,12 +4,15 @@
  * Antes de ejecutarla, agrega en Configuración del proyecto → Propiedades del script:
  *   ADMIN_USUARIO  → el usuario del administrador (ej.: admin)
  *   ADMIN_CLAVE    → su contraseña (mínimo 8 caracteres). Se borra automáticamente al crear la cuenta.
+ * Y, si quieres dejar también la cuenta de seguimiento lista (opcional):
+ *   SEGUIMIENTO_USUARIO → el usuario de seguimiento (ej.: seguimiento)
+ *   SEGUIMIENTO_CLAVE   → su contraseña (mínimo 8 caracteres). También se borra al crear la cuenta.
  *
  * La función:
  *   1. Crea la hoja de cálculo "Plataforma formativa - Datos" en tu Google Drive (o usa SHEET_ID si ya existe).
  *   2. Crea las hojas Usuarios, Sesiones, Progreso y Eventos con sus encabezados.
  *   3. Genera el secreto PEPPER para las contraseñas.
- *   4. Crea la cuenta de administrador.
+ *   4. Crea la cuenta de administrador y, si se configuró, la de seguimiento.
  *
  * Se puede volver a ejecutar sin perder datos.
  */
@@ -42,29 +45,41 @@ function configurarPlataforma() {
     if (h && ss.getSheets().length > 1) ss.deleteSheet(h);
   });
 
-  const adminUsuario = props.getProperty('ADMIN_USUARIO');
-  const adminClave = props.getProperty('ADMIN_CLAVE');
-  if (adminUsuario && adminClave) {
-    try {
-      validarClave(adminClave);
-      conBloqueo(function () {
-        crearCuenta({
-          usuario: normUsuario(adminUsuario),
-          clave: adminClave,
-          nombre: 'Administrador',
-          club: '',
-          municipio: '',
-          categorias: []
-        }, 'admin', 'Cuenta inicial creada en la configuración');
-      });
-      props.deleteProperty('ADMIN_CLAVE');
-      Logger.log('Cuenta de administrador "' + normUsuario(adminUsuario) + '" creada. ADMIN_CLAVE fue borrada de las propiedades.');
-    } catch (e) {
-      Logger.log('No se creó el administrador: ' + e.message);
-    }
-  } else {
-    Logger.log('Para crear el administrador, agrega ADMIN_USUARIO y ADMIN_CLAVE en Propiedades del script y vuelve a ejecutar esta función.');
-  }
+  crearCuentaInicial(props, 'ADMIN', 'admin', 'ADMINISTRADOR', true);
+  crearCuentaInicial(props, 'SEGUIMIENTO', 'seguimiento', 'SEGUIMIENTO', false);
 
   Logger.log('Hoja de datos: ' + ss.getUrl());
+}
+
+/**
+ * Crea una cuenta a partir de las propiedades <PREFIJO>_USUARIO y <PREFIJO>_CLAVE, y borra la clave.
+ * Si la clave ya no está (cuenta creada antes) no hace nada, así que se puede volver a ejecutar.
+ */
+function crearCuentaInicial(props, prefijo, rol, nombre, avisarSiFalta) {
+  const usuario = props.getProperty(prefijo + '_USUARIO');
+  const clave = props.getProperty(prefijo + '_CLAVE');
+  if (!usuario) {
+    if (avisarSiFalta) Logger.log('Para crear la cuenta "' + rol + '", agrega ' + prefijo + '_USUARIO y ' + prefijo + '_CLAVE en Propiedades del script y vuelve a ejecutar esta función.');
+    return;
+  }
+  if (!clave) return;   // ya se creó antes (la clave se borra al crearla)
+  try {
+    validarClave(clave);
+    conBloqueo(function () {
+      crearCuenta({
+        usuario: normUsuario(usuario),
+        clave: clave,
+        nombre: nombre,
+        club: '',
+        municipio: '',
+        categorias: []
+      }, rol, 'Cuenta inicial creada en la configuración');
+    });
+    props.deleteProperty(prefijo + '_CLAVE');
+    Logger.log('Cuenta "' + normUsuario(usuario) + '" (' + rol + ') creada. ' + prefijo + '_CLAVE fue borrada de las propiedades.');
+  } catch (e) {
+    // Por seguridad la contraseña no se deja guardada aunque falle; corrige y vuelve a agregarla.
+    props.deleteProperty(prefijo + '_CLAVE');
+    Logger.log('No se creó la cuenta ' + rol + ': ' + e.message + ' (' + prefijo + '_CLAVE fue borrada; agrégala de nuevo si quieres reintentar).');
+  }
 }
