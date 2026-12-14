@@ -15,7 +15,7 @@ const fechaLarga = iso => {
 
 function proteccion(club, n) {
   return [
-    `${n++}. PROTECCIÓN DE LOS JUGADORES. Quien firma autoriza la consulta del registro de inhabilidades por delitos sexuales contra menores al vincularse y cada cuatro meses (Ley 1918 de 2018), firma el compromiso de conducta del club y se obliga a cumplirlo: no quedarse a solas con un jugador en un espacio cerrado, comunicarse con los jugadores solo por los canales del equipo, no usar castigos físicos ni tratos humillantes (Ley 2089 de 2021) y avisar en menos de 24 horas al responsable de protección cualquier indicio de abuso, sin perjuicio de su propio deber de denunciar.`,
+    `${n++}. PROTECCIÓN DE LOS JUGADORES. Quien firma autoriza la consulta del registro de inhabilidades por delitos sexuales contra menores al vincularse y cada cuatro meses (Ley 1918 de 2018), y el tratamiento de sus datos solo con ese fin (Ley 1581 de 2012), firma el compromiso de conducta del club y se obliga a cumplirlo: no quedarse a solas con un jugador en un espacio cerrado, comunicarse con los jugadores solo por los canales del equipo, no usar castigos físicos ni tratos humillantes (Ley 2089 de 2021) y avisar en menos de 24 horas al responsable de protección cualquier indicio de abuso, sin perjuicio de su propio deber de denunciar.`,
     `${n++}. SEPARACIÓN PREVENTIVA. Si se presenta una denuncia de violencia contra un menor que involucre a quien firma, ${club} podrá apartarlo de inmediato del contacto con los jugadores mientras actúan las autoridades. Esta medida es preventiva, no es una sanción, y no implica un juicio sobre los hechos.`,
     `${n++}. DATOS E IMAGEN. Quien firma guardará reserva sobre los datos personales de los jugadores y sus familias, los usará solo para su labor y no publicará fotos ni videos de los jugadores fuera de los canales del club (Ley 1581 de 2012).`
   ];
@@ -32,7 +32,7 @@ export function texto(d, usuario) {
     let n = 1;
     const cl = [
       `${n++}. LABOR. ${quien} colaborará de manera libre y voluntaria con ${club} como ${v(d.rol, '[labor]')}, en actividades deportivas de interés general (Ley 720 de 2001, arts. 3 y 4).`,
-      `${n++}. SIN REMUNERACIÓN. Esta colaboración no tiene remuneración. Si ${club} reembolsa gastos, lo hará solo contra soportes y nunca como una suma fija o periódica.`,
+      `${n++}. SIN REMUNERACIÓN. Esta colaboración no tiene remuneración, y ${quien} renuncia expresamente a recibirla. Si ${club} reembolsa gastos, lo hará solo contra soportes y nunca como una suma fija o periódica.`,
       `${n++}. DISPONIBILIDAD. La colaboración será ${periodo}, en los momentos que acuerden las partes. ${quien} puede retirarse cuando quiera, avisando con anticipación.`,
       `${n++}. REGLAMENTO. ${quien} conoce el reglamento de voluntariado del club, con sus derechos y deberes (Decreto 4290 de 2005, art. 2), y podrá pedir una certificación de los servicios prestados (Ley 720 de 2001, art. 7).`
     ].concat(proteccion(club, n));
@@ -54,7 +54,7 @@ Fecha: ____________`;
     `${n++}. OBJETO. ${quien} prestará a ${club} el servicio de ${v(d.rol, '[descripción del servicio]')}, con autonomía técnica y directiva. Entregables: ${v(d.entregables, '[por ejemplo, planificación mensual e informe de cada categoría]')}.`,
     `${n++}. PLAZO. ${periodo.charAt(0).toUpperCase() + periodo.slice(1)}.`,
     `${n++}. VALOR Y PAGO. ${v(d.valor, '[valor]')}, pagadero ${v(d.formaPago, '[forma de pago]')}, contra cuenta de cobro o factura, documento soporte cuando corresponda, y la planilla que pruebe el pago de sus aportes a seguridad social.`,
-    `${n++}. SEGURIDAD SOCIAL. ${quien} cotiza a salud y pensión sobre al menos el 40% del valor mensual del contrato (Ley 2277 de 2022, art. 89). Si el contrato dura más de un mes, ${club} afiliará a ${quien} a la ARL (Ley 1562 de 2012, art. 2).`
+    `${n++}. SEGURIDAD SOCIAL. ${quien} cotiza a salud y pensión según la ley; si el valor mensual es de un salario mínimo o más, sobre una base mínima del 40% de ese valor (Ley 2277 de 2022, art. 89). Si el contrato dura más de un mes, ${club} afiliará a ${quien} a la ARL (Ley 1562 de 2012, art. 2).`
   ];
   if (entrena) cl.push(`${n++}. REGISTRO DE ENTRENADOR. ${quien} declara que tiene inscripción vigente en el Registro de Entrenadores Deportivos (Ley 2210 de 2022, art. 7) y entrega copia de su tarjeta o registro.`);
   proteccion(club, n).forEach(x => cl.push(x)); n += 3;

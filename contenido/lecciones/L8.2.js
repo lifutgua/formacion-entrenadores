@@ -24,17 +24,17 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>Objeto y entregables</h4><p>Qué servicio presta y qué entrega, por ejemplo la planificación mensual de una categoría. No “cumplir horario bajo la dirección del presidente”: eso es subordinación (Código Sustantivo del Trabajo, art. 23).</p></div></li>
           <li><div><h4>Plazo, valor y forma de pago</h4><p>Contra cuenta de cobro o factura y la planilla de seguridad social (lecciones L7.3 y L8.3).</p></div></li>
-          <li><div><h4>Seguridad social</h4><p>Cotización sobre al menos el 40% del valor mensual y afiliación a la ARL si dura más de un mes.</p></div></li>
+          <li><div><h4>Seguridad social</h4><p>Si gana un salario mínimo o más, cotiza sobre el 40% del valor mensual; si gana menos, revísalo con el contador. Afiliación a la ARL si dura más de un mes.</p></div></li>
           <li><div><h4>Terminación</h4><p>Con cuántos días de aviso, y la terminación inmediata si incumple las reglas de protección.</p></div></li>
         </ol>
-        <p class="tip">Un contrato de trabajo a término fijo o por obra también tiene que ser escrito; si no, se entiende a término indefinido (Código Sustantivo del Trabajo, art. 46, modificado por la Ley 2466 de 2025). El periodo de prueba se pacta por escrito y no puede pasar de dos meses (arts. 77 y 78). El contrato de trabajo hazlo con un abogado o contador laboral.</p>`
+        <p class="tip">Un contrato de trabajo a término fijo o por obra también tiene que ser escrito; si no, se entiende a término indefinido, y el de término fijo no puede pasar de cuatro años (Código Sustantivo del Trabajo, art. 46, modificado por la Ley 2466 de 2025). Algunas medidas con trabajadores, como las sanciones, deben estar en el reglamento interno de trabajo: pregunta al asesor si el club debe tenerlo. El periodo de prueba se pacta por escrito y no puede pasar de dos meses (arts. 77 y 78). El contrato de trabajo hazlo con un abogado o contador laboral.</p>`
     },
     {
       titulo: 'Las cláusulas de protección que no pueden faltar',
       html: `<div class="cards">
-          <div><h4>Consulta de inhabilidades</h4><p>Autorización para consultar el registro al vincularse y cada cuatro meses (Ley 1918 de 2018; lección L4.1).</p></div>
+          <div><h4>Consulta de inhabilidades</h4><p>Autorización para consultar el registro al vincularse y cada cuatro meses (Ley 1918 de 2018; lección L4.1). Es también una autorización de tratamiento de datos (Ley 1581 de 2012).</p></div>
           <div><h4>Compromiso de conducta</h4><p>Las reglas del club: dos adultos, canales del equipo, sin castigos físicos, aviso en 24 horas (lecciones L4.1 y L4.2).</p></div>
-          <div><h4>Separación preventiva</h4><p>Que el club pueda apartarlo del contacto con los jugadores ante una denuncia, como medida preventiva y no como sanción (lección L4.3).</p></div>
+          <div><h4>Separación preventiva</h4><p>Que el club pueda apartarlo del contacto con los jugadores ante una denuncia, como medida preventiva y no como sanción (lección L4.3). Si es contratista o voluntario, se pacta en el acuerdo. Si es trabajador, la forma segura es asignarle otras funciones sin contacto con los jugadores o darle una licencia remunerada: una suspensión sin pago es una sanción y necesita debido proceso.</p></div>
           <div><h4>Datos e imagen</h4><p>Reserva de los datos de los jugadores y nada de fotos fuera de los canales del club (lecciones L6.1 y L6.3).</p></div>
           <div><h4>Registro de entrenador</h4><p>Si entrena, su inscripción en el Registro de Entrenadores Deportivos (Ley 2210 de 2022, art. 7).</p></div>
         </div>`
@@ -67,7 +67,7 @@ export default {
     {
       q: 'Hay una denuncia contra un entrenador contratista. ¿Qué le permite al club apartarlo de los jugadores sin violar el contrato?',
       o: [
-        ['Una cláusula de separación preventiva pactada en el contrato.', 1, 'Así es: permite actuar rápido, como medida preventiva y no como sanción.'],
+        ['Una cláusula de separación preventiva pactada en el contrato.', 1, 'Así es: permite actuar rápido, como medida preventiva y no como sanción. Con un trabajador sería distinto: otras funciones o licencia remunerada, nunca una suspensión sin pago.'],
         ['Nada: tiene que esperar a que haya una condena.', 0, 'La protección de los jugadores no espera a la condena; por eso conviene pactar la cláusula.'],
         ['Publicar la denuncia para justificar la decisión.', 0, 'La reserva protege al jugador y a la investigación (lección L4.3).']
       ]

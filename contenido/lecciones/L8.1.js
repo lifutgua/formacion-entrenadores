@@ -32,10 +32,10 @@ export default {
       titulo: 'Tres vínculos, tres reglas',
       html: `<ol class="ladder">
           <li><div><h4>Voluntario</h4><p>Colabora sin remuneración, de forma libre (Ley 720 de 2001, art. 3). El club debe tener un reglamento de voluntariado visible y un registro de voluntarios (Decreto 4290 de 2005, arts. 2 y 3). Si se le reembolsan gastos, solo contra soportes y nunca como una suma fija.</p></div></li>
-          <li><div><h4>Contratista de prestación de servicios</h4><p>Trabaja con autonomía, sin horario impuesto ni órdenes sobre cómo hacer su trabajo, y entrega resultados. Cotiza a salud y pensión sobre al menos el 40% del valor mensual (Ley 2277 de 2022, art. 89). Si el contrato dura más de un mes, el club lo afilia a la ARL (Ley 1562 de 2012, art. 2).</p></div></li>
+          <li><div><h4>Contratista de prestación de servicios</h4><p>Trabaja con autonomía, sin horario impuesto ni órdenes sobre cómo hacer su trabajo, y entrega resultados. Si gana un salario mínimo o más al mes, cotiza a salud y pensión sobre una base mínima del 40% del valor mensual del contrato (Ley 2277 de 2022, art. 89). Si gana menos, esa regla no aplica igual, y el costo de la seguridad social puede ser alto frente al pago: revísalo con el contador antes de contratar. Si el contrato dura más de un mes, el club lo afilia a la ARL (Ley 1562 de 2012, art. 2).</p></div></li>
           <li><div><h4>Trabajador</h4><p>Hay pago, subordinación y trabajo personal. El contrato a término indefinido es la regla general; el de término fijo o por obra debe hacerse por escrito o se entiende indefinido (Código Sustantivo del Trabajo, arts. 46 y 47, modificados por la Ley 2466 de 2025). Tiene derecho a salario mínimo o proporcional, seguridad social y prestaciones.</p></div></li>
         </ol>
-        <p class="tip">El salario mínimo de 2026 es de $1.750.905 y el auxilio de transporte de $249.095 (Decretos 1469 y 1470 de 2025). Para trabajadores de tiempo parcial existen formas de cotizar por semanas: pregúntale al contador.</p>`
+        <p class="tip">El salario mínimo de 2026 es de $1.750.905 (Decreto 1469 de 2025; mientras estuvo suspendido, el Decreto 0159 de 2026 mantuvo el mismo valor) y el auxilio de transporte de $249.095 (Decreto 1470 de 2025). Para trabajadores de tiempo parcial que ganan menos de un salario mínimo existe la cotización por semanas (Decreto 1072 de 2015, arts. 2.2.1.6.4.1 y siguientes): pregúntale al contador.</p>`
     },
     {
       titulo: 'Las señales de alerta',
@@ -68,7 +68,7 @@ export default {
       q: 'Una preparadora física trabaja con el club por contrato de servicios de seis meses, con autonomía y sin horario impuesto. ¿Qué debe verificar el club?',
       o: [
         ['Nada: es independiente y se encarga de todo.', 0, 'El club debe afiliarla a la ARL y conviene que verifique sus aportes.'],
-        ['Que cotice a salud y pensión sobre al menos el 40% del valor mensual, y afiliarla a la ARL porque el contrato dura más de un mes.', 1, 'Así es (Ley 2277 de 2022, art. 89; Ley 1562 de 2012, art. 2).'],
+        ['Que pague su seguridad social y afiliarla a la ARL, porque el contrato dura más de un mes.', 1, 'Así es. Si gana un salario mínimo o más, cotiza sobre el 40% del valor mensual (Ley 2277 de 2022, art. 89; Ley 1562 de 2012, art. 2).'],
         ['Que tenga salario mínimo y prestaciones sociales.', 0, 'Eso corresponde a un contrato de trabajo, no a uno de servicios.']
       ]
     },
@@ -76,7 +76,7 @@ export default {
       q: 'Un papá colabora como utilero los sábados, sin pago. A veces el club le reembolsa la gasolina. ¿Qué es lo correcto?',
       o: [
         ['Reembolsarle una suma fija cada mes, para simplificar.', 0, 'Una suma fija y periódica puede parecer un salario.'],
-        ['Reembolsar solo los gastos con soportes, registrarlo como voluntario y que conozca el reglamento de voluntariado.', 1, 'Correcto (Ley 720 de 2001; Decreto 4290 de 2005).'],
+        ['Reembolsar solo los gastos con soportes, registrarlo como voluntario y que conozca el reglamento de voluntariado.', 1, 'Correcto (Ley 720 de 2001; Decreto 4290 de 2005). Y conviene incluirlo en la póliza de accidentes del club (lección L5.2).'],
         ['Hacerle un contrato de trabajo.', 0, 'Si no hay remuneración ni subordinación, es voluntariado.']
       ]
     }

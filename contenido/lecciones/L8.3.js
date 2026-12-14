@@ -23,7 +23,7 @@ export default {
       titulo: 'Lo que se revisa cada mes',
       html: `<div class="cards">
           <div><h4>Contratistas</h4><p>Antes de pagar, pide la planilla de seguridad social del mes. Además de proteger al club, es la condición para que el pago se pueda deducir en renta (Estatuto Tributario, art. 108, par. 2).</p></div>
-          <div><h4>ARL</h4><p>El club afilia al contratista con contrato de más de un mes. El contratista paga si el riesgo es I, II o III, y el club si es IV o V (Ley 1562 de 2012, art. 2; Decreto 1072 de 2015, art. 2.2.4.2.2.13).</p></div>
+          <div><h4>ARL</h4><p>El club afilia al contratista con contrato de más de un mes. El contratista paga si el riesgo es I, II o III, y el club si es IV o V (Ley 1562 de 2012, art. 2; Decreto 1072 de 2015, art. 2.2.4.2.2.13). Si el club no lo afilia y hay un accidente, puede tener que responder por lo que habría cubierto la ARL: consúltalo con el asesor.</p></div>
           <div><h4>Trabajadores</h4><p>Salario, aportes a seguridad social y prestaciones al día. Con el contador, la nómina y la planilla de cada mes.</p></div>
         </div>`
     },
@@ -34,15 +34,16 @@ export default {
           <li>El trabajo nocturno empieza a las 7 de la noche y tiene un recargo del 35% (arts. 160 y 168).</li>
           <li>El recargo por trabajar en domingo o festivo es del 90% desde julio de 2026 y del 100% desde julio de 2027 (art. 179).</li>
         </ul>
-        <p class="tip">Los partidos suelen ser los fines de semana. Si el club tiene trabajadores, planifica sus días de descanso y los recargos con el contador.</p>`
+        <p class="tip">Jornada y recargos aplican a los trabajadores, no a contratistas ni voluntarios. Los partidos suelen ser los fines de semana. Si el club tiene trabajadores, planifica sus días de descanso y los recargos con el contador.</p>`
     },
     {
       titulo: 'Terminar bien',
       html: `<ol class="ladder">
           <li><div><h4>Contratista</h4><p>Según el contrato: con el preaviso pactado o de inmediato por incumplimiento de las cláusulas de protección. Por escrito.</p></div></li>
-          <li><div><h4>Trabajador con justa causa</h4><p>La causa debe ser una de las de la ley, por ejemplo un acto inmoral o delictuoso en el trabajo, y se le dice al momento de terminar (Código Sustantivo del Trabajo, art. 62). Antes de una sanción disciplinaria, se le escucha; en clubes con menos de diez trabajadores, eso es lo mínimo (art. 115, modificado por la Ley 2466 de 2025).</p></div></li>
+          <li><div><h4>Antes de despedir, pregunta</h4><p>A una trabajadora embarazada o en las 18 semanas posteriores al parto no se la puede despedir sin autorización del inspector de trabajo (Código Sustantivo del Trabajo, arts. 239 y 240). Tampoco a una persona por razón de su discapacidad sin autorización de la oficina de trabajo (Ley 361 de 1997, art. 26). Si hay embarazo, lactancia, incapacidad o una condición de salud, consulta antes con un abogado laboral.</p></div></li>
+          <li><div><h4>Trabajador con justa causa</h4><p>La causa debe ser una de las de la ley, por ejemplo un acto inmoral o delictuoso en el trabajo, y se le dice por escrito al terminar (art. 62). Antes, infórmale los hechos y escúchalo: es una garantía mínima aunque el despido no sea una sanción (Corte Constitucional, Sentencia SU-449 de 2020). En las empresas de menos de diez trabajadores, eso es lo mínimo exigible; con más, aplica el procedimiento completo (art. 115, modificado por la Ley 2466 de 2025; Circular 0048 de 2026 del Ministerio del Trabajo).</p></div></li>
           <li><div><h4>Trabajador sin justa causa</h4><p>Se paga la indemnización: en un contrato indefinido, por lo menos 30 días de salario el primer año (art. 64).</p></div></li>
-          <li><div><h4>Siempre</h4><p>Liquidación por escrito, paz y salvo, y entrega de los materiales y datos del club. Ante una denuncia, primero la separación preventiva (lección L4.3).</p></div></li>
+          <li><div><h4>Siempre</h4><p>Liquidación y pago de salarios y prestaciones al terminar: si se demoran, puede haber una indemnización por cada día de retardo (art. 65). Paz y salvo y entrega de los materiales y datos del club. Ante una denuncia, primero la separación preventiva: con un trabajador, otras funciones o licencia remunerada (lección L8.2).</p></div></li>
         </ol>`
     }
   ],
@@ -73,7 +74,8 @@ export default {
       ] },
       { nombre: 'Terminación', items: [
         { t: 'Sabemos cómo terminar cada vínculo: por escrito, con la causa y escuchando antes a la persona.', nota: 'Consulta con el asesor antes de terminar un contrato de trabajo.' },
-        { t: 'Al terminar, hacemos liquidación, paz y salvo y entrega de materiales y datos.', nota: 'Usa un acta sencilla.' }
+        { t: 'Antes de terminar un contrato de trabajo, verificamos que no haya embarazo, lactancia, incapacidad o condición de salud que exija autorización.', nota: 'CST arts. 239 y 240; Ley 361 de 1997, art. 26.' },
+        { t: 'Al terminar, pagamos la liquidación de inmediato y hacemos paz y salvo y entrega de materiales y datos.', nota: 'La demora en pagar genera indemnización (CST art. 65).' }
       ] }
     ],
     veredicto: r => r.si === r.total ? 'El club cumple con quienes trabajan en él.' : 'Empieza por la ARL de los contratistas: un accidente sin ARL es el riesgo más grande.'

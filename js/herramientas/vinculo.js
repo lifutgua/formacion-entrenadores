@@ -37,7 +37,7 @@ const OBLIGACIONES = {
   servicios: [
     'Contrato de prestación de servicios por escrito, con objeto, valor, plazo y entregables (lección L8.2).',
     'Que trabaje con autonomía: sin horario impuesto ni órdenes sobre cómo hacer su trabajo.',
-    'Pide la planilla de seguridad social antes de cada pago: cotiza salud y pensión sobre al menos el 40% del valor mensual (Ley 2277 de 2022, art. 89).',
+    'Pide la planilla de seguridad social antes de cada pago. Si gana un salario mínimo o más, cotiza salud y pensión sobre el 40% del valor mensual (Ley 2277 de 2022, art. 89); si gana menos, revisa el caso con el contador.',
     'Si el contrato dura más de un mes, el club lo afilia a la ARL (Ley 1562 de 2012, art. 2).',
     'Documento soporte o factura de cada pago, y retención si corresponde (lección L7.3).'
   ],
@@ -65,6 +65,8 @@ export function texto(d, usuario) {
     extra.push('Ojo: pagos periódicos y trabajo personal se acercan a un contrato de trabajo. Si además aparecen horario u órdenes, lo es.');
   if (r.tipo === 'voluntario' && d.pHorario === 'si' && d.pOrdenes === 'si')
     extra.push('Ojo: si algún día empieza a recibir pagos periódicos, con este horario y estas órdenes sería un contrato de trabajo.');
+  if (r.tipo === 'trabajo' && d.pPeriodico === 'si' && d.pHorario === 'si' && d.pOrdenes === 'si')
+    extra.push('Con pago periódico, horario impuesto y órdenes, probablemente es una relación laboral aunque se llame de otra forma. Consulta con un abogado laboral.');
   if (d.pEntrenador === 'si')
     extra.push('Como entrena, verifica su inscripción en el Registro de Entrenadores Deportivos del COCED (Ley 2210 de 2022, art. 7) y su consulta en el registro de inhabilidades (lección L4.1).');
   return `FICHA DE VINCULACIÓN
