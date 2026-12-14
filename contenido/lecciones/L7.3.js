@@ -23,7 +23,7 @@ export default {
       titulo: 'Qué soporte pedir',
       html: `<div class="cards">
           <div><h4>Si el que cobra factura</h4><p>Pide la factura electrónica a nombre del club, con su NIT. Es el caso de almacenes, empresas de transporte y proveedores formales.</p></div>
-          <div><h4>Si el que cobra no factura</h4><p>Cuando quien recibe el pago no está obligado a facturar (por ejemplo, un árbitro o un trabajador independiente), el club elabora un <b>documento soporte</b> (Estatuto Tributario, art. 771-2). Si el club es facturador electrónico, lo hace electrónico; si no, en papel (Resolución DIAN 167 de 2021, art. 3).</p></div>
+          <div><h4>Si el que cobra no factura</h4><p>Cuando quien recibe el pago no está obligado a facturar (por ejemplo, un árbitro de un amistoso que organiza el club, o un trabajador independiente; en los torneos, a los árbitros suele pagarlos la liga o el organizador), el club elabora un <b>documento soporte</b> (Estatuto Tributario, art. 771-2). Si el club es facturador electrónico, lo hace electrónico; si no, en papel (Resolución DIAN 167 de 2021, art. 3).</p></div>
           <div><h4>Siempre</h4><p>Un comprobante interno firmado por quien recibe la plata, con su documento, el concepto, la fecha y el valor. Pídele al contador el formato con los requisitos que exige la DIAN.</p></div>
         </div>`
     },
@@ -32,9 +32,10 @@ export default {
       html: `<ul>
           <li>El club con personería jurídica es una persona jurídica, y como tal es <b>agente de retención</b> cuando paga conceptos sujetos a retención, como honorarios o servicios (Estatuto Tributario, art. 368).</li>
           <li>Retener significa descontar una parte del pago y entregarla a la DIAN en una declaración mensual. Las bases y tarifas cambian; el contador te dice cuándo aplica.</li>
-          <li>Si el entrenador tiene contrato de trabajo, además hay seguridad social y prestaciones. Si tiene contrato de prestación de servicios de más de un mes, debe estar afiliado a la ARL (lección L5.2). Cómo contratar lo vemos en el capítulo L8.</li>
+          <li>Si un mes el club no hizo retenciones, pregúntale al contador si debe presentar la declaración de ese mes.</li>
+          <li>Si el entrenador tiene contrato de trabajo, además hay seguridad social y prestaciones. Ojo: si el pago es mensual y fijo, con horario y órdenes, puede existir un contrato de trabajo aunque el papel diga “prestación de servicios”. Si tiene contrato de prestación de servicios de más de un mes, debe estar afiliado a la ARL (lección L5.2). Cómo contratar lo vemos en el capítulo L8.</li>
         </ul>
-        <p class="tip">Pagar por transferencia deja rastro y protege al tesorero. Si tienes que pagar en efectivo, que siempre firme quien recibe.</p>`
+        <p class="tip">Pagar por transferencia deja rastro y protege al tesorero. Además, para la DIAN, un pago individual de una persona jurídica que supere 100 UVT (unos $5,2 millones en 2026) debe hacerse por medios financieros, o no se reconoce como gasto (Estatuto Tributario, art. 771-5, par. 2). Si tienes que pagar en efectivo, que siempre firme quien recibe.</p>`
     },
     {
       titulo: 'Rendir cuentas',
@@ -68,7 +69,7 @@ export default {
       ] },
       { nombre: 'Control', items: [
         { t: 'Cada pago lo autorizan dos directivos.', nota: 'Escríbelo en el reglamento del club.' },
-        { t: 'Preferimos pagar por transferencia desde la cuenta del club.', nota: 'Deja rastro y protege al tesorero.' },
+        { t: 'Pagamos por transferencia desde la cuenta del club, y siempre así los pagos de más de 100 UVT.', nota: 'Si no, la DIAN no los reconoce como gasto (art. 771-5).' },
         { t: 'Los soportes se archivan numerados y el tesorero rinde cuentas a la asamblea.', nota: 'Una carpeta por año.' }
       ] }
     ],
@@ -87,7 +88,7 @@ Recibí conforme (firma de quien recibe): ____________________`
 
   quiz: [
     {
-      q: 'El club le paga $80.000 a un árbitro independiente por pitar un amistoso. El árbitro no factura. ¿Qué soporte debe quedar?',
+      q: 'El club le paga $80.000 a un árbitro independiente por pitar un amistoso que organizó. El árbitro no factura. ¿Qué soporte debe quedar?',
       o: [
         ['Ninguno, porque es un pago pequeño.', 0, 'Todo pago necesita soporte para la contabilidad y para rendir cuentas.'],
         ['Un documento soporte elaborado por el club y un comprobante firmado por el árbitro.', 1, 'Correcto (Estatuto Tributario, art. 771-2; Resolución DIAN 167 de 2021).'],

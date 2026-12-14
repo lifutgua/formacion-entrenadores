@@ -26,14 +26,14 @@ export default {
           <li>Los clubes deportivos no están en la lista de entidades que no son contribuyentes (arts. 22 y 23). Y el reconocimiento deportivo es un trámite del deporte: no cambia el régimen tributario.</li>
           <li>Excepcionalmente, el club puede pedir a la DIAN que lo califique en el <b>Régimen Tributario Especial</b>. La promoción y el apoyo de las actividades deportivas es una actividad meritoria (art. 359, num. 8).</li>
         </ul>
-        <p class="tip"><b>Si tu club no tiene personería jurídica</b>, no es una entidad ante la DIAN: no tiene RUT propio ni declara. Pero la plata que maneja queda a nombre de personas, y eso les trae problemas a los directivos. Si el club recibe apoyos públicos, la Resolución 1286 de 2024 le exige personería y RUT (art. 23).</p>`
+        <p class="tip"><b>Si tu club no tiene personería jurídica</b>, no es una entidad ante la DIAN: no tiene RUT propio ni declara. La plata que maneja queda a nombre de personas: si las cuotas, rifas o donaciones pasan por la cuenta del tesorero, los bancos se las reportan a la DIAN como movimientos de él. Si sus consignaciones del año superan 1.400 UVT (unos $73 millones en 2026), queda obligado a declarar renta (Estatuto Tributario, art. 594-3), y la DIAN puede pedirle que explique de dónde salió la plata. Lleva un libro de caja con recibos y actas que prueben que la plata es del club, y saca la personería si el club maneja montos importantes. Si el club recibe apoyos públicos, la Resolución 1286 de 2024 le exige personería y RUT (art. 23).</p>`
     },
     {
       titulo: 'El Régimen Tributario Especial: qué da y qué pide',
       html: `<div class="cards">
           <div><h4>Lo que da</h4><p>Tributa solo sobre el excedente, a una tarifa del 20%, y ese excedente queda exento si se reinvierte en el objeto del club el año siguiente (arts. 356 y 358). Además, quien le dona puede descontar el 25% de la donación de su impuesto (art. 257).</p></div>
           <div><h4>Lo que pide</h4><p>Estar legalmente constituido, tener una actividad meritoria abierta a la comunidad y no repartir excedentes (art. 19). Se pide en el aplicativo web de la DIAN (art. 356-2).</p></div>
-          <div><h4>Lo que hay que mantener</h4><p>Actualizar el registro web cada año, en los primeros seis meses (art. 364-5). Si no se actualiza, el club puede perder la calificación.</p></div>
+          <div><h4>Lo que hay que mantener</h4><p>Actualizar el registro web cada año, en los primeros seis meses (art. 364-5). Si el club incumple los requisitos del régimen, pierde sus beneficios y vuelve a tributar como una sociedad (art. 364-3).</p></div>
         </div>
         <p>Si la DIAN no califica al club, este sigue en el régimen ordinario (art. 356-2).</p>`
     },
@@ -42,7 +42,7 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>RUT al día</h4><p>La inscripción se hace antes de empezar la actividad (art. 555-2). Cualquier cambio (dirección, representante legal, actividad) se actualiza dentro del mes siguiente. Si no, la sanción es de una UVT por día de retraso (art. 658-3).</p></div></li>
           <li><div><h4>Declaración de renta cada año</h4><p>El club declara cada año, sea ordinario o del régimen especial, aunque haya tenido muy pocos ingresos. Las fechas cambian cada año: revísalas en el calendario tributario de la DIAN.</p></div></li>
-          <li><div><h4>Sanciones</h4><p>Declarar tarde tiene sanción, y la mínima es de 10 UVT (art. 639): en 2026, unos $523.740, con la UVT en $52.374 (Resolución DIAN 238 de 2025).</p></div></li>
+          <li><div><h4>Sanciones</h4><p>Declarar tarde tiene sanción. Si no hay impuesto a cargo, se calcula sobre los ingresos brutos (art. 641), y la mínima es de 10 UVT (art. 639): en 2026, unos $523.740, con la UVT en $52.374 (Resolución DIAN 238 de 2025). Si el club declara antes de que la DIAN lo emplace, la sanción se reduce (art. 640).</p></div></li>
           <li><div><h4>Un contador</h4><p>Las declaraciones y la solicitud del régimen especial conviene hacerlas con un contador público. Pregunta en la liga o en el municipio si hay apoyo para clubes.</p></div></li>
         </ol>`
     }
@@ -70,12 +70,12 @@ export default {
         { t: 'Si estamos en el régimen especial, actualizamos el registro web en el primer semestre.', nota: 'Pon la fecha en el calendario del club.' }
       ] },
       { nombre: 'Declaraciones', items: [
-        { t: 'El club presentó la declaración de renta de todos los años desde que tiene RUT.', nota: 'Si falta alguna, preséntala cuanto antes con el contador: la sanción sigue creciendo.' },
+        { t: 'El club presentó la declaración de renta de todos los años desde que tiene RUT.', nota: 'Si falta alguna, preséntala cuanto antes con el contador: si declaras antes de que la DIAN te requiera, la sanción es menor.' },
         { t: 'Tenemos anotada la fecha de la próxima declaración.', nota: 'Calendario tributario de la DIAN.' },
         { t: 'La contabilidad y los soportes del año están ordenados para el contador.', nota: 'Lección L7.3.' }
       ] }
     ],
-    veredicto: r => r.si === r.total ? 'El club está al día con la DIAN.' : 'Empieza por lo atrasado: declaraciones sin presentar y RUT desactualizado.'
+    veredicto: (r, d) => (/sin/i.test((d && d.nit) || '') ? 'Ojo: sin personería, la plata del club queda a nombre de personas. Que no pase por la cuenta personal del tesorero, y lleva libro de caja con recibos y actas.\n' : '') + (r.si === r.total ? 'El club está al día con la DIAN.' : 'Empieza por lo atrasado: declaraciones sin presentar y RUT desactualizado.')
   },
 
   quiz: [
