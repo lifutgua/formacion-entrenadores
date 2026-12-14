@@ -23,7 +23,7 @@ export default {
       titulo: 'El municipio: reconocimiento vigente y al día',
       html: `<p>La Resolución 1286 de 2024 del Ministerio del Deporte reglamenta los clubes deportivos. Sobre el reconocimiento deportivo dice:</p>
         <ul>
-          <li><b>Dura cinco años</b> desde que queda en firme la resolución que lo otorga (art. 17). Antes de que venza hay que pedir la <b>renovación</b>.</li>
+          <li><b>Dura cinco años</b> desde que queda en firme la resolución que lo otorga (art. 17). “En firme” no es el día en que se firma: es cuando ya se notificó y pasó el plazo para presentar recursos. Antes de que venza hay que pedir la <b>renovación</b>.</li>
           <li>Si cambian los miembros de la administración o del control, hay que pedir la <b>actualización</b> (art. 20). No esperes a la renovación.</li>
           <li>Los <b>nuevos afiliados</b> se informan a la entidad que otorgó el reconocimiento dentro de los cinco días siguientes (arts. 18 a 20).</li>
           <li>La alcaldía revisa que el club siga cumpliendo los requisitos <b>como mínimo una vez al año</b>.</li>
@@ -57,12 +57,12 @@ export default {
     intro: 'Marca cómo está tu club en cada punto. La herramienta calcula cuándo vence el reconocimiento y te deja la lista de lo pendiente.',
     tituloSalida: 'OBLIGACIONES DEL CLUB ANTE CADA ENTIDAD',
     campos: [
-      { id: 'fechaReconocimiento', etiqueta: 'Fecha de la resolución del reconocimiento deportivo', tipo: 'date', ayuda: 'Está en la resolución que expidió la alcaldía. Si no la encuentras, pídela allá.' },
+      { id: 'fechaReconocimiento', etiqueta: 'Fecha en que quedó en firme la resolución (ejecutoria) del reconocimiento deportivo', tipo: 'date', ayuda: 'Si no la sabes, pregúntala en la oficina de deportes. Si solo tienes la fecha de la resolución, súmale un mes de margen.' },
       { id: 'fechaJunta', etiqueta: 'Fecha en que se eligió la junta actual', tipo: 'date' }
     ],
     vence: { campo: 'fechaReconocimiento', anos: 5, etiqueta: 'El reconocimiento vence el' },
     grupos: [
-      { nombre: 'Alcaldía (ente deportivo municipal)', items: [
+      { nombre: 'Alcaldía (ente deportivo municipal o distrital)', items: [
         { t: 'Tenemos la resolución del reconocimiento deportivo guardada (física y digital).', nota: 'Pide una copia en la entidad de deportes del municipio.' },
         { t: 'El reconocimiento está vigente.', nota: 'Si venció o está por vencer, prepara la renovación (lección L2.2).' },
         { t: 'Después del último cambio de junta pedimos la actualización.', nota: 'Pide la actualización con el acta de elección de los nuevos miembros.' },
@@ -99,11 +99,11 @@ export default {
       ]
     },
     {
-      q: 'La junta se eligió en febrero de 2025 y el reconocimiento se otorgó en junio de 2024. ¿Qué es correcto?',
+      q: 'La resolución del reconocimiento quedó en firme en junio de 2025 y la junta se eligió en febrero de 2026. ¿Qué es correcto?',
       o: [
-        ['El reconocimiento vence en junio de 2029 y el período de la junta termina en febrero de 2029.', 1, 'Correcto. El reconocimiento dura 5 años y el período de la junta 4. Son fechas distintas y hay que vigilar las dos.'],
-        ['Los dos vencen en febrero de 2029, porque el reconocimiento se ajusta al período de la junta.', 0, 'La norma dice expresamente que la vigencia del reconocimiento no coincide con el período de los directivos.'],
-        ['El reconocimiento vence en junio de 2028, porque dura lo mismo que el período de la junta: 4 años.', 0, 'El período de la junta es de 4 años, pero el reconocimiento dura 5 (Resolución 1286 de 2024, art. 17).']
+        ['El reconocimiento vence en junio de 2030 y el período de la junta termina en febrero de 2030.', 1, 'Correcto. El reconocimiento dura 5 años y el período de la junta 4. Son fechas distintas y hay que vigilar las dos.'],
+        ['Los dos vencen en febrero de 2030, porque el reconocimiento se ajusta al período de la junta.', 0, 'La norma dice expresamente que la vigencia del reconocimiento no coincide con el período de los directivos.'],
+        ['El reconocimiento vence en junio de 2029, porque dura lo mismo que el período de la junta: 4 años.', 0, 'El período de la junta es de 4 años, pero el reconocimiento dura 5 (Resolución 1286 de 2024, art. 17).']
       ]
     }
   ],

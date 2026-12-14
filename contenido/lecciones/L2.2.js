@@ -23,7 +23,7 @@ export default {
       titulo: 'Quién lo da, cuánto dura y cuándo se actualiza',
       html: `<ul>
           <li><b>Lo otorga</b> el alcalde del municipio donde tiene domicilio el club, a través de la entidad de deportes del municipio (art. 15). Esa misma entidad lo renueva, lo suspende o lo revoca.</li>
-          <li><b>Dura cinco años</b>, contados desde que queda en firme la resolución (art. 17).</li>
+          <li><b>Dura cinco años</b>, contados desde que queda en firme la resolución (art. 17): cuando ya se notificó y pasó el plazo para recursos, no el día en que se firmó.</li>
           <li>Se pide <b>actualización</b> cuando cambian los miembros de la administración o del control (art. 20), y se informan los <b>nuevos afiliados</b> dentro de los cinco días siguientes.</li>
           <li>Si un documento ya lo entregaste antes, sigue vigente y no ha cambiado, <b>no tienes que volver a adjuntarlo</b>: indícalo en la solicitud.</li>
         </ul>
@@ -49,7 +49,7 @@ export default {
     {
       titulo: 'Los dos documentos que más se olvidan',
       html: `<div class="cards">
-          <div><h4>La capacitación de los directivos</h4><p>El Decreto Ley 1228 de 1995 (art. 25) exige que los directivos acrediten formación en administración deportiva. Cuántas horas y qué certificados sirven depende de la reglamentación vigente y de lo que acepte tu municipio: <b>pregúntalo antes</b>. Si nadie en la junta la tiene, empiecen ya, porque es lo que más tarda.</p></div>
+          <div><h4>La capacitación de los directivos</h4><p>Los miembros de la administración deben acreditar un curso de mínimo 40 horas en administración deportiva (Resolución 1203 de 2025 del Ministerio del Deporte). Lo dictan el Ministerio, el Comité Olímpico Colombiano y otras entidades autorizadas. <b>Háganlo antes de la elección</b>: si eligen una junta sin capacitación, el problema aparece al radicar. Pregunta en la oficina de deportes o en el IDDG qué cursos y certificados aceptan.</p></div>
           <div><h4>El plan de desarrollo deportivo</h4><p>No tiene que ser largo. Basta con dejar claro qué categorías tiene el club, qué objetivos formativos tiene para los próximos años, dónde entrena y con qué recursos cuenta. Las lecciones del bloque Administrativo te ayudarán a armarlo.</p></div>
         </div>
         <p class="tip">Saca una copia de todo antes de radicar y pide que te sellen el recibido. Si te devuelven la carpeta, pide por escrito qué falta.</p>`
@@ -64,14 +64,14 @@ export default {
     campos: [
       { id: 'tramite', etiqueta: 'Trámite', placeholder: 'Otorgamiento, renovación o actualización' },
       { id: 'radicado', etiqueta: 'Fecha de radicación', tipo: 'date' },
-      { id: 'fechaResolucion', etiqueta: 'Fecha de la resolución (cuando llegue)', tipo: 'date' }
+      { id: 'fechaResolucion', etiqueta: 'Fecha en que quedó en firme la resolución (ejecutoria)', tipo: 'date', ayuda: 'Si no la sabes, pregúntala en la oficina de deportes. Si solo tienes la fecha de la resolución, súmale un mes de margen.' }
     ],
     requeridos: ['tramite'],
     vence: { campo: 'fechaResolucion', anos: 5, etiqueta: 'El reconocimiento vence el' },
     grupos: [
       { nombre: 'Solicitud y deportistas', items: [
         { t: '1. Solicitud firmada por el presidente o responsable.', nota: 'Pide el formato en la oficina de deportes o redáctala dirigida al alcalde.' },
-        { t: '2. Listado de deportistas con dirección y teléfono.', nota: 'Mínimo 10 deportistas en un club deportivo.' },
+        { t: '2. Listado de deportistas con dirección y teléfono.', nota: 'Mínimo 10 deportistas. Son datos de menores: ten la autorización firmada de cada familia.' },
         { t: '3. Resolución de afiliación de los que entraron después de la constitución.', nota: 'La expide el órgano de administración del club.' },
         { t: '7. Aceptación expresa de los deportistas (firmada por el representante legal si es menor).', nota: 'Un formato sencillo firmado por cada familia.' }
       ] },
@@ -82,8 +82,8 @@ export default {
         { t: '6. Tarjeta profesional del revisor fiscal (si el club tiene).', nota: 'Si el club no tiene revisor fiscal, marca “Listo”: no aplica.' }
       ] },
       { nombre: 'Funcionamiento', items: [
-        { t: '9. Certificados de capacitación de los directivos.', nota: 'Pregunta en la oficina de deportes qué certificados aceptan.' },
-        { t: '10. Dirección, teléfono y correo de la oficina y de la cancha.', nota: 'Si no hay oficina, usa la dirección del presidente.' },
+        { t: '9. Certificados de capacitación de los directivos (mínimo 40 horas).', nota: 'Resolución 1203 de 2025. Pregunta en la oficina de deportes qué certificados aceptan.' },
+        { t: '10. Dirección, teléfono y correo de la oficina y de la cancha.', nota: 'Si no hay oficina, usa la dirección del presidente. Ojo: quedará en el expediente, que es público.' },
         { t: '11. Plan de desarrollo deportivo.', nota: 'Categorías, objetivos, escenario y recursos.' }
       ] }
     ],

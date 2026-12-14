@@ -26,16 +26,16 @@ export default {
           <li>No puede afiliarse a la liga ni jugar sus torneos oficiales.</li>
           <li>No accede a los beneficios que exigen reconocimiento vigente (Resolución 1286 de 2024, art. 16).</li>
           <li>No puede recibir recursos públicos.</li>
-          <li>Cualquier problema (una lesión, una deuda, un conflicto con una familia) recae sobre la persona que lo dirige, porque no hay una organización detrás.</li>
+          <li>No tiene órganos ni reglas escritas: las decisiones dependen de quien lo dirige, y cualquier conflicto con una familia se resuelve “de palabra”.</li>
         </ul>
-        <p class="tip">Legalizarse no es un trámite para la alcaldía: es la manera de que el club no dependa de una sola persona.</p>`
+        <p class="tip">El reconocimiento hace que el club exista en el sistema deportivo, pero <b>no lo convierte en una persona jurídica</b>. La personería jurídica es la que lo separa como entidad con patrimonio propio. Sin ella, ante una deuda o una demanda por una lesión responden los directivos y asociados. Para cubrir accidentes y responsabilidad civil, considera además una póliza (capítulo L5).</p>`
     },
     {
       titulo: 'Tres figuras posibles',
       html: `<div class="cards">
-          <div><h4>Club deportivo</h4><p>Para un solo deporte. Necesita <b>mínimo 10 deportistas inscritos</b> (Resolución 1286 de 2024, art. 3). Es la figura de la mayoría de clubes de fútbol.</p></div>
-          <div><h4>Club promotor</h4><p>Fomenta varios deportes y puede inscribir cualquier número plural de deportistas. Lo promueve la entidad de deportes del municipio cuando no hay deportistas suficientes para un club deportivo.</p></div>
-          <div><h4>Club de una entidad no deportiva</h4><p>Un colegio, una caja de compensación, una junta de acción comunal o una empresa pueden tener su club sin cambiar su propia estructura (Decreto Ley 1228 de 1995, art. 2).</p></div>
+          <div><h4>Club deportivo</h4><p>Para un solo deporte. Necesita <b>mínimo 10 deportistas inscritos</b>, u 8 si es un club de personas con discapacidad (Resolución 1286 de 2024, art. 3). Es la figura de la mayoría de clubes de fútbol.</p></div>
+          <div><h4>Club promotor</h4><p>Fomenta varios deportes y puede inscribir cualquier número plural de deportistas. Lo promueve la entidad de deportes del municipio. Hay un límite: en los municipios de categorías tercera a sexta, máximo uno por municipio; en los de categoría especial, primera y segunda, uno por comuna y uno por corregimiento (art. 3). Pregunta en la alcaldía si ya existe uno.</p></div>
+          <div><h4>Club de una entidad no deportiva</h4><p>Un colegio, una caja de compensación, una junta de acción comunal o una empresa pueden tener su club sin cambiar su propia estructura (Decreto Ley 1228 de 1995, art. 2). La Resolución 1286 de 2024 les pide documentos distintos, como el certificado de existencia de la entidad o el nombramiento del rector (arts. 12 y 18).</p></div>
         </div>
         <p class="tip">¿Tu escuela funciona dentro de un colegio o con la junta de acción comunal? Pregunta si te sirve la tercera figura: usa la personería de esa entidad y el trámite es distinto.</p>`
     },
@@ -44,7 +44,7 @@ export default {
       html: `<p>Para funcionar como club deportivo en el municipio se necesita (Resolución 1286 de 2024, art. 12):</p>
         <ol class="ladder">
           <li><div><h4>Acta de constitución</h4><p>Con los fundadores, los estatutos aprobados y los órganos elegidos.</p></div></li>
-          <li><div><h4>Listado de deportistas y su aceptación expresa</h4><p>Si el jugador es menor de edad, la solicitud de afiliación la presenta su papá, mamá o representante legal (art. 6).</p></div></li>
+          <li><div><h4>Listado de deportistas y su aceptación expresa</h4><p>Si el jugador es menor de edad, la solicitud de afiliación la presenta su papá, mamá o representante legal (art. 6). Ese listado tiene datos personales de menores: pide a las familias autorización por escrito para tratarlos (Ley 1581 de 2012) y guárdalo con cuidado.</p></div></li>
           <li><div><h4>Declaración antidopaje y estatutos</h4><p>Los estatutos los vemos en la lección L2.3.</p></div></li>
           <li><div><h4>Reconocimiento deportivo</h4><p>Lo otorga el alcalde a través de la entidad de deportes del municipio. El paso a paso está en la lección L2.2.</p></div></li>
         </ol>
@@ -70,7 +70,12 @@ export default {
       ] },
       { nombre: 'Órganos del club', items: [
         { t: 'Hay un presidente o una junta elegida por la asamblea.', nota: 'Elígelos en la asamblea y déjalo en el acta.' },
-        { t: 'Hay comisión disciplinaria de 3 miembros.', nota: 'Dos los elige la asamblea y uno la administración.' }
+        { t: 'Hay comisión disciplinaria de 3 miembros.', nota: 'Dos los elige la asamblea y uno la administración.' },
+        { t: 'Los directivos tienen certificado vigente de capacitación en administración deportiva (mínimo 40 horas).', nota: 'Inscríbanse en un curso antes de la elección (lección L2.2).' }
+      ] },
+      { nombre: 'Protección de los jugadores', items: [
+        { t: 'Consultamos el registro de inhabilidades por delitos sexuales contra menores de todos los adultos que trabajan con los jugadores.', nota: 'Entrenadores, asistentes, utileros, transportadores y voluntarios (lección L2.3).' },
+        { t: 'Las familias firmaron autorización para el uso de datos e imagen de los jugadores.', nota: 'Prepara un formato sencillo; lo profundizamos en el capítulo L6.' }
       ] },
       { nombre: 'Reconocimiento y competencia', items: [
         { t: 'El club tiene reconocimiento deportivo vigente.', nota: 'Sigue el paso a paso de la lección L2.2.' },
