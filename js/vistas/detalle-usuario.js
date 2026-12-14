@@ -2,7 +2,7 @@
 import { llamar } from '../api.js';
 import { esc, fecha, hace, duracion } from '../ui.js';
 import { encabezado, montarEncabezado } from '../componentes/encabezado.js';
-import { BLOQUES, INDUCCION } from '../../contenido/catalogo.js';
+import { LECCIONES, INDUCCION } from '../../contenido/catalogo.js';
 
 const EVENTOS = {
   registro: 'Creó su cuenta',
@@ -33,7 +33,7 @@ export async function render(el, { id }) {
   const prog = {};
   r.progreso.forEach(p => { prog[p.leccionId] = p; });
 
-  const lecciones = BLOQUES[0].lecciones;
+  const lecciones = LECCIONES;
   const modulos = await Promise.all(lecciones.map(async l => {
     const L = (await import(`../../contenido/lecciones/${l.id}.js`)).default;
     const h = await import(`../herramientas/${L.herramienta.tipo}.js`);
@@ -85,7 +85,7 @@ export async function render(el, { id }) {
       ${modulos.map(({ l, L, h }) => {
         const p = prog[l.id];
         const datos = p && p.datos && Object.keys(p.datos).length ? p.datos : null;
-        const listo = datos && h.listo ? h.listo(datos) : false;
+        const listo = datos && h.listo ? h.listo(datos, L.herramienta) : false;
         return `<details><summary><b>${esc(l.producto)}</b> · ${datos ? (listo ? '<span class="chip ok">Listo</span>' : '<span class="chip curso">Incompleto</span>') : '<span class="chip">Sin empezar</span>'}</summary>
           ${datos ? `<pre class="producto-texto">${esc(h.texto(datos, u, L.herramienta))}</pre>` : ''}</details>`;
       }).join('')}

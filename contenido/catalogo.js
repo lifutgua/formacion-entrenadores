@@ -4,6 +4,9 @@
  *   1. Crea su archivo en contenido/lecciones/<ID>.js (copia uno existente como plantilla).
  *   2. Agrégala aquí en la lista "lecciones" de su bloque.
  *   3. Si el bloque estaba en "próximamente", cambia disponible a true.
+ * En los bloques temáticos, "cap" es el número del capítulo (1 = primer elemento de "capitulos")
+ * y el id sigue el formato <letra><capítulo>.<lección>, por ejemplo L2.3.
+ * Los bloques temáticos se abren cuando el entrenador termina la inducción.
  */
 export const BLOQUES = [
   {
@@ -21,11 +24,18 @@ export const BLOQUES = [
   },
   {
     id: 'legal',
+    letra: 'L',
     nombre: 'Bloque Legal',
-    disponible: false,
+    disponible: true,
     descripcion: 'Legalización del club, afiliaciones, seguros, datos, contratación y derechos de formación.',
     capitulos: ['Estructura del fútbol en Colombia', 'Constitución y legalización del club', 'Afiliación e inscripción', 'Protección del menor (profundización)', 'Salud y seguros', 'Datos e imagen', 'Tributación', 'Contratación', 'Derechos de formación', 'Disciplina deportiva'],
-    lecciones: []
+    lecciones: [
+      { id: 'L1.1', cap: 1, titulo: 'Quién es quién en el fútbol colombiano', minutos: 10, producto: 'Mapa de entidades del club' },
+      { id: 'L1.2', cap: 1, titulo: 'Dónde está tu club y qué te exige cada entidad', minutos: 11, producto: 'Obligaciones del club ante cada entidad' },
+      { id: 'L2.1', cap: 2, titulo: 'Club de hecho o club legal: por qué legalizarse', minutos: 10, producto: 'Diagnóstico legal del club' },
+      { id: 'L2.2', cap: 2, titulo: 'Reconocimiento deportivo paso a paso', minutos: 13, producto: 'Checklist del reconocimiento deportivo' },
+      { id: 'L2.3', cap: 2, titulo: 'Estatutos y junta directiva que funcionen de verdad', minutos: 12, producto: 'Estructura directiva del club' }
+    ]
   },
   {
     id: 'administrativo',
@@ -53,6 +63,12 @@ export const LECCIONES = BLOQUES.flatMap(b => b.lecciones.map((l, i) => Object.a
 export function leccionPorId(id) {
   return LECCIONES.find(l => l.id === id) || null;
 }
+
+/** Lecciones de un capítulo de un bloque temático. */
+export const leccionesDeCapitulo = (bloque, cap) => bloque.lecciones.filter(l => l.cap === cap);
+
+/** Bloques temáticos (todo menos la inducción). */
+export const TEMATICOS = BLOQUES.slice(1);
 
 export function siguienteLeccion(id) {
   const l = leccionPorId(id);

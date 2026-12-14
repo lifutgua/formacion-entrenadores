@@ -82,3 +82,16 @@
 .actividad{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px;font-size:15px}
 .actividad li{display:flex;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
 .actividad li span:last-child{color:var(--soft);white-space:nowrap}
+
+/* bloques temáticos en el inicio */
+.capitulo{margin-top:22px}
+.capitulo>h3{display:flex;align-items:center;gap:10px;font-size:22px}
+.capitulo>h3 span{background:var(--gold);color:#1d2a10;border-radius:8px;padding:2px 8px;font-size:17px}
+.lista-lecciones .k.cod{font-size:15px}
+.lista-lecciones li.bloqueada{opacity:.7}
+.aviso-bloqueo{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--card);border-left:4px solid var(--gold);font-weight:600}
+.proximos{margin-top:18px;background:var(--card);border-radius:14px;padding:14px 16px}
+.proximos summary{cursor:pointer;font-weight:700;min-height:28px}
+.proximos ul{margin:10px 0 0;padding-left:0;list-style:none;display:grid;gap:6px;color:var(--soft)}
+.proximos b{color:var(--hi);margin-right:6px}
+.bloque h3 a{color:inherit}

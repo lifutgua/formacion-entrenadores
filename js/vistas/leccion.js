@@ -18,7 +18,8 @@ import { encabezado, montarEncabezado } from '../componentes/encabezado.js';
 import { pizarraLeccion } from '../componentes/ilustraciones.js';
 import { montarQuiz } from '../componentes/quiz.js';
 import { montarReto } from '../componentes/reto.js';
-import { leccionPorId, siguienteLeccion, INDUCCION } from '../../contenido/catalogo.js';
+import { leccionPorId, siguienteLeccion, INDUCCION, induccionCompleta, leccionesDeCapitulo } from '../../contenido/catalogo.js';
+import { todoProgreso } from '../estado.js';
 
 export async function render(el, { id }, consulta) {
   const info = leccionPorId(id);
@@ -27,8 +28,20 @@ export async function render(el, { id }, consulta) {
     montarEncabezado(el);
     return;
   }
-  const L = (await import(`../../contenido/lecciones/${id}.js`)).default;
   const usuario = sesion.usuario();
+  // Los bloques temáticos se abren al terminar la inducción (coordinación y administración pueden verlos siempre).
+  if (!INDUCCION.includes(id) && usuario.rol === 'usuario' && !induccionCompleta(todoProgreso())) {
+    const falta = INDUCCION.find(x => !(prog(x) && prog(x).estado === 'completada'));
+    el.innerHTML = `${encabezado('/inicio')}<main class="band"><div class="wrap narrow" style="display:grid;gap:14px">
+      <span class="tag">${esc(info.bloque.nombre)}</span>
+      <h2>Primero termina la inducción</h2>
+      <p>Esta lección se abre cuando completes las 4 lecciones de la inducción. Te falta empezar o terminar la <b>${esc(falta)}</b>.</p>
+      <div class="row"><a class="btn gold" href="#/leccion/${falta}">Ir a la ${esc(falta)}</a><a class="btn ghost" href="#/inicio">Volver al inicio</a></div>
+    </div></main>`;
+    montarEncabezado(el);
+    return;
+  }
+  const L = (await import(`../../contenido/lecciones/${id}.js`)).default;
   let p = prog(id);
   if (!p) {
     try { p = await guardar(id, {}); } catch (e) { aviso('No se pudo registrar el inicio de la lección: ' + e.message, 'error'); }
@@ -41,7 +54,7 @@ export async function render(el, { id }, consulta) {
   <div class="leccion">
     <header class="band hero"><div class="wrap">
       <div>
-        <div class="crumb"><a href="#/inicio">${esc(info.bloque.nombre)}</a> · <b>Lección ${info.indice + 1} de ${info.bloque.lecciones.length}</b></div>
+        <div class="crumb">${miga(info)}</div>
         <h1>${esc(info.titulo)}</h1>
         <p class="lead">${esc(L.lead)}</p>
         <div class="meta-chips">
@@ -140,9 +153,10 @@ export async function render(el, { id }, consulta) {
     const hecha = actual && actual.estado === 'completada';
     const caja = el.querySelector('#siguiente');
     const finInduccion = !sig && INDUCCION.includes(id);
+    const finBloque = !sig && !finInduccion;
     caja.innerHTML = sig
       ? `<b>Siguiente lección</b><span>${esc(sig.id)} · ${esc(sig.titulo)}</span><a class="btn gold" href="#/leccion/${sig.id}">${hecha ? 'Ir a la siguiente' : 'Ver la siguiente'}</a>`
-      : `<b>${finInduccion ? 'Fin de la inducción' : 'Fin del bloque'}</b><span>${hecha ? 'Completaste la última lección. ¡Bien hecho!' : 'Termina el quiz para completar esta lección.'}</span><a class="btn gold" href="#/inicio">Volver al inicio</a>`;
+      : `<b>${finInduccion ? 'Fin de la inducción' : finBloque ? 'Por ahora, fin del bloque' : 'Fin del bloque'}</b><span>${hecha ? (finInduccion ? 'Completaste la inducción. Ya se abrieron los bloques temáticos en tu inicio.' : finBloque ? 'Completaste la última lección publicada. Pronto se abren nuevos capítulos.' : 'Completaste la última lección. ¡Bien hecho!') : 'Termina el quiz para completar esta lección.'}</span><a class="btn gold" href="#/inicio">Volver al inicio</a>`;
   };
   pintarSiguiente();
 
@@ -206,4 +220,13 @@ export async function render(el, { id }, consulta) {
     document.removeEventListener('visibilitychange', alOcultar);
     if (segundos >= 5) guardar(id, { segundos: tomarSegundos() }).catch(() => {});
   };
+}
+
+/** Miga de pan: bloque, y en los bloques temáticos también el capítulo y la posición dentro de él. */
+function miga(info) {
+  const b = info.bloque;
+  if (!info.cap) return `<a href="#/inicio">${esc(b.nombre)}</a> · <b>Lección ${info.indice + 1} de ${b.lecciones.length}</b>`;
+  const delCap = leccionesDeCapitulo(b, info.cap);
+  const pos = delCap.findIndex(l => l.id === info.id) + 1;
+  return `<a href="#/inicio">${esc(b.nombre)}</a> · ${esc(b.letra + info.cap)}. ${esc(b.capitulos[info.cap - 1])} · <b>Lección ${pos} de ${delCap.length}</b>`;
 }

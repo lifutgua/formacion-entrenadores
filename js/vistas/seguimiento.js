@@ -4,7 +4,7 @@ import { esc, fecha, hace, descargar } from '../ui.js';
 import { encabezado, montarEncabezado } from '../componentes/encabezado.js';
 import { columnas, barras, mapaCalor, activarTooltips } from '../componentes/graficos.js';
 import * as E from '../estadisticas.js';
-import { INDUCCION } from '../../contenido/catalogo.js';
+import { INDUCCION, LECCIONES } from '../../contenido/catalogo.js';
 
 const PESTANAS = [['resumen', 'Resumen'], ['entrenadores', 'Entrenadores'], ['lecciones', 'Lecciones'], ['uso', 'Uso de la plataforma']];
 // Lo que se elige en el panel se recuerda mientras la pestaña del navegador esté abierta.
@@ -15,7 +15,7 @@ export async function render(el) {
   montarEncabezado(el);
   const [datos, quizzes] = await Promise.all([
     llamar('panel'),
-    Promise.all(INDUCCION.map(id => import(`../../contenido/lecciones/${id}.js`).then(m => [id, m.default.quiz]))).then(Object.fromEntries)
+    Promise.all(LECCIONES.map(l => import(`../../contenido/lecciones/${l.id}.js`).then(m => [l.id, m.default.quiz]))).then(Object.fromEntries)
   ]);
 
   el.querySelector('main').innerHTML = `<div class="wrap">

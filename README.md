@@ -81,14 +81,14 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 | `js/ui.js` | Utilidades: escape de HTML, avisos, fechas, copiar, CSV |
 | `js/componentes/` | Encabezado, formularios, quiz, reto, gráficos, ilustraciones |
 | `js/vistas/` | Una pantalla por archivo: entrar, registro, inicio, lección, perfil, seguimiento, detalle-usuario, admin |
-| `js/herramientas/` | La herramienta interactiva de cada lección (`montar`, `texto`, `listo`) |
+| `js/herramientas/` | La herramienta interactiva de cada lección (`montar`, `texto`, `listo`). `checklist.js` es genérica: una lista de verificación que se configura desde la lección |
 | `contenido/catalogo.js` | Bloques, capítulos y lecciones publicadas |
-| `contenido/lecciones/I1.js…I4.js` | Contenido de cada lección (textos, quiz, reto) |
+| `contenido/lecciones/` | Contenido de cada lección (textos, quiz, reto): inducción `I1…I4` y bloque Legal `L1.1…L2.3` |
 | `apps-script/` | Backend: acciones, autenticación, progreso, panel e instalación |
 
 ### Para agregar una lección (siguientes fases)
 1. Copia `contenido/lecciones/I1.js` con el nuevo ID (por ejemplo, `L1.1.js`) y cambia el contenido.
-2. Si usa una herramienta nueva, créala en `js/herramientas/` con `montar`, `texto` y `listo` (mira `base.js`).
+2. Si usa una herramienta nueva, créala en `js/herramientas/` con `montar`, `texto` y `listo` (mira `base.js`). Para una lista de verificación, usa `tipo: 'checklist'` y configúrala en la lección (ejemplo: `L2.2.js`).
 3. Regístrala en `contenido/catalogo.js` y marca el bloque como `disponible: true`.
 
 ### Dónde buscar un error
