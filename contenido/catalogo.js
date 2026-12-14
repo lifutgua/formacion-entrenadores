@@ -40,7 +40,10 @@ export const BLOQUES = [
       { id: 'L3.3', cap: 3, titulo: 'Inscribir jugadores en los torneos', minutos: 15, producto: 'Planilla de inscripción por categorías' },
       { id: 'L4.1', cap: 4, titulo: 'Adultos de confianza: verificar a quien trabaja con los jugadores', minutos: 12, producto: 'Registro de adultos verificados' },
       { id: 'L4.2', cap: 4, titulo: 'Entrenar sin maltrato', minutos: 12, producto: 'Revisión de prácticas del entrenamiento' },
-      { id: 'L4.3', cap: 4, titulo: 'Cuando hay un caso: denunciar, proteger y no revictimizar', minutos: 13, producto: 'Protocolo del club ante un caso' }
+      { id: 'L4.3', cap: 4, titulo: 'Cuando hay un caso: denunciar, proteger y no revictimizar', minutos: 13, producto: 'Protocolo del club ante un caso' },
+      { id: 'L5.1', cap: 5, titulo: 'La salud de los jugadores: EPS, certificado médico y datos de salud', minutos: 12, producto: 'Requisitos de salud del club' },
+      { id: 'L5.2', cap: 5, titulo: 'Seguros y responsabilidad del club', minutos: 13, producto: 'Revisión de la póliza del club' },
+      { id: 'L5.3', cap: 5, titulo: 'Después de una lesión: informe, reclamación y regreso', minutos: 11, producto: 'Protocolo después de una lesión' }
     ]
   },
   {

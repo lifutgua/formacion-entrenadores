@@ -7,6 +7,7 @@
  *   grupos        [{ nombre, items: [{ t, nota? }] }]  nota: qué hacer si falta
  *   vence         { campo, anos, etiqueta }  calcula una fecha de vencimiento a partir de un campo fecha (opcional)
  *   veredicto     función (resumen) → texto final (opcional). resumen: { si, tramite, no, sinMarcar, total }
+ *   anexo         texto fijo que se agrega al final del producto, por ejemplo un formato para imprimir (opcional)
  */
 import { esc } from '../ui.js';
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
@@ -51,6 +52,7 @@ export function texto(d, usuario, config) {
   lineas.push('', `Listo: ${r.si} de ${r.total} · En trámite: ${r.tramite} · Pendiente: ${r.no + r.sinMarcar}`);
   if (typeof config.veredicto === 'function' && !r.sinMarcar) lineas.push(config.veredicto(r, d));
   lineas.push('', '[✓] listo  [~] en trámite  [ ] falta  [?] sin revisar');
+  if (config.anexo) lineas.push('', '────────────────────────────', config.anexo);
   return lineas.join('\n');
 }
 
