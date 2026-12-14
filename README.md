@@ -83,7 +83,7 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 | `js/vistas/` | Una pantalla por archivo: entrar, registro, inicio, lección, perfil, seguimiento, detalle-usuario, admin |
 | `js/herramientas/` | La herramienta interactiva de cada lección (`montar`, `texto`, `listo`). `checklist.js` es genérica: una lista de verificación que se configura desde la lección |
 | `contenido/catalogo.js` | Bloques, capítulos y lecciones publicadas |
-| `contenido/lecciones/` | Contenido de cada lección (textos, quiz, reto): inducción `I1…I4` y bloque Legal `L1.1…L5.3` |
+| `contenido/lecciones/` | Contenido de cada lección (textos, quiz, reto): inducción `I1…I4` y bloque Legal `L1.1…L6.3` |
 | `apps-script/` | Backend: acciones, autenticación, progreso, panel e instalación |
 
 ### Para agregar una lección (siguientes fases)

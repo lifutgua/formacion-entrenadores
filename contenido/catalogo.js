@@ -43,7 +43,10 @@ export const BLOQUES = [
       { id: 'L4.3', cap: 4, titulo: 'Cuando hay un caso: denunciar, proteger y no revictimizar', minutos: 13, producto: 'Protocolo del club ante un caso' },
       { id: 'L5.1', cap: 5, titulo: 'La salud de los jugadores: EPS, certificado médico y datos de salud', minutos: 12, producto: 'Requisitos de salud del club' },
       { id: 'L5.2', cap: 5, titulo: 'Seguros y responsabilidad del club', minutos: 13, producto: 'Revisión de la póliza del club' },
-      { id: 'L5.3', cap: 5, titulo: 'Después de una lesión: informe, reclamación y regreso', minutos: 11, producto: 'Protocolo después de una lesión' }
+      { id: 'L5.3', cap: 5, titulo: 'Después de una lesión: informe, reclamación y regreso', minutos: 11, producto: 'Protocolo después de una lesión' },
+      { id: 'L6.1', cap: 6, titulo: 'Los datos de los jugadores: qué pedir, cómo guardarlos y hasta cuándo', minutos: 12, producto: 'Inventario de datos del club' },
+      { id: 'L6.2', cap: 6, titulo: 'La autorización de las familias', minutos: 11, producto: 'Formato de autorización de datos e imagen' },
+      { id: 'L6.3', cap: 6, titulo: 'Fotos, videos y redes sociales del club', minutos: 12, producto: 'Reglas de publicación del club' }
     ]
   },
   {
