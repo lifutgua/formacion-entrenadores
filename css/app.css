@@ -4,7 +4,11 @@
 .top{background:var(--pitch2);color:#fff;padding:0 max(5vw,16px);position:sticky;top:0;z-index:20}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
 .top .marca{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
-.top .marca svg{width:30px;height:30px;flex:none}
+.top .marca img{width:44px;height:44px;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.top .marca span{display:grid;line-height:1.05}
+.top .marca b{font-size:22px;letter-spacing:.02em}
+.top .marca small{font:600 13px Barlow,sans-serif;color:#cfe8d6}
+@media(max-width:480px){.top .marca small{display:none}}
 .top nav{display:flex;gap:2px;flex-wrap:wrap}
 .top nav a{color:#dcefe2;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;min-height:40px;display:flex;align-items:center}
 .top nav a:hover,.top nav a.activa{background:rgba(255,255,255,.12);color:#fff}
@@ -16,8 +20,14 @@
 /* acceso: entrar y registro */
 .auth{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh}
 @media(max-width:900px){.auth{grid-template-columns:minmax(0,1fr)}}
-.auth-arte{background:var(--pitch);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:16px}
-.auth-arte .marca{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;color:var(--gold)}
+.auth-arte{background:var(--pitch);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.auth-arte .liga{display:flex;align-items:center;gap:18px}
+.auth-arte .liga img{width:168px;height:168px;flex:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+.auth-arte .liga div{display:grid;gap:2px}
+.auth-arte .liga b{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:34px;line-height:1;letter-spacing:.03em}
+.auth-arte .liga span{color:#e9f6ec;font-size:17px;font-weight:600}
+.auth-arte .marca{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;color:var(--gold)!important}
+@media(max-width:900px){.auth-arte .liga img{width:96px;height:96px}}
 .auth-arte .lead{font-size:19px;color:#e9f6ec;max-width:30em;margin:0}
 .auth-arte svg{width:100%;max-width:560px;height:auto;border-radius:14px}
 @media(max-width:900px){.auth-arte svg{display:none}}

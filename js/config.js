@@ -8,6 +8,9 @@
 export const CONFIG = {
   API_URL: 'https://script.google.com/macros/s/AKfycbxKcDt-ZMxQZ1J7efya88UqyjqVWdLqw-RAtKYMumFR0RIwShH4gbRXfLaeo8J43kWR/exec',
   NOMBRE: 'Formación de entrenadores',
+  LIGA: 'Liga de Fútbol de La Guajira',
+  SIGLA: 'LIFUTGUA',
+  LOGO: 'img/logo-lifutgua.png',
   CATEGORIAS: ['Sub-7', 'Sub-9', 'Sub-11', 'Sub-13', 'Sub-15', 'Sub-17'],
   TOTAL_LECCIONES_PROGRAMA: 94
 };

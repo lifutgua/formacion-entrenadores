@@ -1,4 +1,6 @@
-# Plataforma de formación de entrenadores · Fase 1
+# LIFUTGUA · Plataforma de formación de entrenadores · Fase 1
+
+Plataforma de la Liga de Fútbol de La Guajira.
 
 Sitio estático para GitHub Pages con backend en Google Apps Script y una hoja de cálculo de Google como base de datos.
 
@@ -59,12 +61,13 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 
 | Carpeta / archivo | Qué hace |
 |---|---|
-| `index.html` | Página única; carga los estilos y `js/app.js` |
+| `index.html` | Página única: carga los estilos y `js/app.js`, e incluye el pie de página con los derechos de autor |
+| `img/` | Escudo de la Liga (`logo-lifutgua.png`, sin fondo) e íconos del navegador |
 | `css/base.css` | Colores, tipografía, formularios, botones |
 | `css/app.css` | Barra superior, acceso, registro, dashboard del entrenador |
 | `css/leccion.css` | Lecciones: momentos, ideas, herramientas, quiz, reto |
 | `css/panel.css` | Panel de seguimiento, gráficos, tablas, administración |
-| `js/config.js` | **URL del backend** y ajustes generales |
+| `js/config.js` | **URL del backend**, nombre de la liga, sigla y ruta del escudo |
 | `js/app.js` | Registro de rutas y arranque |
 | `js/router.js` | Navegación por `#/ruta` |
 | `js/api.js` | Llamadas al backend (o al modo demo) |
@@ -90,3 +93,7 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 - Una pantalla falla → su archivo en `js/vistas/`.
 - Un texto de lección está mal → `contenido/lecciones/`.
 - Un dato no se guarda o el servidor rechaza algo → `apps-script/` (el mensaje de error dice qué validación falló). Revisa también **Ejecuciones** en el editor de Apps Script.
+
+---
+
+© Desarrollo por Hector Jose Carrillo Britto para la Liga de Fútbol de La Guajira. Todos los derechos reservados. 2026

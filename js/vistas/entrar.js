@@ -5,16 +5,14 @@ import { sesion } from '../sesion.js';
 import { cargarProgreso } from '../estado.js';
 import { ir } from '../router.js';
 import { esc, ocupado } from '../ui.js';
-import { portada } from '../componentes/ilustraciones.js';
 import { campoClave, montarCamposClave } from '../componentes/formulario.js';
 
 export function render(el) {
   el.innerHTML = `<div class="auth">
     <section class="auth-arte band">
-      <div class="marca">${esc(CONFIG.NOMBRE)}</div>
+      <div class="liga"><img src="${CONFIG.LOGO}" alt="Escudo de la ${esc(CONFIG.LIGA)}" width="168" height="168"><div><b>${esc(CONFIG.SIGLA)}</b><span>${esc(CONFIG.LIGA)}</span><span class="marca">${esc(CONFIG.NOMBRE)}</span></div></div>
       <h1>Formación práctica para entrenadores de fútbol formativo</h1>
       <p class="lead">Lecciones de 10 minutos para el día a día del club: la cancha, las familias y la gestión. Aprendes hoy y lo aplicas en el próximo entrenamiento.</p>
-      ${portada()}
     </section>
     <section class="auth-form band">
       <form id="f" class="tarjeta" novalidate>
