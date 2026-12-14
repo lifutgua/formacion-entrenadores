@@ -49,7 +49,10 @@ export const BLOQUES = [
       { id: 'L6.3', cap: 6, titulo: 'Fotos, videos y redes sociales del club', minutos: 12, producto: 'Reglas de publicación del club' },
       { id: 'L7.1', cap: 7, titulo: 'El club ante la DIAN: RUT, régimen y declaración de renta', minutos: 13, producto: 'Calendario tributario del club' },
       { id: 'L7.2', cap: 7, titulo: 'La plata del club: cuotas, ventas, donaciones y rifas', minutos: 12, producto: 'Reglas para manejar el dinero del club' },
-      { id: 'L7.3', cap: 7, titulo: 'Pagar a entrenadores, árbitros y proveedores: soportes y retenciones', minutos: 11, producto: 'Procedimiento de pagos del club' }
+      { id: 'L7.3', cap: 7, titulo: 'Pagar a entrenadores, árbitros y proveedores: soportes y retenciones', minutos: 11, producto: 'Procedimiento de pagos del club' },
+      { id: 'L8.1', cap: 8, titulo: 'Voluntario, contratista o trabajador: cómo vincular a quien entrena', minutos: 13, producto: 'Ficha de vinculación de cada persona' },
+      { id: 'L8.2', cap: 8, titulo: 'El acuerdo por escrito: qué debe decir', minutos: 11, producto: 'Minuta de contrato o de acuerdo de voluntariado' },
+      { id: 'L8.3', cap: 8, titulo: 'Seguridad social, pagos y terminación', minutos: 12, producto: 'Lista de cumplimiento laboral del club' }
     ]
   },
   {

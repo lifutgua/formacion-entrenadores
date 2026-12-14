@@ -100,3 +100,7 @@ nav.steps small{font-weight:400;color:#a9cdb4;font-size:13px}
 .confirma{display:flex;gap:10px;align-items:flex-start;font-weight:600;cursor:pointer}
 .confirma input{width:22px;height:22px;flex:none;margin-top:2px}
 @media(max-width:720px){.estados{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.estados label{justify-content:center;min-height:44px;padding:4px 6px;gap:5px;font-size:14px;white-space:nowrap}.estados input{width:16px;height:16px;margin:0;flex:none}}
+.pregunta-sn{grid-template-columns:repeat(2,max-content);column-gap:24px}
+.pregunta-sn legend{grid-column:1/-1}
+.pregunta-sn label{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:600}
+.pregunta-sn input{width:auto;margin:0}
