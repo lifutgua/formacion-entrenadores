@@ -81,4 +81,4 @@ export function descargar(nombre, contenido, tipo = 'text/csv;charset=utf-8') {
 }
 
 /** Primer nombre para saludar. */
-export const primerNombre = n => String(n || '').trim().split(/\s+/)[0] || '';
+export const primerNombre = n => { const p = String(n || '').trim().split(/\s+/)[0] || ''; return p.charAt(0).toLocaleUpperCase('es-CO') + p.slice(1).toLocaleLowerCase('es-CO'); };

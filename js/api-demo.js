@@ -8,10 +8,13 @@
  * Para empezar de cero: localStorage.removeItem('pf_demo_db') y recargar.
  */
 import { INDUCCION } from '../contenido/catalogo.js';
+import { CONFIG } from './config.js';
 
 const CLAVE_DB = 'pf_demo_db';
 const CATEGORIAS = ['Sub-7', 'Sub-9', 'Sub-11', 'Sub-13', 'Sub-15', 'Sub-17'];
 const DIA = 864e5;
+const mayus = s => String(s || '').replace(/\s+/g, ' ').trim().toLocaleUpperCase('es-CO');
+const municipioOficial = m => CONFIG.MUNICIPIOS.find(x => x.toLowerCase() === String(m || '').trim().toLowerCase()) || '';
 
 class ErrorApi extends Error { constructor(m, codigo = 400) { super(m); this.codigo = codigo; } }
 
@@ -47,20 +50,20 @@ function azar(semilla) {
 }
 
 const EJEMPLOS = [
-  ['Carlos Andrés Ríos', 'Club Deportivo Los Halcones', 'Medellín', ['Sub-13', 'Sub-15']],
-  ['Luisa Fernanda Gómez', 'Escuela de Fútbol Semillas', 'Bello', ['Sub-9', 'Sub-11']],
-  ['Jhon Jairo Pérez', 'Club Deportivo Los Halcones', 'Medellín', ['Sub-17']],
-  ['Andrés Felipe Mosquera', 'Atlético Juventud', 'Itagüí', ['Sub-11', 'Sub-13']],
-  ['Diana Marcela Restrepo', 'Escuela de Fútbol Semillas', 'Bello', ['Sub-7', 'Sub-9']],
-  ['Wilmer Alexis Córdoba', 'Real Envigado Formativo', 'Envigado', ['Sub-15', 'Sub-17']],
-  ['Sebastián Henao', 'Atlético Juventud', 'Itagüí', ['Sub-13']],
-  ['Yeison Palacios', 'Club Deportivo Los Halcones', 'Medellín', ['Sub-9', 'Sub-11']],
-  ['María Camila Ospina', 'Real Envigado Formativo', 'Envigado', ['Sub-11']],
-  ['Juan David Cardona', 'Club Estrellas del Sur', 'Sabaneta', ['Sub-13', 'Sub-15']],
-  ['Óscar Iván Zapata', 'Club Estrellas del Sur', 'Sabaneta', ['Sub-17']],
-  ['Paula Andrea Montoya', 'Atlético Juventud', 'Itagüí', ['Sub-7']],
-  ['Hernán Darío Valencia', 'Escuela de Fútbol Semillas', 'Bello', ['Sub-15']],
-  ['Kevin Steven Arango', 'Real Envigado Formativo', 'Envigado', ['Sub-9', 'Sub-13']]
+  ['CARLOS ANDRÉS RÍOS PUSHAINA', 'CLUB DEPORTIVO LOS WAYUU', 'Riohacha', ['Sub-13', 'Sub-15']],
+  ['LUISA FERNANDA GÓMEZ ARREGOCÉS', 'ESCUELA DE FÚTBOL SEMILLAS DEL SOL', 'Maicao', ['Sub-9', 'Sub-11']],
+  ['JHON JAIRO PÉREZ BRITO', 'CLUB DEPORTIVO LOS WAYUU', 'Riohacha', ['Sub-17']],
+  ['ANDRÉS FELIPE MOSQUERA DAZA', 'ATLÉTICO CARDONAL', 'Uribia', ['Sub-11', 'Sub-13']],
+  ['DIANA MARCELA RESTREPO MAESTRE', 'ESCUELA DE FÚTBOL SEMILLAS DEL SOL', 'Maicao', ['Sub-7', 'Sub-9']],
+  ['WILMER ALEXIS CÓRDOBA EPIAYÚ', 'REAL SAN JUAN FORMATIVO', 'San Juan del Cesar', ['Sub-15', 'Sub-17']],
+  ['SEBASTIÁN HENAO IGUARÁN', 'ATLÉTICO CARDONAL', 'Uribia', ['Sub-13']],
+  ['YEISON PALACIOS URIANA', 'CLUB DEPORTIVO LOS WAYUU', 'Riohacha', ['Sub-9', 'Sub-11']],
+  ['MARÍA CAMILA OSPINA FUENTES', 'REAL SAN JUAN FORMATIVO', 'San Juan del Cesar', ['Sub-11']],
+  ['JUAN DAVID CARDONA BERMÚDEZ', 'CLUB ESTRELLAS DEL CERREJÓN', 'Barrancas', ['Sub-13', 'Sub-15']],
+  ['ÓSCAR IVÁN ZAPATA MENDOZA', 'CLUB ESTRELLAS DEL CERREJÓN', 'Barrancas', ['Sub-17']],
+  ['PAULA ANDREA MONTOYA CUELLO', 'ATLÉTICO CARDONAL', 'Uribia', ['Sub-7']],
+  ['HERNÁN DARÍO VALENCIA OÑATE', 'ESCUELA DE FÚTBOL SEMILLAS DEL SOL', 'Fonseca', ['Sub-15']],
+  ['KEVIN STEVEN ARANGO SOLANO', 'REAL SAN JUAN FORMATIVO', 'Villanueva', ['Sub-9', 'Sub-13']]
 ];
 
 const DATOS_EJEMPLO = {
@@ -90,9 +93,9 @@ async function sembrar() {
     return u;
   };
 
-  await crear('admin', 'Administrador de la plataforma', 'admin');
-  await crear('seguimiento', 'Coordinación de formación', 'seguimiento');
-  await crear('entrenador', 'Entrenador de prueba', 'usuario', 'Club de prueba', 'Medellín', ['Sub-11', 'Sub-13'], hoy - 2 * DIA);
+  await crear('admin', 'ADMINISTRADOR DE LA PLATAFORMA', 'admin');
+  await crear('seguimiento', 'COORDINACIÓN DE FORMACIÓN', 'seguimiento');
+  await crear('entrenador', 'ENTRENADOR DE PRUEBA', 'usuario', 'CLUB DE PRUEBA', 'Riohacha', ['Sub-11', 'Sub-13'], hoy - 2 * DIA);
 
   // Entrenadores de ejemplo: cada uno avanza más o menos en la inducción.
   for (let k = 0; k < EJEMPLOS.length; k++) {
@@ -182,10 +185,18 @@ function validarDatosCuenta(req, { sinClub = false, sinCategorias = false } = {}
   if (!/^[a-z0-9._-]{3,30}$/.test(usuario)) throw new ErrorApi('El usuario debe tener entre 3 y 30 caracteres: letras sin tildes, números, punto, guion o guion bajo.');
   validarClave(req.clave);
   if (req.clave !== req.clave2) throw new ErrorApi('Las contraseñas no coinciden.');
-  const d = { usuario, clave: req.clave, nombre: texto(req.nombre, 80), club: texto(req.club, 80), municipio: texto(req.municipio, 60) };
-  if (d.nombre.length < 3) throw new ErrorApi('Escribe tu nombre completo.');
+  const d = { usuario, clave: req.clave, club: mayus(texto(req.club, 80)), municipio: municipioOficial(req.municipio) };
+  if (req.nombres !== undefined || req.apellidos !== undefined) {
+    const nombres = mayus(texto(req.nombres, 40)), apellidos = mayus(texto(req.apellidos, 40));
+    if (nombres.length < 2) throw new ErrorApi('Escribe tus nombres.');
+    if (apellidos.length < 2) throw new ErrorApi('Escribe tus apellidos.');
+    d.nombre = nombres + ' ' + apellidos;
+  } else {
+    d.nombre = mayus(texto(req.nombre, 80));
+    if (d.nombre.length < 3) throw new ErrorApi('Escribe tu nombre completo.');
+  }
   if (!sinClub && !d.club) throw new ErrorApi('Escribe el nombre de tu club.');
-  if (!sinClub && !d.municipio) throw new ErrorApi('Escribe tu municipio.');
+  if (!sinClub && !d.municipio) throw new ErrorApi('Escoge tu municipio de la lista de municipios de La Guajira.');
   d.categorias = (Array.isArray(req.categorias) ? req.categorias : []).filter((c, i, a) => CATEGORIAS.includes(c) && a.indexOf(c) === i);
   if (!sinCategorias && !d.categorias.length) throw new ErrorApi('Selecciona al menos una categoría.');
   return d;
@@ -318,7 +329,11 @@ const ACCIONES = {
     if (u.id === admin.id && ((c.rol && c.rol !== 'admin') || (c.estado && c.estado !== 'activo'))) throw new ErrorApi('No puedes quitarte el rol de administrador ni desactivar tu propia cuenta.');
     if (c.rol !== undefined) { if (!['usuario', 'seguimiento', 'admin'].includes(c.rol)) throw new ErrorApi('Rol no válido.'); u.rol = c.rol; }
     if (c.estado !== undefined) { if (!['activo', 'inactivo'].includes(c.estado)) throw new ErrorApi('Estado no válido.'); u.estado = c.estado; }
-    ['nombre', 'club', 'municipio'].forEach(k => { if (c[k] !== undefined) u[k] = texto(c[k], 80); });
+    ['nombre', 'club'].forEach(k => { if (c[k] !== undefined) u[k] = mayus(texto(c[k], 80)); });
+    if (c.municipio !== undefined) {
+      if (c.municipio && !municipioOficial(c.municipio)) throw new ErrorApi('Municipio no válido.');
+      u.municipio = municipioOficial(c.municipio);
+    }
     if (c.categorias !== undefined) u.categorias = (c.categorias || []).filter(x => CATEGORIAS.includes(x));
     if (u.estado !== 'activo') cerrarSesionesDe(u.id);
     evento(admin.id, 'admin_actualizar_usuario', '', u.usuario);

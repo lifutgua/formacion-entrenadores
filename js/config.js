@@ -12,5 +12,9 @@ export const CONFIG = {
   SIGLA: 'LIFUTGUA',
   LOGO: 'img/logo-lifutgua.png',
   CATEGORIAS: ['Sub-7', 'Sub-9', 'Sub-11', 'Sub-13', 'Sub-15', 'Sub-17'],
+  // Los 15 municipios del departamento de La Guajira. Si cambia la división política, actualiza
+  // esta lista y la constante MUNICIPIOS de apps-script/Auth.gs (deben ser iguales).
+  MUNICIPIOS: ['Albania', 'Barrancas', 'Dibulla', 'Distracción', 'El Molino', 'Fonseca', 'Hatonuevo', 'La Jagua del Pilar',
+    'Maicao', 'Manaure', 'Riohacha', 'San Juan del Cesar', 'Uribia', 'Urumita', 'Villanueva'],
   TOTAL_LECCIONES_PROGRAMA: 94
 };

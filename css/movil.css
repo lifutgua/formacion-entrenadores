@@ -65,7 +65,7 @@ button,.btn,a,label,summary,select{touch-action:manipulation;-webkit-tap-highlig
   .auth-arte .lead{font-size:16px}
   .auth-form{align-items:flex-start}
   .clave button{min-height:44px;bottom:2px}
-  .cats label{flex:1 1 calc(33% - 8px);justify-content:center}
+  .cats label{flex:1 1 calc(33% - 8px);justify-content:center;white-space:nowrap;padding:6px 10px;gap:6px}
 
   /* inicio del entrenador */
   .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}

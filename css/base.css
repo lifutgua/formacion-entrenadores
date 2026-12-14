@@ -80,3 +80,7 @@ dialog form{padding:22px;display:grid;gap:14px}
 .pie-sitio img{width:36px;height:36px;flex:none}
 .pie-sitio p{margin:0;max-width:52em}
 .cargando~.pie-sitio{display:none}
+
+/* campos que se guardan en mayúsculas (nombres, apellidos, club) */
+input[data-mayus]{text-transform:uppercase}
+input[data-mayus]::placeholder{text-transform:none}

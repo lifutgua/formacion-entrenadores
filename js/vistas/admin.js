@@ -3,7 +3,7 @@ import { llamar } from '../api.js';
 import { sesion } from '../sesion.js';
 import { esc, fecha, hace, aviso, ocupado } from '../ui.js';
 import { encabezado, montarEncabezado } from '../componentes/encabezado.js';
-import { campoClave, montarCamposClave, campoCategorias, categoriasMarcadas, validarCuenta } from '../componentes/formulario.js';
+import { campoClave, montarCamposClave, campoCategorias, categoriasMarcadas, validarCuenta, campoNombreApellido, campoMunicipio, activarMayusculas, mayus } from '../componentes/formulario.js';
 
 const ROLES = { usuario: 'Entrenador', seguimiento: 'Seguimiento', admin: 'Administrador' };
 
@@ -119,9 +119,9 @@ export async function render(el) {
       <label for="nRol">Rol<select id="nRol">${Object.entries(ROLES).map(([k, t]) => `<option value="${k}">${t}</option>`).join('')}</select></label>
       <label for="nUsuario">Usuario<input id="nUsuario" autocapitalize="none" spellcheck="false" maxlength="30"></label>
       <div class="pair">${campoClave('nClave', 'Contraseña')}${campoClave('nClave2', 'Repite la contraseña')}</div>
-      <label for="nNombre">Nombre completo<input id="nNombre" maxlength="80"></label>
+      ${campoNombreApellido('n')}
       <div id="datosEntrenador" style="display:grid;gap:14px">
-        <div class="pair"><label for="nClub">Club<input id="nClub" maxlength="80"></label><label for="nMunicipio">Municipio<input id="nMunicipio" maxlength="60"></label></div>
+        <div class="pair"><label for="nClub">Club<input id="nClub" data-mayus autocapitalize="characters" maxlength="80"></label>${campoMunicipio('nMunicipio')}</div>
         ${campoCategorias([], 'nCat')}
       </div>
       <p class="note" style="margin:0">Las cuentas creadas por el administrador no pasan por la autorización de datos del registro: infórmale a la persona cómo se usarán sus datos.</p>
@@ -129,6 +129,7 @@ export async function render(el) {
       <div class="row"><button type="submit" id="btnNuevo">Crear</button><button type="button" class="ghost" data-cerrar>Cancelar</button></div>
     </form>`;
     montarCamposClave(dlgNuevo);
+    activarMayusculas(dlgNuevo);
     const f = dlgNuevo.querySelector('form');
     const rol = f.querySelector('#nRol');
     const extra = f.querySelector('#datosEntrenador');
@@ -141,9 +142,10 @@ export async function render(el) {
         usuario: f.querySelector('#nUsuario').value.trim().toLowerCase(),
         clave: f.querySelector('#nClave').value,
         clave2: f.querySelector('#nClave2').value,
-        nombre: f.querySelector('#nNombre').value.trim(),
-        club: rol.value === 'usuario' ? f.querySelector('#nClub').value.trim() : '',
-        municipio: rol.value === 'usuario' ? f.querySelector('#nMunicipio').value.trim() : '',
+        nombres: mayus(f.querySelector('#nnombres').value.trim()),
+        apellidos: mayus(f.querySelector('#napellidos').value.trim()),
+        club: rol.value === 'usuario' ? mayus(f.querySelector('#nClub').value.trim()) : '',
+        municipio: rol.value === 'usuario' ? f.querySelector('#nMunicipio').value : '',
         categorias: rol.value === 'usuario' ? categoriasMarcadas(f, 'nCat') : []
       };
       const err = f.querySelector('#errNuevo');

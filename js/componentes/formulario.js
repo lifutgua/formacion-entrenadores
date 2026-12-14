@@ -25,14 +25,48 @@ export function campoCategorias(seleccionadas = [], nombre = 'cat') {
 
 export const categoriasMarcadas = (form, nombre = 'cat') => [...form.querySelectorAll(`input[name="${nombre}"]:checked`)].map(i => i.value);
 
+/** Mayúsculas con las reglas del español (conserva tildes y ñ). */
+export const mayus = s => String(s || '').toLocaleUpperCase('es-CO');
+
+/** Nombres y apellidos en dos campos; se escriben siempre en mayúsculas. prefijo evita choques de id. */
+export function campoNombreApellido(prefijo = '', nombres = '', apellidos = '') {
+  return `<div class="pair">
+    <label for="${prefijo}nombres">Nombres<input id="${prefijo}nombres" name="nombres" data-mayus autocomplete="given-name" autocapitalize="characters" maxlength="40" value="${esc(nombres)}" required></label>
+    <label for="${prefijo}apellidos">Apellidos<input id="${prefijo}apellidos" name="apellidos" data-mayus autocomplete="family-name" autocapitalize="characters" maxlength="40" value="${esc(apellidos)}" required></label>
+  </div>`;
+}
+
+/** Lista de los municipios oficiales de La Guajira. */
+export function campoMunicipio(id = 'municipio', valor = '') {
+  return `<label for="${id}">Municipio<select id="${id}" name="municipio" required>
+    <option value="">Escoge tu municipio</option>
+    ${CONFIG.MUNICIPIOS.map(m => `<option value="${esc(m)}" ${m === valor ? 'selected' : ''}>${esc(m)}</option>`).join('')}
+  </select></label>`;
+}
+
+/** Convierte a mayúsculas mientras se escribe en los campos marcados con data-mayus, sin mover el cursor. */
+export function activarMayusculas(raiz) {
+  raiz.addEventListener('input', e => {
+    const el = e.target;
+    if (!el.matches || !el.matches('[data-mayus]')) return;
+    const pos = el.selectionStart;
+    const nuevo = mayus(el.value);
+    if (nuevo !== el.value) {
+      el.value = nuevo;
+      try { el.setSelectionRange(pos, pos); } catch (x) { /* algunos tipos de campo no lo permiten */ }
+    }
+  });
+}
+
 /** Misma validación que el servidor, para avisar antes de enviar. Devuelve un mensaje de error o ''. */
 export function validarCuenta(d, { sinClub = false } = {}) {
   if (!/^[a-z0-9._-]{3,30}$/.test(d.usuario)) return 'El usuario debe tener entre 3 y 30 caracteres: letras sin tildes, números, punto, guion o guion bajo.';
   if (!d.clave || d.clave.length < 8) return 'La contraseña debe tener al menos 8 caracteres.';
   if (d.clave !== d.clave2) return 'Las contraseñas no coinciden.';
-  if (!d.nombre || d.nombre.trim().length < 3) return 'Escribe tu nombre completo.';
+  if (!d.nombres || d.nombres.trim().length < 2) return 'Escribe tus nombres.';
+  if (!d.apellidos || d.apellidos.trim().length < 2) return 'Escribe tus apellidos.';
   if (!sinClub && !d.club.trim()) return 'Escribe el nombre de tu club.';
-  if (!sinClub && !d.municipio.trim()) return 'Escribe tu municipio.';
+  if (!sinClub && !CONFIG.MUNICIPIOS.includes(d.municipio)) return 'Escoge tu municipio de la lista.';
   if (!sinClub && !d.categorias.length) return 'Selecciona al menos una categoría.';
   return '';
 }

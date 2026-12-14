@@ -5,7 +5,7 @@ import { sesion } from '../sesion.js';
 import { cargarProgreso } from '../estado.js';
 import { ir } from '../router.js';
 import { esc, ocupado } from '../ui.js';
-import { campoClave, montarCamposClave, campoCategorias, categoriasMarcadas, validarCuenta, fuerzaClave } from '../componentes/formulario.js';
+import { campoClave, montarCamposClave, campoCategorias, categoriasMarcadas, validarCuenta, fuerzaClave, campoNombreApellido, campoMunicipio, activarMayusculas, mayus } from '../componentes/formulario.js';
 
 export function render(el) {
   el.innerHTML = `<div class="auth">
@@ -23,10 +23,10 @@ export function render(el) {
           <div>${campoClave('clave', 'Contraseña')}<span class="medidor" id="fuerza"></span></div>
           ${campoClave('clave2', 'Repite la contraseña')}
         </div>
-        <label for="nombre">Nombre completo<input id="nombre" name="nombre" autocomplete="name" maxlength="80" required></label>
+        ${campoNombreApellido()}
         <div class="pair">
-          <label for="club">Nombre del club<input id="club" name="club" maxlength="80" required></label>
-          <label for="municipio">Municipio<input id="municipio" name="municipio" autocomplete="address-level2" maxlength="60" required></label>
+          <label for="club">Nombre del club<input id="club" name="club" data-mayus autocapitalize="characters" maxlength="80" required></label>
+          ${campoMunicipio()}
         </div>
         ${campoCategorias()}
         <label class="consent"><input type="checkbox" id="consentimiento" name="consentimiento">
@@ -39,6 +39,7 @@ export function render(el) {
   </div>`;
 
   montarCamposClave(el);
+  activarMayusculas(el);
   const f = el.querySelector('#f');
   const err = el.querySelector('#err');
   const btn = el.querySelector('#btn');
@@ -51,9 +52,10 @@ export function render(el) {
       usuario: f.usuario.value.trim().toLowerCase(),
       clave: f.clave.value,
       clave2: f.clave2.value,
-      nombre: f.nombre.value.trim(),
-      club: f.club.value.trim(),
-      municipio: f.municipio.value.trim(),
+      nombres: mayus(f.nombres.value.trim()),
+      apellidos: mayus(f.apellidos.value.trim()),
+      club: mayus(f.club.value.trim()),
+      municipio: f.municipio.value,
       categorias: categoriasMarcadas(f),
       consentimiento: f.consentimiento.checked
     };

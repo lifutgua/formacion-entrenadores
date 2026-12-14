@@ -8,6 +8,20 @@
 
 const ROLES = ['usuario', 'seguimiento', 'admin'];
 const CATEGORIAS = ['Sub-7', 'Sub-9', 'Sub-11', 'Sub-13', 'Sub-15', 'Sub-17'];
+// Los 15 municipios del departamento de La Guajira (igual que CONFIG.MUNICIPIOS en js/config.js).
+const MUNICIPIOS = ['Albania', 'Barrancas', 'Dibulla', 'Distracción', 'El Molino', 'Fonseca', 'Hatonuevo', 'La Jagua del Pilar',
+  'Maicao', 'Manaure', 'Riohacha', 'San Juan del Cesar', 'Uribia', 'Urumita', 'Villanueva'];
+
+/** Mayúsculas en español (conserva tildes y ñ) y sin espacios repetidos. */
+function mayus(s) {
+  return String(s || '').replace(/\s+/g, ' ').trim().toLocaleUpperCase('es-CO');
+}
+
+/** Devuelve el nombre oficial del municipio, o '' si no está en la lista. */
+function municipioOficial(m) {
+  const buscado = String(m || '').trim().toLowerCase();
+  return MUNICIPIOS.filter(function (x) { return x.toLowerCase() === buscado; })[0] || '';
+}
 const DIAS_SESION = 7;
 const ITERACIONES_HASH = 1000;
 
@@ -70,12 +84,22 @@ function validarDatosCuenta(req, opciones) {
   }
   validarClave(req.clave);
   if (req.clave !== req.clave2) throw new ErrorApi('Las contraseñas no coinciden.');
-  const nombre = texto(req.nombre, 80, 'Nombre completo');
-  const club = texto(req.club, 80, 'Club');
-  const municipio = texto(req.municipio, 60, 'Municipio');
-  if (nombre.length < 3) throw new ErrorApi('Escribe tu nombre completo.');
+  // Nombres y apellidos llegan por separado; se guardan juntos y en mayúsculas.
+  let nombre;
+  if (req.nombres !== undefined || req.apellidos !== undefined) {
+    const nombres = mayus(texto(req.nombres, 40, 'Nombres'));
+    const apellidos = mayus(texto(req.apellidos, 40, 'Apellidos'));
+    if (nombres.length < 2) throw new ErrorApi('Escribe tus nombres.');
+    if (apellidos.length < 2) throw new ErrorApi('Escribe tus apellidos.');
+    nombre = nombres + ' ' + apellidos;
+  } else {
+    nombre = mayus(texto(req.nombre, 80, 'Nombre completo'));
+    if (nombre.length < 3) throw new ErrorApi('Escribe tu nombre completo.');
+  }
+  const club = mayus(texto(req.club, 80, 'Club'));
+  const municipio = municipioOficial(req.municipio);
   if (!opciones.sinClub && !club) throw new ErrorApi('Escribe el nombre de tu club.');
-  if (!opciones.sinClub && !municipio) throw new ErrorApi('Escribe tu municipio.');
+  if (!opciones.sinClub && !municipio) throw new ErrorApi('Escoge tu municipio de la lista de municipios de La Guajira.');
   const categorias = (Array.isArray(req.categorias) ? req.categorias : [])
     .filter(function (c, i, arr) { return CATEGORIAS.indexOf(c) >= 0 && arr.indexOf(c) === i; });
   if (!opciones.sinCategorias && !categorias.length) throw new ErrorApi('Selecciona al menos una categoría.');

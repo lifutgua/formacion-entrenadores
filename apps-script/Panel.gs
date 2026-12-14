@@ -67,9 +67,12 @@ function actualizarUsuario(req, admin) {
       if (['activo', 'inactivo'].indexOf(c.estado) < 0) throw new ErrorApi('Estado no válido.');
       u.estado = c.estado;
     }
-    if (c.nombre !== undefined) u.nombre = texto(c.nombre, 80, 'Nombre completo');
-    if (c.club !== undefined) u.club = texto(c.club, 80, 'Club');
-    if (c.municipio !== undefined) u.municipio = texto(c.municipio, 60, 'Municipio');
+    if (c.nombre !== undefined) u.nombre = mayus(texto(c.nombre, 80, 'Nombre completo'));
+    if (c.club !== undefined) u.club = mayus(texto(c.club, 80, 'Club'));
+    if (c.municipio !== undefined) {
+      if (c.municipio && !municipioOficial(c.municipio)) throw new ErrorApi('Municipio no válido.');
+      u.municipio = municipioOficial(c.municipio);
+    }
     if (c.categorias !== undefined) {
       u.categorias = JSON.stringify((Array.isArray(c.categorias) ? c.categorias : []).filter(function (x) { return CATEGORIAS.indexOf(x) >= 0; }));
     }
