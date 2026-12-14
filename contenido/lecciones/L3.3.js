@@ -2,13 +2,13 @@
 export default {
   id: 'L3.3',
   lead: 'Un jugador mal inscrito le puede costar al equipo los puntos o el campeonato. Aquí ves cómo se inscribe un jugador, cómo se define la categoría y qué pasa con los traslados durante la temporada. Al final te llevas la planilla de tu categoría revisada.',
-  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 2 },
+  momentos: { situacion: 1, clave: 8, herramienta: 3, comprueba: 3 },
 
   situacion: {
     titulo: 'Los puntos que se perdieron en la mesa',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'La sub-13 de Orlando ganó los tres primeros partidos del torneo. En el cuarto, el club rival presentó una reclamación: uno de sus jugadores había nacido en diciembre de 2012, y la categoría era para nacidos a partir de 2013. “Pero si apenas cumple 13 este año”, se defendió Orlando.',
+      'La sub-13 de Orlando ganó los tres primeros partidos del torneo. En el cuarto, el club rival presentó una reclamación: uno de sus jugadores había nacido en diciembre de 2012, y la categoría era para nacidos a partir de 2013. “Pero si cumplió 13 apenas en diciembre pasado”, se defendió Orlando.',
       'El equipo perdió los puntos de los partidos donde jugó ese jugador. Y el papá de otro niño le contó a Orlando que en otro club le habían ofrecido “arreglarle” el registro civil a su hijo para que jugara una categoría menor.'
     ],
     pregunta: {
@@ -22,11 +22,11 @@ export default {
     {
       titulo: 'Cómo se inscribe un jugador',
       html: `<ol class="ladder">
-          <li><div><h4>El club inscribe al jugador en la liga</h4><p>Con la solicitud, el documento de identidad, la foto, el certificado médico y, si es menor de 16 años, la autorización de los padres o representantes (Estatuto del Jugador de la FCF, anexo B).</p></div></li>
-          <li><div><h4>La liga lo registra en el sistema de la Federación</h4><p>El registro se hace en <b>COMET</b>, el sistema de la Federación Colombiana de Fútbol. Allí queda la ficha del jugador, que lo acompaña si cambia de club.</p></div></li>
-          <li><div><h4>Se inscribe en cada torneo</h4><p>Cada torneo tiene su reglamento, con fechas, cupos y documentos. En los campeonatos nacionales de Difútbol, por ejemplo, <b>sin carné no se juega</b> y el árbitro puede pedir además el documento de identidad (Reglamento Interclubes 2026, art. 19).</p></div></li>
+          <li><div><h4>El club inscribe al jugador en la liga</h4><p>Con la solicitud, el documento de identidad, la foto y el certificado médico (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo B). El Estatuto pide autorización de los padres para los menores de 16, pero en la ley colombiana todo menor de 18 actúa por medio de su representante legal: <b>pide su firma para todos los menores</b>.</p></div></li>
+          <li><div><h4>La liga lo registra en el sistema de la Federación</h4><p>El registro se hace en <b>COMET</b>, el sistema de la Federación Colombiana de Fútbol que exige el Reglamento Interclubes 2026 de Difútbol (art. 14); confirma en la liga que es el que usa para sus torneos. Allí queda la ficha del jugador, que lo acompaña si cambia de club.</p></div></li>
+          <li><div><h4>Se inscribe en cada torneo</h4><p>Cada torneo tiene su reglamento, con fechas, cupos y documentos. En los campeonatos nacionales de Difútbol (Reglamento Interclubes 2026, Res. 06125 de 2025), por ejemplo, <b>sin carné no se juega</b> y el árbitro puede pedir además el documento de identidad (Reglamento Interclubes 2026, art. 19).</p></div></li>
         </ol>
-        <p class="tip">El presidente del club responde por la veracidad de los datos y debe verificar los documentos en la fuente que los expidió (Reglamento Interclubes 2026, art. 20). Firmar una planilla sin revisarla no es un trámite menor.</p>`
+        <p class="tip">El presidente del club responde por la veracidad de los datos y debe verificar los documentos en la fuente que los expidió (Reglamento Interclubes 2026, art. 20). El registro civil se verifica con la Registraduría o la notaría que lo expidió: es la mejor defensa ante una reclamación. Firmar una planilla sin revisarla no es un trámite menor.</p>`
     },
     {
       titulo: 'La categoría se define por el año de nacimiento',
@@ -41,7 +41,7 @@ export default {
     {
       titulo: 'La edad no se negocia',
       html: `<ul>
-          <li>En los nacionales, el registro civil debe tener <b>al menos tres años de expedido</b> antes del inicio del campeonato, y en Sub-13, Sub-15 y Sub-17 otro club puede pedir una <b>resonancia magnética</b> para verificar la edad; la paga quien la pide (Reglamento Interclubes 2026, arts. 14 a 16).</li>
+          <li>En los nacionales, el registro civil debe tener <b>al menos tres años de expedido</b> antes del inicio del campeonato, y en Sub-13, Sub-15 y Sub-17 otro club puede pedir una <b>resonancia magnética</b> para verificar la edad; la paga quien la pide (Reglamento Interclubes 2026, arts. 14 a 16). Es un procedimiento médico sobre un menor: requiere el consentimiento informado de su representante legal, y sus resultados son datos de salud que se guardan con reserva (Ley 1581 de 2012).</li>
           <li>La falsedad en la edad, la adulteración del registro civil y la suplantación de jugadores son <b>faltas graves</b>: el equipo pierde los puntos y puede ser expulsado del campeonato (arts. 82 y 84). Quien falsifica documentos puede ser suspendido <b>hasta por cinco años</b> (art. 96).</li>
           <li>Además, alterar un registro civil es un delito, y el que más pierde es el jugador: compite con niños menores, aprende menos y queda con un documento falso.</li>
         </ul>
@@ -50,11 +50,27 @@ export default {
     {
       titulo: 'Traslados durante la temporada',
       html: `<ul>
-          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y en máximo dos clubes por temporada (Estatuto del Jugador de la FCF, art. 6).</li>
-          <li>No se puede pedir la transferencia mientras se juega un campeonato oficial. Si el jugador es menor de 18, la solicitud la firma su representante legal (anexo D).</li>
-          <li>Ojo con una diferencia entre normas: la Resolución 1286 de 2024 pide paz y salvo para la carta de libertad (art. 26), pero el Estatuto del Jugador dice que las deudas de cuotas con el club <b>no impiden la transferencia</b> en la Federación. Si un club retiene a un jugador por deudas, consulta a la liga.</li>
-          <li><b>Jugadores extranjeros menores de edad</b>, por ejemplo niños venezolanos que viven en La Guajira: las reglas de la FIFA protegen a los menores y limitan su inscripción internacional (Reglamento sobre el Estatuto y la Transferencia de Jugadores, art. 19). Antes de inscribirlos, pregunta en la liga qué procedimiento aplica.</li>
+          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y en máximo dos clubes por temporada (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), art. 6).</li>
+          <li>No se puede pedir la transferencia mientras se juega un campeonato oficial. Si el jugador es menor de 18, la solicitud la firma su representante legal (Estatuto, anexo D).</li>
+          <li>Ojo con una diferencia entre normas: la Resolución 1286 de 2024 pide paz y salvo para la carta de libertad (art. 26), pero el Estatuto del Jugador (anexo D) dice que las deudas de cuotas con el club <b>no impiden la transferencia</b> en la Federación. Con un menor, prima su interés superior: la deuda no se cobra reteniéndolo (lección L3.2).</li>
         </ul>`
+    },
+    {
+      titulo: 'Jugadores extranjeros menores de edad',
+      html: `<p>En La Guajira es común entrenar a niños venezolanos. El Reglamento de la FIFA sobre el Estatuto y la Transferencia de Jugadores (art. 19) protege a los menores: prohíbe su transferencia internacional y también la <b>primera inscripción de un menor extranjero</b>, aunque nunca haya jugado federado en su país, salvo excepciones. Las que más aplican aquí:</p>
+        <div class="cards">
+          <div><h4>Los padres se trasladaron</h4><p>La familia llegó a Colombia por razones ajenas al fútbol, como trabajo o protección. Es la excepción típica de las familias migrantes.</p></div>
+          <div><h4>Zona de frontera</h4><p>El jugador vive a máximo 50 km de la frontera, el club está a máximo 50 km del otro lado, entre la casa y el club no hay más de 100 km y el jugador sigue viviendo con sus padres.</p></div>
+          <div><h4>Cinco años en el país</h4><p>Si el menor ha vivido al menos cinco años seguidos en Colombia, la restricción de primera inscripción no aplica.</p></div>
+        </div>
+        <p>Hay también una excepción humanitaria para menores que salieron de su país sin sus padres y están protegidos. Si el jugador tiene <b>menos de 10 años</b>, la Federación verifica la excepción sin pedir aprobación a la FIFA; desde los 10 años, por regla general, se necesita aprobación de la FIFA.</p>
+        <p><b>Antes de inscribirlo en un torneo oficial:</b></p>
+        <ol class="docs">
+          <li>Confirma con la liga si necesita aprobación de la Federación o de la FIFA.</li>
+          <li>Reúne los documentos que prueban por qué vive en Colombia y su documento migratorio.</li>
+          <li>No lo inscribas sin la aprobación: el equipo puede perder los puntos.</li>
+        </ol>
+        <p class="tip">Mientras tanto, <b>el niño puede entrenar y jugar amistosos con el club</b>. La regla de la FIFA limita la inscripción en competencias oficiales, no su derecho a hacer deporte.</p>`
     }
   ],
 
@@ -76,9 +92,9 @@ export default {
     {
       q: 'Un jugador de tu club quiere irse a otro club a mitad del torneo oficial, que todavía se está jugando. ¿Qué es correcto?',
       o: [
-        ['Puede irse cuando quiera, porque la carta de libertad no tiene costo.', 0, 'La carta no tiene costo, pero el Estatuto del Jugador no permite pedir la transferencia mientras se juega un campeonato oficial.'],
+        ['Puede irse cuando quiera, porque la carta de libertad no tiene costo.', 0, 'La carta no tiene costo, pero el Estatuto del Jugador de la FCF no permite pedir la transferencia mientras se juega un campeonato oficial.'],
         ['Puede irse si su nuevo club paga los derechos de formación.', 0, 'Los derechos de formación aplican en otros momentos, como cuando un jugador firma como profesional (capítulo L9). No resuelven el problema del campeonato en curso.'],
-        ['Debe esperar a que termine el campeonato para pedir la transferencia.', 1, 'Así es (Estatuto del Jugador de la FCF, anexo D).']
+        ['Debe esperar a que termine el campeonato para pedir la transferencia.', 1, 'Así es (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo D).']
       ]
     },
     {
@@ -87,6 +103,14 @@ export default {
         ['Solo una amonestación al club, porque fue la familia la que alteró el documento.', 0, 'El presidente del club responde por la veracidad de los datos y debe verificar los documentos.'],
         ['Pérdida de los puntos, posible expulsión del equipo del campeonato y suspensión de hasta cinco años para quien falsificó.', 1, 'Correcto (Reglamento Interclubes 2026 de Difútbol, arts. 82, 84 y 96).'],
         ['Nada, si el jugador se retira antes de que termine el campeonato.', 0, 'Los partidos donde jugó pueden anularse igual.']
+      ]
+    },
+    {
+      q: 'Un niño venezolano de 11 años llegó a Maicao hace dos años con sus padres, que trabajan en el comercio. Nunca jugó federado. Quieres inscribirlo en el torneo de la liga. ¿Qué es lo correcto?',
+      o: [
+        ['Inscribirlo de una vez: como nunca jugó federado, no hay transferencia y la regla de la FIFA no aplica.', 0, 'La regla también cubre la primera inscripción de un menor extranjero que no lleva cinco años en el país.'],
+        ['No dejarlo entrenar con el club hasta que la FIFA lo apruebe.', 0, 'La regla limita la inscripción en competencias oficiales, no su derecho a entrenar y jugar amistosos.'],
+        ['Reunir las pruebas de que la familia llegó por razones ajenas al fútbol y pedir a la liga que tramite la aprobación antes de inscribirlo.', 1, 'Correcto. Es la excepción por traslado de los padres; como tiene más de 10 años, por regla general se necesita aprobación de la FIFA (art. 19).']
       ]
     }
   ],

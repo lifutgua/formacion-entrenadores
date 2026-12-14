@@ -21,7 +21,7 @@ export default {
   ideas: [
     {
       titulo: 'Primero el reconocimiento, después la liga',
-      html: `<p>En el fútbol, la Federación está conformada por ligas. Por eso un club se afilia a la <b>liga de su departamento</b> (Resolución 1286 de 2024, art. 24), y es la liga la que inscribe a sus jugadores ante la Federación (art. 6).</p>
+      html: `<p>En el fútbol, la Federación está conformada por ligas. Por eso un club se afilia a la <b>liga de su departamento</b> (Resolución 1286 de 2024, art. 24), y por conducto de la liga los jugadores quedan inscritos en la Federación (art. 6, último inciso). El procedimiento de esa inscripción lo fija el Estatuto del Jugador de la FCF (lección L3.3).</p>
         <ol class="ladder">
           <li><div><h4>Reconocimiento deportivo vigente</h4><p>Es el primer requisito de la lista: sin él, la liga no puede afiliar al club (lecciones L2.1 y L2.2).</p></div></li>
           <li><div><h4>Afiliación a la liga</h4><p>Se hace una vez y se mantiene: cuotas al día, datos actualizados y cumplimiento de los reglamentos de la liga.</p></div></li>
@@ -31,11 +31,11 @@ export default {
     },
     {
       titulo: 'Lo que pide la norma',
-      html: `<p>El artículo 25 de la Resolución 1286 de 2024 fija los requisitos para que un club se afilie. Para un club deportivo de fútbol, los principales son:</p>
+      html: `<p>El artículo 25 de la Resolución 1286 de 2024 fija 13 requisitos para que un club se afilie. Para un club deportivo de fútbol, en resumen:</p>
         <ol class="docs">
           <li>Solicitud firmada por el presidente, responsable o representante legal.</li>
           <li>Copia de la resolución de reconocimiento deportivo <b>vigente</b>.</li>
-          <li>Listado de afiliados con <b>fecha de nacimiento, sexo, dirección y teléfono</b>.</li>
+          <li>Listado de afiliados con <b>fecha de nacimiento, sexo, dirección y teléfono</b>. Son datos de menores: entrégalos solo a la liga y por un canal seguro, nunca por grupos de WhatsApp.</li>
           <li>Acta de elección de los órganos de administración, control (si hay) y disciplina.</li>
           <li>Acta de distribución de cargos y nombramiento del tercer miembro de la comisión disciplinaria, en <b>original o copia autenticada</b>.</li>
           <li>Estatutos aprobados por la asamblea.</li>
@@ -49,10 +49,10 @@ export default {
       titulo: 'Lo que puede pedir la liga, y lo que no',
       html: `<ul>
           <li>La liga puede exigir requisitos propios en sus estatutos y reglamentos, como una cuota de afiliación. Pero esos requisitos <b>no pueden restringir el derecho de asociación</b> ni el libre acceso al deporte (art. 25, parágrafo).</li>
-          <li>La norma no fija un plazo para que la liga responda. Por eso conviene radicar con tiempo y <b>pedir la respuesta por escrito</b>.</li>
+          <li>La Resolución 1286 no fija un plazo para que la liga responda, pero el club no queda desprotegido: la solicitud puede presentarse como <b>derecho de petición</b> (Ley 1755 de 2015), que obliga a responder de fondo. Si la liga no responde o niega la afiliación sin explicar por qué, el club puede quejarse ante el Ministerio del Deporte, que vigila a las ligas.</li>
           <li>El club actúa en el municipio donde tiene su domicilio (art. 4). Si cambia de municipio, cambia también el ente que le da el reconocimiento.</li>
         </ul>
-        <p class="tip">Antes de armar la carpeta, pide en la secretaría de la liga su lista de requisitos, el valor de la cuota de afiliación y el calendario de inscripciones del año. Todo por escrito.</p>`
+        <p class="tip">Antes de armar la carpeta, pide en la secretaría de la liga su lista de requisitos, el valor de la cuota de afiliación y el calendario de inscripciones del año. Radica la solicitud por escrito y con sello de recibido.</p>`
     }
   ],
 
@@ -71,7 +71,7 @@ export default {
       { nombre: 'Documentos del club', items: [
         { t: 'Solicitud de afiliación firmada por el presidente o responsable.', nota: 'Dirígela al órgano de administración de la liga.' },
         { t: 'Copia de la resolución de reconocimiento deportivo vigente.', nota: 'Si venció o está por vencer, renuévala primero (lección L2.2).' },
-        { t: 'Listado de afiliados con fecha de nacimiento, sexo, dirección y teléfono.', nota: 'Revisa que cumpla el mínimo de deportistas.' },
+        { t: 'Listado de afiliados con fecha de nacimiento, sexo, dirección y teléfono.', nota: 'Revisa el mínimo de deportistas. Entrégalo solo a la liga, por un canal seguro.' },
         { t: 'Acta de elección de los órganos (administración, control si hay, y disciplina).', nota: 'Es el acta de la asamblea que los eligió.' },
         { t: 'Acta de distribución de cargos y del tercer miembro de la comisión disciplinaria, en original o copia autenticada.', nota: 'Autentícala en notaría antes de ir.' },
         { t: 'Estatutos aprobados por la asamblea.', nota: 'Que estén actualizados a la Resolución 1286 de 2024 (lección L2.3).' },
@@ -103,7 +103,7 @@ export default {
       o: [
         ['Sí, porque la personería sigue vigente.', 0, 'La personería puede estar vigente, pero la norma pide un certificado reciente.'],
         ['Sí, si lo acompaña de una carta del presidente que confirme que nada ha cambiado.', 0, 'Una carta no reemplaza el certificado actualizado.'],
-        ['No: debe tener máximo tres meses de expedido.', 1, 'Así es (Resolución 1286 de 2024, art. 25, numeral 8).']
+        ['No: debe tener máximo tres meses de expedido.', 1, 'Así es (Resolución 1286 de 2024, art. 25).']
       ]
     },
     {

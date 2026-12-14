@@ -2,7 +2,7 @@
 export default {
   id: 'L3.2',
   lead: 'Un jugador que entrena con tu club no siempre está afiliado. Aquí ves qué pide la norma para afiliarlo, qué hacer si viene de otro club y qué pasa después. Al final te llevas el expediente de afiliación que puedes usar con cada jugador nuevo.',
-  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 2 },
+  momentos: { situacion: 1, clave: 7, herramienta: 3, comprueba: 2 },
 
   situacion: {
     titulo: 'El jugador que “ya era nuestro”',
@@ -41,17 +41,17 @@ export default {
           <li>Pago de la cuota de afiliación, si la asamblea la aprobó.</li>
           <li>Los demás requisitos de los estatutos del club.</li>
         </ol>
-        <p class="tip">Sin EPS y sin certificado médico, el jugador no cumple los requisitos. Si se lesiona en un partido, el club queda expuesto. Si una familia no tiene EPS, oriéntala para afiliarse al régimen subsidiado en la secretaría de salud de la alcaldía.</p>`
+        <p class="tip">Sin EPS y sin certificado médico, el jugador no cumple los requisitos. Si se lesiona en un partido, el club queda expuesto. Si una familia no tiene EPS, oriéntala para afiliarse al régimen subsidiado en la secretaría de salud de la alcaldía. Una carta en la que la familia “asume las lesiones” no exonera al club de su deber de cuidado.</p>`
     },
     {
       titulo: 'Si el jugador viene de otro club',
       html: `<ul>
           <li>Necesita la <b>autorización del club anterior</b> (carta de libertad). Para pedirla, el jugador presenta paz y salvo y renuncia por escrito; si es menor, la firma su representante legal (art. 26).</li>
-          <li>El club anterior <b>no puede cobrar por la carta</b>, y solo puede negarla si el retiro afecta su participación en el calendario oficial (art. 26).</li>
-          <li>¿Y si el jugador debe cuotas? La Resolución 1286 pide paz y salvo, pero el Estatuto del Jugador de la FCF dice que las deudas de cuotas <b>no impiden la transferencia</b> en la Federación. Lo sano es que la familia pague lo que debe y que el club no use la deuda para retener al jugador. Si hay conflicto, consulta a la liga.</li>
+          <li>El club anterior <b>no puede cobrar por la carta</b>. Puede abstenerse de darla si el retiro afecta su participación en competencias del calendario oficial (art. 26). Pide que cualquier negativa sea por escrito y con el motivo; si no hay razón válida, la familia puede acudir a la entidad de deportes del municipio.</li>
+          <li>¿Y si el jugador debe cuotas? La Resolución 1286 pide paz y salvo, pero el Estatuto del Jugador de la FCF dice que las deudas de cuotas <b>no impiden la transferencia</b> en la Federación. La Resolución es norma del Estado y rige la afiliación al club; el Estatuto es reglamento de la FCF y rige la inscripción federativa. Cuando el jugador es menor, prima su <b>interés superior</b> (Ley 1098 de 2006, art. 8). Si hay conflicto, consulta a la liga.</li>
           <li>Si el club anterior no tiene reconocimiento vigente ni estructura que funcione, y lleva más de <b>seis meses inactivo</b>, el jugador puede hacer una declaración extrajudicial ante notaría, con copia a la entidad de deportes del municipio, y afiliarse a otro club (art. 6, parágrafo).</li>
         </ul>
-        <p class="tip">No pongas a jugar a un jugador que viene de otro club hasta tener la carta. Te ahorras conflictos con el otro club y con la liga.</p>`
+        <p class="tip">La deuda es de la familia, no del niño: cóbrala por las vías normales, pero no la uses para impedir que juegue. Y no inscribas en torneos a un jugador que viene de otro club hasta tener la carta.</p>`
     },
     {
       titulo: 'Después de la afiliación',
@@ -59,7 +59,17 @@ export default {
           <li>Informa la afiliación a la entidad de deportes del municipio dentro de los cinco días siguientes.</li>
           <li>Inscribe al jugador en la liga para los torneos (lección L3.3).</li>
           <li>Guarda el expediente de cada jugador: tiene datos de un menor, así que necesitas la autorización de la familia para tratarlos y debes guardarlos con cuidado (Ley 1581 de 2012).</li>
-          <li>La desafiliación por no pagar cuotas puede ser automática, pero los estatutos deben decir cuándo. Otras sanciones las decide la comisión disciplinaria (art. 5).</li>
+          <li>La desafiliación por no pagar cuotas puede ser automática, pero los estatutos deben decir cuándo (art. 5). Aun así, avisa por escrito y da un plazo antes de aplicarla (debido proceso), y con menores ofrece primero un acuerdo de pago. Otras sanciones las decide la comisión disciplinaria.</li>
+        </ul>
+      `
+    },
+    {
+      titulo: 'Jugadores migrantes y salud',
+      html: `<ul>
+          <li>Un niño venezolano puede afiliarse a una EPS cuando tiene un documento migratorio válido, como el <b>Permiso por Protección Temporal (PPT)</b>. Orienta a la familia a Migración Colombia y luego a la secretaría de salud.</li>
+          <li>La <b>atención de urgencias no se le puede negar a ningún niño</b>, tenga o no EPS.</li>
+          <li>Mientras la familia regulariza la situación, el niño no se puede afiliar al club, pero eso no le quita su derecho a la recreación y al deporte (Ley 1098 de 2006, art. 30). Si el club decide dejarlo participar en los entrenamientos, que sea con una <b>póliza de accidentes</b> y sin inscribirlo en torneos.</li>
+          <li>Una póliza de accidentes deportivos es buena práctica para todos los jugadores, y muchos torneos la exigen (capítulo L5).</li>
         </ul>`
     }
   ],
@@ -121,9 +131,9 @@ export default {
     {
       q: 'Una familia quiere afiliar a su hijo, pero no tiene EPS. Propone firmar una carta en la que asume cualquier lesión. ¿Qué haces?',
       o: [
-        ['La aceptas: con la carta firmada el club queda protegido.', 0, 'Una carta así no reemplaza un requisito de la norma ni garantiza la atención del jugador.'],
-        ['Lo dejas entrenar, pero sin jugar partidos, hasta que tenga EPS.', 0, 'Puede lesionarse igual en el entrenamiento. El requisito es para afiliar al jugador, no solo para competir.'],
-        ['Le explicas que la afiliación a seguridad social es requisito y la orientas para afiliarse al régimen subsidiado.', 1, 'Correcto. El certificado de seguridad social en salud es requisito (art. 6, numeral 3).']
+        ['La aceptas: con la carta firmada el club queda protegido.', 0, 'Una carta así no reemplaza un requisito de la norma, no garantiza la atención del jugador y no exonera al club de su deber de cuidado frente a un menor.'],
+        ['Lo afilias igual, porque el niño tiene derecho al deporte.', 0, 'El derecho al deporte no elimina el requisito: sin EPS no se puede afiliar (art. 6). Lo que sí puedes es buscar cómo participe mientras tanto.'],
+        ['Le explicas que la EPS es requisito para afiliarlo y la orientas al régimen subsidiado. Mientras tanto, si el club lo deja participar, que sea con póliza de accidentes y sin inscribirlo en torneos.', 1, 'Correcto. El certificado de seguridad social es requisito de afiliación (art. 6), pero no hay que dejar al niño por fuera del deporte mientras se regulariza.']
       ]
     }
   ],
