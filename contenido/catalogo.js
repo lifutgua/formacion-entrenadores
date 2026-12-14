@@ -46,7 +46,10 @@ export const BLOQUES = [
       { id: 'L5.3', cap: 5, titulo: 'Después de una lesión: informe, reclamación y regreso', minutos: 11, producto: 'Protocolo después de una lesión' },
       { id: 'L6.1', cap: 6, titulo: 'Los datos de los jugadores: qué pedir, cómo guardarlos y hasta cuándo', minutos: 12, producto: 'Inventario de datos del club' },
       { id: 'L6.2', cap: 6, titulo: 'La autorización de las familias', minutos: 11, producto: 'Formato de autorización de datos e imagen' },
-      { id: 'L6.3', cap: 6, titulo: 'Fotos, videos y redes sociales del club', minutos: 12, producto: 'Reglas de publicación del club' }
+      { id: 'L6.3', cap: 6, titulo: 'Fotos, videos y redes sociales del club', minutos: 12, producto: 'Reglas de publicación del club' },
+      { id: 'L7.1', cap: 7, titulo: 'El club ante la DIAN: RUT, régimen y declaración de renta', minutos: 13, producto: 'Calendario tributario del club' },
+      { id: 'L7.2', cap: 7, titulo: 'La plata del club: cuotas, ventas, donaciones y rifas', minutos: 12, producto: 'Reglas para manejar el dinero del club' },
+      { id: 'L7.3', cap: 7, titulo: 'Pagar a entrenadores, árbitros y proveedores: soportes y retenciones', minutos: 11, producto: 'Procedimiento de pagos del club' }
     ]
   },
   {
