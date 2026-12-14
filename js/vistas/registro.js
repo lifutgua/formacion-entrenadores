@@ -30,7 +30,7 @@ export function render(el) {
         </div>
         ${campoCategorias()}
         <label class="consent"><input type="checkbox" id="consentimiento" name="consentimiento">
-          <span>Autorizo el tratamiento de mis datos personales (nombre, club, municipio, categorías y mi avance en la plataforma) para fines de formación y seguimiento, de acuerdo con la Ley 1581 de 2012. Puedo pedir que se actualicen o se eliminen en cualquier momento.</span></label>
+          <span>Autorizo el tratamiento de mis datos personales (nombre, club, municipio, categorías, mi avance en la plataforma y lo que escribo en las herramientas de las lecciones) para fines de formación y seguimiento por parte del equipo de la liga, de acuerdo con la Ley 1581 de 2012. Puedo pedir que se actualicen o se eliminen en cualquier momento.</span></label>
         <p class="error" id="err" role="alert"></p>
         <button class="btn ancho" id="btn" type="submit">Crear cuenta</button>
         <p class="pie">¿Ya tienes cuenta? <a href="#/entrar">Entra aquí</a></p>

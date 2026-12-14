@@ -55,7 +55,7 @@ export default {
   herramienta: {
     tipo: 'checklist',
     titulo: 'Revisa las prácticas de tu equipo',
-    intro: 'Esta revisión es para que mejores. Como los demás productos de la plataforma, la puede ver el equipo de seguimiento de la liga, que acompaña tu formación. Marca “Listo” si ya lo cumples, “En trámite” si lo estás cambiando y “Falta” si todavía no.',
+    intro: 'Esta revisión es para que mejores. Como los demás productos de la plataforma, la ve el equipo de seguimiento de la liga, con un solo fin: acompañar tu formación. Marca “Listo” si ya lo cumples, “En trámite” si lo estás cambiando y “Falta” si todavía no.',
     tituloSalida: 'REVISIÓN DE PRÁCTICAS DEL ENTRENAMIENTO',
     campos: [
       { id: 'categoria', etiqueta: 'Categoría que entrenas', placeholder: 'Ej.: Sub-11' }
