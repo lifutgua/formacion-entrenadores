@@ -32,13 +32,15 @@ ${lineasOpc ? `\nFinalidades opcionales (marque una opción en cada una; si no a
 Declaro que me informaron que:
 • Las respuestas sobre datos de menores y sobre datos sensibles, como los de salud, son voluntarias. Sin los datos de las finalidades necesarias, el club no puede afiliar ni inscribir al jugador.
 • Puedo conocer, actualizar y rectificar los datos; pedir prueba de esta autorización; saber cómo se han usado; revocarla o pedir que se supriman cuando no haya un deber de conservarlos; acceder a ellos gratis, y quejarme ante la Superintendencia de Industria y Comercio (Ley 1581 de 2012, art. 8).
-• Para ejercer esos derechos o presentar un reclamo puedo escribir a: ${v(d.contacto, '[correo o teléfono del responsable]')}${d.responsable ? ` (responsable: ${d.responsable})` : ''}.
+• Puedo retirar cuando quiera la autorización de las finalidades opcionales. Retirar la de las finalidades necesarias no procede mientras el jugador esté afiliado: equivale a pedir su desafiliación (Decreto 1377 de 2013, art. 9).
+${d.servicios ? `• Para comunicarse y guardar información, el club usa ${d.servicios}, cuyos servidores pueden estar fuera de Colombia.\n` : ''}• Para ejercer esos derechos o presentar un reclamo puedo escribir a: ${v(d.contacto, '[correo o teléfono del responsable]')}${d.responsable ? ` (responsable: ${d.responsable})` : ''}.
 • Los datos se guardan mientras el jugador esté en el club, salvo los que el club deba conservar como prueba, por ejemplo los informes de lesión.
 ${d.politica === 'si' ? '• La política de tratamiento de datos del club está disponible en: ' + v(d.dondePolitica, '[dónde se consulta]') + '.\n' : ''}
 El jugador fue escuchado y conoce para qué se usan sus datos.
+Opinión del jugador: ________________________________________
 
 Firma del representante legal: ____________________  Fecha: ____________
-Firma o nombre del jugador (si quiere): ____________________`;
+Firma del jugador (recomendada desde los 14 años): ____________________`;
 }
 
 export const listo = d => Boolean(d && (d.club) && d.contacto && FINALIDADES.filter(f => f.obligatoria).every(f => d[f.id] === 'si') && d.politica === 'si' && d.dondePolitica);
@@ -57,6 +59,7 @@ export function montar(el, ctx) {
         ${campo('responsable', 'Responsable de los datos en el club', d.responsable, { max: 80 })}
         ${campo('contacto', 'Correo o teléfono para consultas y reclamos', d.contacto, { max: 80 })}
       </div>
+      ${campo('servicios', 'Servicios que usa el club para comunicarse o guardar datos', d.servicios, { max: 120, placeholder: 'Ej.: WhatsApp, Google Drive y Facebook' })}
       <fieldset><legend>Finalidades que incluye el formato</legend>
         ${FINALIDADES.map(f => caja(f.id, f.t + (f.obligatoria ? ' <b>(necesaria)</b>' : ' <i>(opcional: la familia marca sí o no)</i>'))).join('')}
       </fieldset>

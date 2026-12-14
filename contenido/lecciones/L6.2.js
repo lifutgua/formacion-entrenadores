@@ -24,7 +24,7 @@ export default {
       html: `<p>Al pedir la autorización, el club debe informar de manera clara (Ley 1581 de 2012, art. 12; Decreto 1377 de 2013, art. 5):</p>
         <ol class="ladder">
           <li><div><h4>Qué datos y para qué</h4><p>Todas las finalidades específicas. “Para lo que el club considere necesario” no es una finalidad. Si después aparece una finalidad nueva, hace falta una nueva autorización.</p></div></li>
-          <li><div><h4>Qué es voluntario</h4><p>Las respuestas sobre datos de menores y sobre datos sensibles, como la salud, son facultativas, y así se debe decir.</p></div></li>
+          <li><div><h4>Qué es voluntario</h4><p>La ley obliga a decir que las respuestas sobre datos de menores y datos sensibles son facultativas (Ley 1581, art. 12, lit. b). Pero hay dos tipos de datos. Los <b>necesarios para afiliar</b> (documento, contacto, EPS, certificado médico): si la familia no los entrega, el club no puede afiliar al jugador, porque la norma deportiva los exige (lección L3.2). Los <b>opcionales</b> (ficha de salud, fotos, redes): si no los entrega, el jugador participa igual.</p></div></li>
           <li><div><h4>Sus derechos</h4><p>Conocer, actualizar y rectificar los datos, pedir prueba de la autorización, revocarla o pedir que se supriman, y quejarse ante la Superintendencia de Industria y Comercio (art. 8).</p></div></li>
           <li><div><h4>Quién responde</h4><p>El nombre del club y un contacto para consultas y reclamos.</p></div></li>
         </ol>
@@ -33,17 +33,18 @@ export default {
     {
       titulo: 'Quién la firma y cómo participa el jugador',
       html: `<ul>
-          <li>La firma el <b>representante legal</b> del jugador: su papá, su mamá o quien tenga su custodia legal.</li>
+          <li>La firma el <b>representante legal</b> del jugador: su papá, su mamá o quien tenga su representación legal. Si los padres están separados, basta la firma de quien la tenga. Si los padres no están de acuerdo (uno autoriza las fotos y el otro no), lo prudente es no publicar.</li>
           <li>Antes, el jugador tiene derecho a ser escuchado, y su opinión se valora según su madurez (Decreto 1377, art. 12). En la práctica: explícale a él también para qué se usan sus datos y sus fotos, y pregúntale si está de acuerdo.</li>
           <li>Si un jugador de 15 años no quiere que publiquen su foto, aunque su familia lo haya autorizado, lo prudente es no publicarla.</li>
+          <li>Desde los 14 años, pide que el jugador también firme la autorización de imagen. No es un requisito legal, pero deja constancia de que fue escuchado.</li>
         </ul>`
     },
     {
       titulo: 'Lo opcional va aparte, y se puede retirar',
       html: `<div class="cards">
           <div><h4>Separar las finalidades</h4><p>Afiliar e inscribir al jugador es necesario. Publicar sus fotos o usarlas con un patrocinador no lo es. Cada uso opcional se autoriza por separado, con un “sí” o un “no”.</p></div>
-          <div><h4>Sin condiciones</h4><p>Ninguna actividad se puede condicionar a que la familia entregue datos sensibles (Decreto 1377, art. 6). Si no autoriza las fotos, el jugador juega igual.</p></div>
-          <div><h4>Revocable</h4><p>La familia puede retirar la autorización cuando quiera (Ley 1581, art. 8, lit. e). El club deja de usar los datos o las fotos desde ese momento.</p></div>
+          <div><h4>Sin condiciones</h4><p>La autorización debe ser libre (Ley 1581, art. 4, lit. c), y una autorización que es condición para jugar no lo es. Impedirle jugar por no autorizar fotos tampoco sirve a su interés superior (art. 7). Si no autoriza las fotos, el jugador juega igual.</p></div>
+          <div><h4>Revocable, con un límite</h4><p>La familia puede retirar cuando quiera la autorización para los usos opcionales, como las fotos o las redes, y el club deja de usarlos desde ese momento (Ley 1581, art. 8, lit. e). Para los datos que el club necesita por ley mientras el jugador esté afiliado, la revocatoria no procede (Decreto 1377, art. 9): retirarla equivale a pedir la desafiliación.</p></div>
         </div>
         <p>Una autorización general no autoriza cualquier uso. La Corte Constitucional ha advertido contra las autorizaciones que no aclaran la finalidad del uso de la imagen (Sentencia T-634 de 2013), y la ley sobre derechos de autor protege a las personas frente al uso comercial de su retrato sin consentimiento expreso (Ley 23 de 1982, art. 87).</p>`
     }
