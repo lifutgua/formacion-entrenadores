@@ -2,7 +2,7 @@
 export default {
   id: 'L4.1',
   lead: 'Las reglas de oro de la inducción cuidan a los jugadores durante el entrenamiento. Esta lección va un paso antes: quién puede estar con ellos. Al final te llevas el registro de los adultos de tu club, con las fechas de consulta al día.',
-  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 2 },
+  momentos: { situacion: 1, clave: 8, herramienta: 3, comprueba: 2 },
 
   situacion: {
     titulo: 'El voluntario que todos conocían',
@@ -25,7 +25,7 @@ export default {
         <div class="cards">
           <div><h4>Con pago o sin pago</h4><p>La regla cubre relaciones remuneradas y no remuneradas: entrenadores, asistentes, preparadores, utileros, conductores y voluntarios.</p></div>
           <div><h4>También la junta</h4><p>Incluye a representantes legales y miembros de juntas directivas de entidades que atienden a niños.</p></div>
-          <div><h4>Contacto directo</h4><p>El criterio es tener contacto directo con los jugadores. Si alguien los transporta, los cuida o los entrena, se verifica.</p></div>
+          <div><h4>Contacto directo</h4><p>El criterio es el trato directo con los jugadores, no el cargo. Quien vende en la cancha y no cuida a los niños no está obligado; si los cuida o los transporta, sí se verifica.</p></div>
         </div>
         <p class="tip">“Lo conocemos hace años” no es una verificación. La consulta protege a los jugadores y también al adulto, que queda libre de sospechas.</p>`
     },
@@ -37,23 +37,36 @@ export default {
           <li><div><h4>Antes de empezar y cada cuatro meses</h4><p>Se verifica antes de que la persona empiece y se actualiza <b>cada cuatro meses</b> mientras siga en el club (art. 4).</p></div></li>
           <li><div><h4>Guarda la constancia con reserva</h4><p>El resultado es reservado y solo sirve para decidir si la persona puede trabajar con los jugadores. Lo guarda el responsable de protección, no se comparte.</p></div></li>
         </ol>
-        <p class="tip">No verificar o contratar a una persona inhabilitada se sanciona con multas de <b>50 a 500 salarios mínimos</b>, que impone el ICBF (Ley 2375 de 2024, art. 4).</p>`
+        <p class="tip">No verificar o contratar a una persona inhabilitada se sanciona con multas de <b>50 a 500 salarios mínimos</b>, que impone el ICBF (Ley 2375 de 2024, art. 4). Si el club no tiene personería jurídica, la multa puede recaer sobre los directivos como personas (lección L2.1).</p>`
     },
     {
       titulo: 'El entrenador también tiene reglas propias',
       html: `<ul>
-          <li>La Ley 2521 de 2025 es el código deontológico y ético del entrenador deportivo. No puede ejercer quien tenga sanciones penales o disciplinarias por delitos contra la libertad sexual (art. 7).</li>
-          <li>El entrenador debe estar inscrito ante el Colegio Colombiano de Entrenamiento Deportivo, con <b>tarjeta</b> o <b>registro provisional</b>. La ley dio un año, desde agosto de 2025, para obtener el registro. Averigua si ya lo tienes o qué te falta.</li>
+          <li>Para ejercer como entrenador deportivo hay que estar inscrito en el Registro de Entrenadores Deportivos del <b>Colegio Colombiano de Entrenamiento Deportivo (COCED)</b>, con tarjeta o registro provisional (Ley 2210 de 2022, art. 7). Quien entrena sin cumplir los requisitos ejerce ilegalmente la actividad (art. 10).</li>
+          <li>La Ley 2521 de 2025 dio un año de transición para inscribirse. <b>Ese plazo terminó el 5 de agosto de 2026.</b> El club debe verificar que cada entrenador esté inscrito.</li>
+          <li>La misma Ley 2521 es el código deontológico y ético del entrenador. No puede ejercer quien tenga sanciones penales o disciplinarias por delitos contra la libertad sexual (art. 7).</li>
           <li>Un abuso o maltrato a un deportista es <b>falta gravísima</b> y puede llevar a la cancelación de la tarjeta o del registro (art. 21).</li>
         </ul>
         <p>Cómo entrenar sin maltrato lo vemos en la lección L4.2.</p>`
+    },
+    {
+      titulo: 'Lo que la consulta no muestra',
+      html: `<p>El registro solo muestra <b>condenas</b>. No detecta a quien nunca ha sido denunciado. Por eso el club necesita además reglas de conducta para todos los adultos, que también le permiten actuar si alguien no las cumple:</p>
+        <div class="cards">
+          <div><h4>Dos adultos</h4><p>Ningún adulto se queda a solas con un jugador en un espacio cerrado.</p></div>
+          <div><h4>Mensajes por los canales del equipo</h4><p>Nada de chats privados entre adultos y jugadores. Si hace falta escribirle a uno, con copia a su familia.</p></div>
+          <div><h4>Transporte</h4><p>Solo con autorización escrita de la familia, con conductor verificado y nunca un solo niño con un adulto.</p></div>
+          <div><h4>Vestuarios y viajes</h4><p>Reglas claras de supervisión y de alojamiento, acordadas antes de salir.</p></div>
+          <div><h4>Fotos y redes</h4><p>Solo con la autorización de datos e imagen de la familia (lección L3.2).</p></div>
+        </div>
+        <p class="tip">La herramienta de esta lección te deja un compromiso de conducta para que lo firme cada adulto del club, y un modelo de autorización para la consulta.</p>`
     }
   ],
 
   herramienta: {
     tipo: 'adultos',
     titulo: 'Registro de adultos de tu club',
-    intro: 'Escribe a cada adulto que tiene contacto con los jugadores, su rol y la fecha de la última consulta. La herramienta te dice quién está al día y cuándo toca la próxima consulta. No anotes aquí el resultado de la consulta: guárdalo con reserva.'
+    intro: 'Escribe a cada adulto que tiene contacto con los jugadores, su rol, la fecha de la última consulta y, si es entrenador, si está inscrito en el COCED. La herramienta te dice quién está al día y te deja el compromiso de conducta y el modelo de autorización. No anotes aquí el resultado de la consulta: guárdalo con reserva.'
   },
 
   quiz: [
@@ -88,7 +101,8 @@ export default {
     texto: 'No se puede verificar a quien no está en la lista.',
     tareas: [
       'Escribe en la herramienta a todos los adultos que tienen contacto con tus jugadores, incluidos los voluntarios.',
-      'Prepara un formato de autorización para la consulta y pídelo a quienes falten.',
+      'Usa el modelo de autorización de la herramienta y pídelo a quienes falten.',
+      'Verifica que cada entrenador esté inscrito en el COCED y que todos los adultos firmen el compromiso de conducta.',
       'Acuerda con el responsable de protección del club las fechas de las próximas consultas.'
     ]
   }

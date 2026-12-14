@@ -44,8 +44,10 @@ export default {
           <div><h4>Ejercicio como castigo</h4><p>Ranas, flexiones o vueltas por perder, por llegar tarde o por equivocarse. Cámbialo por consecuencias que enseñen: hablar del error, repetir la acción bien, perder un turno en un juego.</p></div>
           <div><h4>Gritos e insultos</h4><p>Apodos, burlas, comparaciones humillantes. Corrige la acción, no a la persona, y en privado cuando sea algo serio.</p></div>
           <div><h4>Jugar con dolor</h4><p>“Los flojos se quedan en la casa”. Si un jugador dice que le duele, para, revisa y avisa a la familia.</p></div>
+          <div><h4>Negar el agua o las pausas</h4><p>Como castigo o para “endurecer”. Con el calor de La Guajira es un riesgo real para la salud. El agua y las pausas se programan en cada entrenamiento.</p></div>
           <div><h4>Contacto para “endurecer”</h4><p>Golpes, empujones o choques que el entrenador provoca para “quitar el miedo”. No hacen parte de ningún método.</p></div>
         </div>
+        <p>Y si notas señales de maltrato que vienen de la casa, también activas la ruta de protección (lecciones I3 y L4.3).</p>
         <p class="tip">Exigir es poner metas altas y ayudar a alcanzarlas. Maltratar es usar el dolor o la humillación para conseguir obediencia. Si dudas, pregúntate si lo harías delante de la familia del jugador.</p>`
     }
   ],
@@ -53,7 +55,7 @@ export default {
   herramienta: {
     tipo: 'checklist',
     titulo: 'Revisa las prácticas de tu equipo',
-    intro: 'Sé honesto: nadie más ve tus respuestas, salvo el equipo de seguimiento de la liga. Marca “Listo” si ya lo cumples, “En trámite” si lo estás cambiando y “Falta” si todavía no.',
+    intro: 'Esta revisión es para que mejores. Como los demás productos de la plataforma, la puede ver el equipo de seguimiento de la liga, que acompaña tu formación. Marca “Listo” si ya lo cumples, “En trámite” si lo estás cambiando y “Falta” si todavía no.',
     tituloSalida: 'REVISIÓN DE PRÁCTICAS DEL ENTRENAMIENTO',
     campos: [
       { id: 'categoria', etiqueta: 'Categoría que entrenas', placeholder: 'Ej.: Sub-11' }
@@ -68,6 +70,8 @@ export default {
       { nombre: 'Dolor y lesiones', items: [
         { t: 'Si un jugador dice que le duele, lo saco de la práctica y lo reviso.', nota: 'Nunca le digas que siga “para que se haga fuerte”.' },
         { t: 'Aviso a la familia cuando un jugador se lastima, aunque parezca leve.', nota: 'El mismo día, por el canal acordado con la familia.' },
+        { t: 'Dejo registro escrito de cada lesión: fecha, qué pasó y qué se hizo.', nota: 'Protege al jugador y al club.' },
+        { t: 'Nunca niego el agua ni las pausas como castigo o para “endurecer”.', nota: 'Programa pausas de hidratación en cada entrenamiento.' },
         { t: 'Las cargas y los ejercicios son adecuados a la edad.', nota: 'Lo verás a fondo en el bloque Deportivo.' }
       ] },
       { nombre: 'Equipo y familias', items: [

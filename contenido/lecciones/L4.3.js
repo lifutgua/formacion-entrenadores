@@ -13,7 +13,7 @@ export default {
     ],
     pregunta: {
       titulo: '¿Cuántos errores ves?',
-      texto: 'Cuéntalos antes de seguir: hay por lo menos tres, y cada uno tiene que ver con una regla de esta lección.'
+      texto: 'Cuéntalos antes de seguir: hay por lo menos cuatro, empezando por quién debía denunciar. Cada uno tiene que ver con una regla de esta lección.'
     }
   },
 
@@ -25,6 +25,8 @@ export default {
           <li>Toda persona y toda asociación debe <b>dar aviso o denunciar</b> los delitos o acciones que vulneren los derechos de los niños (Ley 1098 de 2006, art. 40).</li>
           <li>Ante cualquier indicio o caso de <b>abuso sexual</b>, la denuncia se hace <b>dentro de las 24 horas</b> siguientes a conocerlo (Ley 1146 de 2007, art. 15).</li>
           <li>El entrenador tiene además el deber de denunciar los hechos que puedan ser delito (Ley 2521 de 2025, art. 6).</li>
+          <li>El deber es de <b>quien conoce el hecho</b>: no basta con contárselo al presidente.</li>
+          <li>No denunciar también puede tener consecuencias penales. Por ejemplo, quien por su oficio o actividad sabe que se usan medios de comunicación para buscar contacto sexual con menores y no lo informa, comete el delito de omisión de denuncia (Código Penal, arts. 219-A y 219-B).</li>
         </ul>
         <div class="cards">
           <div><h4>ICBF · 141</h4><p>Línea gratuita nacional, las 24 horas, para denunciar maltrato, violencia sexual y otras vulneraciones.</p></div>
@@ -38,20 +40,26 @@ export default {
       titulo: 'Lo que el club nunca debe hacer',
       html: `<div class="cards">
           <div><h4>Investigar o “aclarar”</h4><p>Ni la junta ni la comisión disciplinaria investigan un posible delito. Eso es trabajo de la Fiscalía.</p></div>
-          <div><h4>Confrontar</h4><p>Nunca se cita a la víctima con la persona señalada. La Corte Constitucional ordenó garantizar la no confrontación con el presunto agresor (Sentencia T-525 de 2025).</p></div>
-          <div><h4>Sancionar a quien denuncia</h4><p>Una queja de violencia sexual <b>no puede ser, bajo ningún supuesto</b>, motivo para abrir un proceso disciplinario contra la presunta víctima (T-525 de 2025).</p></div>
+          <div><h4>Confrontar o hacer repetir</h4><p>Nunca se cita a la víctima con la persona señalada ni se le pide contar su historia una y otra vez. Ni siquiera en un juicio se expone a un menor frente a su agresor (Ley 1098 de 2006, art. 194), y la víctima de un delito sexual se entrevista, preferiblemente, una sola vez y por personal entrenado (Ley 1652 de 2013).</p></div>
+          <div><h4>Sancionar a quien denuncia</h4><p>Una queja de violencia sexual no puede ser, bajo ningún supuesto, el fundamento para iniciar de manera inmediata un proceso disciplinario contra la presunta víctima (Corte Constitucional, Sentencia T-525 de 2025).</p></div>
           <div><h4>Divulgar</h4><p>Nada de grupos de WhatsApp, rumores ni comunicados con nombres. La reserva protege al niño y a la investigación.</p></div>
-        </div>`
+        </div>
+        <div class="oscuro"><h4>Las pruebas no se copian</h4><ul>
+          <li><b>No copies, no tomes capturas de pantalla y no reenvíes</b> mensajes, fotos o videos de contenido sexual de un menor, aunque sea para tener pruebas. Guardar ese material puede ser delito (Código Penal, art. 218) y daña la cadena de custodia.</li>
+          <li>Anota solo lo básico: fecha, hora, número o cuenta que envió los mensajes y quién te los mostró.</li>
+          <li>Pide a la familia que <b>no borre nada</b> y que lleve el celular tal como está. Las pruebas las recoge la Fiscalía.</li>
+        </ul></div>`
     },
     {
       titulo: 'Lo que el club sí hace',
       html: `<ol class="ladder">
-          <li><div><h4>Proteger de inmediato</h4><p>Asegura que el jugador no quede en contacto con la persona señalada. Como <b>medida preventiva</b>, no como sanción, aparta a esa persona del contacto con los jugadores mientras actúan las autoridades. La presunción de inocencia se respeta con reserva, no exponiendo al niño.</p></div></li>
+          <li><div><h4>Proteger de inmediato</h4><p>Asegura que el jugador no quede en contacto con la persona señalada. Como <b>medida preventiva</b>, no como sanción, aparta a esa persona del contacto con los jugadores mientras actúan las autoridades. La presunción de inocencia se respeta con reserva, no exponiendo al niño. Si la persona tiene contrato de trabajo, hazlo según el contrato o el reglamento (por ejemplo, con reasignación o suspensión), no con un despido sin proceso.</p></div></li>
           <li><div><h4>Creer y acompañar</h4><p>Dale credibilidad a quien cuenta, evita que repita su historia muchas veces y ofrece orientación sobre la denuncia y apoyo psicosocial.</p></div></li>
           <li><div><h4>Avisar a la familia</h4><p>Salvo que el riesgo venga de la casa: en ese caso, las autoridades deciden cómo hacerlo.</p></div></li>
-          <li><div><h4>Dejar registro y evitar represalias</h4><p>Anota fechas y hechos, guarda los mensajes o pruebas sin reenviarlos, y vigila que el jugador no sufra represalias en el equipo.</p></div></li>
+          <li><div><h4>Dejar registro y evitar represalias</h4><p>Anota fechas y hechos, sin copiar ni capturar ningún material, y vigila que el jugador no sufra represalias en el equipo.</p></div></li>
         </ol>
-        <p class="tip">En la Sentencia T-525 de 2025, la Corte ordenó que las organizaciones deportivas del caso adoptaran protocolos con rutas de prevención y atención, sin represalias ni desincentivos para denunciar. Aunque fue una orden para un caso concreto, marca el estándar que se espera de cualquier club.</p>`
+        <p class="tip">En la Sentencia T-525 de 2025, la Corte ordenó que las organizaciones deportivas del caso adoptaran protocolos con rutas de prevención y atención, sin represalias ni desincentivos para denunciar. La Corte encontró que el manejo de estas denuncias en el deporte era desarticulado. Aunque fue una orden para un caso concreto, marca el estándar que se espera de cualquier club.</p>
+        <p class="tip">Incluye en los contratos y en el código del club una cláusula de <b>separación preventiva</b> ante denuncias de violencia contra menores. Así el club puede actuar rápido y sin violar derechos laborales.</p>`
     }
   ],
 
@@ -76,8 +84,9 @@ export default {
       { nombre: 'Cuando se conoce un caso', items: [
         { t: 'Quien lo conoce denuncia en menos de 24 horas (141, 122 o 123) y avisa al responsable.', nota: 'Primero las autoridades; la junta se informa después.' },
         { t: 'La persona señalada se aparta del contacto con los jugadores como medida preventiva.', nota: 'Con reserva y sin anunciarlo en grupos.' },
-        { t: 'Nunca se confronta al jugador con la persona señalada ni se le pide repetir su relato.', nota: 'Sentencia T-525 de 2025.' },
-        { t: 'Se deja registro escrito de fechas y hechos, y se guardan las pruebas sin reenviarlas.', nota: 'Solo el responsable tiene acceso.' }
+        { t: 'Nunca se confronta al jugador con la persona señalada ni se le pide repetir su relato.', nota: 'Ley 1098 de 2006, art. 194, y Ley 1652 de 2013.' },
+        { t: 'Los contratos y el código del club permiten la separación preventiva ante una denuncia.', nota: 'Revísalo con la junta y, si puedes, con un abogado.' },
+        { t: 'Se deja registro escrito de fechas y hechos, sin copiar ni capturar el material, y se le pide a la familia que no borre nada.', nota: 'Las pruebas las recoge la Fiscalía. Solo el responsable tiene acceso al registro.' }
       ] },
       { nombre: 'Después', items: [
         { t: 'El jugador y su familia reciben orientación y acompañamiento.', nota: 'La Comisaría o el ICBF pueden orientar sobre apoyo psicosocial.' },
@@ -101,7 +110,7 @@ export default {
       o: [
         ['Se puede, si se demuestra que la queja no era cierta.', 0, 'Que la queja sea o no cierta lo deciden las autoridades, no el club.'],
         ['Se puede, siempre que se respete su debido proceso.', 0, 'El problema no es el procedimiento: la queja misma no puede ser motivo de sanción.'],
-        ['No: una queja de violencia sexual no puede ser motivo de un proceso disciplinario contra la presunta víctima.', 1, 'Así es (Corte Constitucional, Sentencia T-525 de 2025).']
+        ['No: una queja de violencia sexual no puede ser el fundamento para abrir un proceso disciplinario contra la presunta víctima.', 1, 'Así es. La Corte dijo que la queja “no puede ser, bajo ningún supuesto, el fundamento para iniciar de manera inmediata un proceso disciplinario contra la presunta víctima” (Sentencia T-525 de 2025).']
       ]
     },
     {
