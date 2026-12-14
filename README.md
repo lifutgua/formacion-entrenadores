@@ -96,4 +96,4 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 
 ---
 
-© Desarrollo por Hector Jose Carrillo Britto para la Liga de Fútbol de La Guajira. Todos los derechos reservados. 2026
+© Desarrollo por Hector Jose Carrillo Britto para la Liga de Fútbol de La Guajira. Todos los derechos reservados. 2027
