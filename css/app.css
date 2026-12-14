@@ -1,0 +1,70 @@
+/* Estructura de la aplicación: barra superior, pantallas de acceso y dashboard del entrenador. */
+
+/* barra superior */
+.top{background:var(--pitch2);color:#fff;padding:0 max(5vw,16px);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+.top .marca{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.top .marca svg{width:30px;height:30px;flex:none}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{color:#dcefe2;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;min-height:40px;display:flex;align-items:center}
+.top nav a:hover,.top nav a.activa{background:rgba(255,255,255,.12);color:#fff}
+.top .quien{font-size:14px;color:#cfe8d6;display:flex;align-items:center;gap:10px}
+.top .quien button{background:transparent;border:1.5px solid rgba(255,255,255,.35);min-height:36px;padding:0 12px;font-size:14px}
+.demo{background:var(--gold);color:#1d2a10;text-align:center;font-size:14px;font-weight:600;padding:6px 16px}
+@media(max-width:700px){.top .quien span{display:none}}
+
+/* acceso: entrar y registro */
+.auth{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh}
+@media(max-width:900px){.auth{grid-template-columns:minmax(0,1fr)}}
+.auth-arte{background:var(--pitch);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.auth-arte .marca{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;color:var(--gold)}
+.auth-arte .lead{font-size:19px;color:#e9f6ec;max-width:30em;margin:0}
+.auth-arte svg{width:100%;max-width:560px;height:auto;border-radius:14px}
+@media(max-width:900px){.auth-arte svg{display:none}}
+.auth-form{display:flex;align-items:center;justify-content:center}
+.tarjeta{width:100%;max-width:480px;display:grid;gap:16px}
+.tarjeta.ancha{max-width:640px}
+.tarjeta .pie{text-align:center;margin:0;font-size:15px}
+.aviso-demo{background:var(--card);border-radius:12px;padding:12px 14px;font-size:15px}
+.aviso-demo code{font-weight:700}
+.clave{position:relative}
+.clave input{padding-right:92px}
+.clave button{position:absolute;right:6px;bottom:4px;min-height:36px;padding:0 10px;font-size:14px;background:transparent;color:var(--hi);border:0}
+.cats{display:flex;flex-wrap:wrap;gap:8px}
+.cats label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:99px;padding:6px 14px 6px 10px;cursor:pointer;min-height:44px;font-weight:600}
+.cats label:has(input:checked){background:var(--pitch);border-color:var(--pitch);color:#fff}
+.consent{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;font-size:14px;color:var(--soft)}
+.medidor{font-size:14px;color:var(--soft)}
+
+/* dashboard del entrenador */
+.saludo{background:var(--pitch);color:#fff}
+.saludo .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:860px){.saludo .wrap{grid-template-columns:minmax(0,1fr)}}
+.saludo .perfil{color:#cfe8d6;font-size:16px;margin-top:10px}
+.avance{background:rgba(255,255,255,.1);border-radius:16px;padding:20px}
+.avance .cifra{font-family:"Barlow Condensed",sans-serif;font-size:48px;font-weight:800;line-height:1}
+.avance .prog{background:rgba(255,255,255,.2);margin:12px 0}
+.avance .prog i{background:var(--gold)}
+.avance p{margin:0 0 14px;color:#e9f6ec}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
+.tile{background:var(--card);border-radius:14px;padding:16px 18px}
+.tile b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:36px;font-weight:800;line-height:1.1}
+.tile span{font-size:15px;color:var(--soft)}
+.lista-lecciones{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.lista-lecciones li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border-radius:14px;padding:14px 16px}
+@media(max-width:560px){.lista-lecciones li{grid-template-columns:44px minmax(0,1fr)}.lista-lecciones li .btn{grid-column:1/-1}}
+.lista-lecciones .k{width:44px;height:44px;border-radius:50%;background:var(--pitch);color:#fff;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:20px}
+.lista-lecciones .k.hecha{background:var(--gold);color:#1d2a10}
+.lista-lecciones h3{font-size:21px;margin-bottom:4px}
+.lista-lecciones .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--soft)}
+.seccion-titulo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px}
+.productos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:16px}
+.producto{border:1.5px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:8px;align-content:start}
+.producto h3{font-size:20px}
+.bloques{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:16px}
+.bloque{border-radius:14px;padding:18px;background:var(--card);display:grid;gap:8px;align-content:start}
+.bloque.bloqueado{opacity:.85}
+.bloque ul{margin:4px 0 0;padding-left:18px;font-size:15px;color:var(--soft)}
+.actividad{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px;font-size:15px}
+.actividad li{display:flex;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
+.actividad li span:last-child{color:var(--soft);white-space:nowrap}
