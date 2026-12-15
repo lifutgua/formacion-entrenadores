@@ -14,10 +14,10 @@ export const PILARES = [
   { id: 'pEntreno', t: 'Entrenamientos: lo que aprenden', idea: 'video corto de un ejercicio o foto del grupo trabajando, con una frase sobre qué se entrena' },
   { id: 'pPartido', t: 'Partidos y resultados', idea: 'foto del equipo y resultado, publicado después del partido, sin burlas al rival ni críticas al árbitro' },
   { id: 'pValores', t: 'Valores e historias del club', idea: 'un entrenador, un voluntario, una familia o un valor del club (A1.1), contado en pocas líneas' },
-  { id: 'pAvisos', t: 'Avisos para las familias', idea: 'calendario, cambios de horario o reunión; lo urgente va además por el grupo de familias' },
+  { id: 'pAvisos', t: 'Avisos para las familias', idea: 'calendario, cambios de horario o reunión; lo urgente lo envía además quien administra el grupo de familias; las listas de convocados van solo por ese grupo' },
   { id: 'pInscrip', t: 'Inscripciones, escuela o visoría', idea: 'requisitos, fechas y contacto del club (capítulo A6); recuerda que no se cobra por probar' },
   { id: 'pPatro', t: 'Agradecimiento a patrocinadores', idea: 'lo acordado con el patrocinador (A5.3), mostrando en qué ayudó: transporte, uniformes, hidratación' },
-  { id: 'pLogros', t: 'Logros del club', idea: 'cifras totales del semestre, una mejora en la cancha o el material, la rendición de cuentas (A4.3)' }
+  { id: 'pLogros', t: 'Logros del club', idea: 'cifras totales del semestre, una mejora en la cancha o el material, la rendición de cuentas (A4.3), con cifras totales, sin deudas ni becas de nadie' }
 ];
 
 const NOMBRE = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
@@ -71,6 +71,8 @@ export function texto(d, usuario) {
   if (p && p.posts && p.patro / p.posts > 0.25) a.push('Más de una de cada cuatro publicaciones es para patrocinadores (referencia). Las redes del club son primero para sus familias y jugadores.');
   if (p && p.fuera.length) a.push('Estas fechas no tienen un día válido del mes (escríbelas como “12: partido contra…”): ' + p.fuera.map(x => x.que).join('; ') + '.');
   if (p && !leerFechas(d.fechas).length) a.push('Agrega las fechas clave del mes: partidos, reuniones, inscripciones. Son lo primero que va al calendario.');
+  if (/sorteo|giveaway|concurso|rifa/i.test(d.fechas || '')) a.push('Hay un sorteo o concurso en las fechas. Un sorteo en redes es un juego de suerte y azar aunque sea gratis: necesita autorización y no se ofrece a menores. Mejor una dinámica sin azar.');
+  if (/convocad/i.test(d.fechas || '')) a.push('Las listas de convocados van por el grupo de familias, no en las redes (lección A2.3).');
   const cab = p ? `${MESES[p.mes]} de ${p.anio}` : '[mes]';
   return `PLAN DE CONTENIDO · ${v(d.club || (usuario && usuario.club))} · ${cab}
 
@@ -115,7 +117,7 @@ export function montar(el, ctx) {
       </div>
       <fieldset><legend>Días en que el club publica</legend>${DIAS.map(caja).join('')}</fieldset>
       <fieldset><legend>Temas del mes</legend>${PILARES.map(caja).join('')}</fieldset>
-      ${campo('fechas', 'Fechas clave del mes (una por línea: día y qué pasa)', d.fechas, { area: true, max: 500, placeholder: '6: partido contra el club del barrio\n20: reunión de padres' })}
+      ${campo('fechas', 'Fechas clave del mes, del calendario de la temporada (lección A2.1). Una por línea: día y qué pasa', d.fechas, { area: true, max: 500, placeholder: '6: partido contra el club del barrio\n20: reunión de padres' })}
     </form>
     ${salida()}
   </div>`;

@@ -27,7 +27,7 @@ export default {
           <div><h4>Patrocinadores</h4><p>Un club activo y ordenado convence más que cualquier carta (capítulo A5).</p></div>
           <div><h4>Comunidad</h4><p>Historias de los entrenadores, los voluntarios y los valores del club (lección A1.1).</p></div>
         </div>
-        <p class="tip">No hace falta estar en todas las redes. Elige una o dos donde estén las familias de tu club: pregúntales en la reunión de padres. Y antes de empezar, que las cuentas sean del club: creadas con el correo del club, con dos administradores y verificación en dos pasos (lección A3.2). En Facebook, una página, no un perfil personal; en Instagram, una cuenta profesional, que además muestra estadísticas.</p>`
+        <p class="tip">No hace falta estar en todas las redes. Elige una o dos donde estén las familias de tu club: pregúntales en la reunión de padres. Y antes de empezar, que las cuentas sean del club. En Facebook, el club tiene una página, no un perfil personal. Las páginas se administran desde los perfiles de las personas, así que pon al menos dos administradores con control total, de dos personas distintas de la junta, y, si puedes, crea un portafolio comercial de Meta con el correo del club, que sea el dueño de la página. En Instagram, una cuenta profesional creada con el correo del club, que además muestra estadísticas. Todo con verificación en dos pasos (lección A3.2). Para avisos generales también sirve un canal de WhatsApp del club: los seguidores no ven los números de los demás.</p>`
     },
     {
       titulo: 'Buenas fotos y videos con el celular',
@@ -38,8 +38,9 @@ export default {
           <li><div><h4>Horizontal o vertical</h4><p>Horizontal para las fotos del equipo y las publicaciones de Facebook; vertical para las historias y los videos cortos.</p></div></li>
           <li><div><h4>Videos cortos y quietos</h4><p>Por ejemplo, de 15 a 30 segundos, con el celular firme y las dos manos. Si alguien habla, acércate para que se oiga.</p></div></li>
           <li><div><h4>Edición sencilla</h4><p>El editor del celular basta: recortar, enderezar y subir la luz. Sin filtros fuertes ni primeros planos innecesarios de los jugadores (lección L6.3).</p></div></li>
+          <li><div><h4>Sin ubicación</h4><p>Desactiva en la cámara del celular la opción de guardar la ubicación en las fotos, y no etiquetes el lugar al publicar desde un viaje o un alojamiento (lección L6.3).</p></div></li>
         </ol>
-        <p class="tip">Sube las fotos con wifi para ahorrar datos, guarda las que sirven en la carpeta del club y bórralas del celular personal (lección A3.2). Las fotos de jugadores sin autorización de imagen no se guardan para publicar.</p>`
+        <p class="tip">Sube las fotos con wifi para ahorrar datos, guarda las que sirven en la carpeta del club y bórralas del celular personal (lección A3.2). Las fotos de jugadores sin autorización de imagen no se guardan para publicar. Las de las jugadoras, como las de todos, solo deportivas: nunca poses o ángulos que las sexualicen (lección A6.3).</p>`
     },
     {
       titulo: 'Un texto que sirve',
@@ -50,6 +51,7 @@ export default {
           <li>Respeta al rival y al árbitro, aunque se haya perdido. Los rivales también son menores, y el club responde por lo que publica (lección L10.1). Los reclamos van por escrito y a tiempo, no en redes (lección L10.2).</li>
           <li>Termina con una invitación clara: “Inscripciones por el número del club”, no con el número personal de un entrenador.</li>
           <li>Para la música de los videos, usa la biblioteca de la red social. Con canciones ajenas, la red puede silenciar o bajar el video.</li>
+          <li>Nada de sorteos ni concursos de azar en las redes del club, aunque sean gratis (lección A8.2), ni contenido de campañas o candidatos (lección A5.2).</li>
           <li>Si muchas familias hablan wayuunaiki, un saludo o un aviso en su lengua, revisado por alguien de la comunidad, acerca al club.</li>
         </ul>`
     },
@@ -57,9 +59,9 @@ export default {
       titulo: 'Comentarios, mensajes y errores',
       html: `<div class="cards">
           <div><h4>Mensajes de jugadores</h4><p>La cuenta del club no sigue ni escribe por privado a los jugadores. Nada de chats privados entre adultos y jugadores (lección L4.1). Si un jugador escribe, se le da la información general y se le pide que su familia escriba al número del club.</p></div>
-          <div><h4>Cuentas de los jugadores</h4><p>Las redes sociales piden una edad mínima, por lo general 13 años, en sus condiciones. No etiquetes las cuentas personales de los jugadores.</p></div>
+          <div><h4>Cuentas de los jugadores</h4><p>Las redes sociales piden una edad mínima, por lo general 13 años, en sus condiciones. No etiquetes las cuentas personales de los jugadores, y no les pidas participar en dinámicas de las redes.</p></div>
           <div><h4>Críticas</h4><p>Una crítica respetuosa se responde una vez, con calma, y se invita a hablar en privado con el número del club. Nunca se discute en público.</p></div>
-          <div><h4>Insultos y burlas</h4><p>Se ocultan o se borran, y se bloquea a quien los escribió. Si hay acoso a un jugador, se informa al responsable de protección (lección L4.3).</p></div>
+          <div><h4>Insultos y burlas</h4><p>Se ocultan o se borran, y se bloquea a quien los escribió. Facebook e Instagram permiten ocultar automáticamente los comentarios con ciertas palabras: configúralo con las más comunes. Si hay acoso a un jugador, se informa al responsable de protección (lección L4.3).</p></div>
           <div><h4>Si el club se equivoca</h4><p>Se baja la publicación de inmediato, se avisa a la familia y se corrige lo que falló. Si la familia o el jugador piden bajar una foto, se baja (lección L6.3).</p></div>
         </div>`
     }
@@ -85,7 +87,7 @@ export default {
       o: [
         ['Dejarlo como administrador, porque es quien mejor conoce la página.', 0, 'Quien deja su función entrega los accesos y se cambian las claves (lección A1.2).'],
         ['Nada especial: si la página está a su nombre, el club abre otra.', 0, 'Así el club pierde sus seguidores y su historia, como en el caso.'],
-        ['Que la página ya fuera del club: con su correo y dos administradores. Al irse, entrega los accesos y se cambian las claves.', 1, 'Así es: las cuentas son del club, no de quien las maneja (lecciones A1.2 y A3.2).']
+        ['Que la página ya fuera del club, con al menos dos administradores con control total. Al irse, se le quita el acceso y se cambian las claves.', 1, 'Así es: las cuentas son del club, no de quien las maneja (lecciones A1.2 y A3.2).']
       ]
     },
     {

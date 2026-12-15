@@ -13,15 +13,16 @@ export const OBJETIVOS = [
 ];
 
 export const SEGURIDAD = [
-  { id: 'sCorreo', t: 'Las cuentas están creadas con el correo del club (lección A3.2).', falta: 'Crea o pasa las cuentas al correo del club: si el dueño es una persona, el club puede perderlas.' },
+  { id: 'sCorreo', t: 'La página de Facebook tiene al menos dos administradores con control total (o un portafolio comercial con el correo del club), y la cuenta de Instagram está creada con el correo del club.', falta: 'Una página de Facebook se administra desde perfiles personales: pon dos administradores con control total y, si puedes, un portafolio comercial con el correo del club como dueño. La cuenta de Instagram, con el correo del club (lección A3.2).' },
   { id: 'sDosPasos', t: 'Tienen verificación en dos pasos.', falta: 'Activa la verificación en dos pasos: evita la mayoría de los robos de cuenta.' },
+  { id: 'sUbicacion', t: 'Los celulares que toman fotos para el club no guardan la ubicación en las fotos.', falta: 'Desactiva en la cámara la opción de guardar la ubicación, y no etiquetes el lugar al publicar desde un viaje o un alojamiento.' },
   { id: 'sPagina', t: 'En Facebook es una página, no un perfil personal; en Instagram, una cuenta profesional.', falta: 'Un club no usa un perfil personal: las normas de Facebook piden que los perfiles sean de personas. Una página o una cuenta profesional, además, muestra estadísticas.' }
 ];
 
 export const CHEQUEO = [
   { id: 'pAutoriz', t: 'Todos los jugadores que se reconocen tienen autorización de imagen (L6.2).' },
   { id: 'pDeportivo', t: 'Es una foto deportiva: nada de vestuarios ni alojamientos.' },
-  { id: 'pDespues', t: 'Se publica después: no muestra dónde están los jugadores ahora.' },
+  { id: 'pDespues', t: 'Se publica después y sin etiqueta de lugar: no muestra dónde están los jugadores.' },
   { id: 'pMusica', t: 'Si lleva música, es de la biblioteca de la red social.' },
   { id: 'pPatro', t: 'Si menciona a un patrocinador, está acordado con él (A5.3).' }
 ];
@@ -30,9 +31,12 @@ function revisarPie(pie) {
   const r = [];
   if (/hotel|hospedad|estamos en|ahora en|en vivo|en directo|rumbo a|saliendo hacia/i.test(pie)) r.push('El texto dice dónde están los jugadores. Publica cuando ya se fueron (lección L6.3).');
   if (/colegio|escuela [A-ZÁÉÍÓÚ]|barrio|vive en|calle \d|carrera \d|direcci/i.test(pie)) r.push('El texto da datos para ubicar a un jugador (colegio, barrio, dirección). Basta el nombre de pila o el número.');
-  if (/árbitr|arbitr|robo|robaron|ladr|vendid|amañ|corrupt/i.test(pie)) r.push('El texto ataca al árbitro o a los organizadores. Eso no se publica: el club responde por lo que dice (lección L10.1) y los reclamos van por escrito y a tiempo (L10.2).');
+  if (/árbitr|arbitr|robo|robaron|ladr|vendid|amañ|corrupt|tramp/i.test(pie)) r.push('El texto ataca al árbitro o a los organizadores. Eso no se publica: el club responde por lo que dice (lección L10.1) y los reclamos van por escrito y a tiempo (L10.2).');
   if (/llor|lesi[oó]n|lesionad|se equivoc|error de|expulsad|tarjeta roja|por culpa de/i.test(pie)) r.push('El texto expone a un jugador en un mal momento (llanto, lesión, error, expulsión). Eso no se publica (L6.3).');
   if (/paliza|humill|aplast|baile|goleada hist|les dimos/i.test(pie)) r.push('El texto se burla del rival. Los rivales también son menores: celebra lo propio sin humillar a nadie.');
+  if (/\b3\d{2}[\s.-]?\d{3}[\s.-]?\d{4}\b/.test(pie)) r.push('El texto tiene un número de celular. Si no es el número del club, quítalo.');
+  if (/sorteo|giveaway|concurso|rifa|participa por|gánate|ganate/i.test(pie)) r.push('El texto habla de un sorteo o concurso. Un sorteo en redes es un juego de suerte y azar aunque sea gratis: necesita autorización y no se ofrece a menores (lección A8.2).');
+  if (/candidat|alcald|concejal|gobernad|campaña|vot[ae]n? por/i.test(pie)) r.push('El texto menciona candidatos o campañas. El club no hace política (lección A5.2).');
   if (/@\w/.test(pie)) r.push('El texto etiqueta una cuenta. No etiquetes las cuentas personales de los jugadores; solo las del club, la liga o patrocinadores que lo acordaron.');
   return r;
 }
@@ -55,7 +59,7 @@ export function texto(d, usuario) {
 Redes del club: ${v(d.redes, '[cuáles]')}
 Administran: ${v(d.admin1, '[nombre]')} y ${v(d.admin2, '[segundo administrador]')}
 Revisa antes de publicar lo que tiene jugadores: ${v(d.aprueba, '[nombre]')}
-Las contraseñas son del club y se cambian cuando alguien deja su función (lección A1.2).
+En Facebook, administradores con control total o un portafolio comercial del club. Quien deja su función pierde el acceso y se cambian las claves (lección A1.2).
 
 2. PARA QUÉ PUBLICAMOS
 ${obj.length ? obj.map(x => `- ${x.t}: ${x.idea}.`).join('\n') : '[Elige los objetivos]'}
@@ -63,13 +67,14 @@ Lo que publicamos muestra a los jugadores aprendiendo y jugando, no solo los res
 
 3. ANTES DE PUBLICAR (reglas de la lección L6.3)
 - ¿Todos los que se reconocen tienen autorización de imagen? Si no, se recorta o no se publica.
-- ¿Nada de vestuarios, alojamientos ni ubicación en tiempo real?
+- ¿Nada de vestuarios, alojamientos ni ubicación en tiempo real? ¿Sin etiqueta de lugar ni ubicación guardada en la foto?
 - ¿Solo nombre de pila o número, sin apellido junto con colegio o barrio?
 - ¿Nadie aparece llorando, lesionado, equivocándose o sancionado?
 - ¿Respeta al rival, al árbitro y a los organizadores?
 - ¿Sin etiquetar cuentas personales de jugadores?
 - ¿Música de la biblioteca de la red? Con canciones ajenas, la red puede silenciar o bajar el video.
 - ¿El patrocinador que aparece lo acordó?
+- ¿Sin sorteos ni concursos de azar, y sin campañas ni candidatos?
 
 4. COMENTARIOS Y MENSAJES
 - Se responden desde la cuenta del club, ${v(d.horario, 'en el horario que fije el club')}.
@@ -77,6 +82,7 @@ Lo que publicamos muestra a los jugadores aprendiendo y jugando, no solo los res
 - Una crítica respetuosa se responde una vez, con calma, y se invita a hablar por el número del club.
 - Insultos, burlas a un jugador o datos de menores: se ocultan o se borran, y se bloquea a quien los escribió.
 - Nunca se discute en público con árbitros, rivales u otras familias.
+- El filtro de palabras de la red oculta automáticamente los comentarios con insultos comunes.
 
 5. SI ALGO SALE MAL
 - Se baja la publicación de inmediato si expone a un jugador o si la familia lo pide (Ley 1581, art. 8).
