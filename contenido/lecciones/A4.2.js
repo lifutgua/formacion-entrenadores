@@ -23,8 +23,8 @@ export default {
       titulo: 'Reglas claras desde el principio',
       html: `<ol class="ladder">
           <li><div><h4>Cuotas aprobadas</h4><p>Solo las que aprobó la asamblea, en su monto exacto (lecciones L2.3 y L7.2).</p></div></li>
-          <li><div><h4>Fecha y canal</h4><p>Cuándo se paga y dónde: la cuenta del club o la tesorería con recibo numerado (lección A3.1). Nunca al entrenador.</p></div></li>
-          <li><div><h4>Apoyos</h4><p>Qué ofrece el club a quien no puede pagar: becas con criterios escritos, cuota social, descuento por hermanos, trabajo voluntario de la familia o un padrino (lección A1.1).</p></div></li>
+          <li><div><h4>Fecha y canal</h4><p>Cuándo se paga y dónde: la cuenta del club o la tesorería con recibo numerado (lección A3.1). Nunca al entrenador. Si las familias pagan por una billetera digital o una transferencia inmediata, que llegue a una cuenta a nombre del club, nunca a la cuenta personal de un directivo (lección L7.1). Si la asamblea lo aprueba, un descuento por pago semestral o anual anticipado ayuda en los meses difíciles (lección A4.1).</p></div></li>
+          <li><div><h4>Apoyos</h4><p>Qué ofrece el club a quien no puede pagar: becas, cuota social, descuento por hermanos, trabajo voluntario de la familia o un padrino (lección A1.1). Las becas se dan con criterios escritos, por ejemplo la situación económica de la familia (el grupo del Sisbén es un dato objetivo), hermanos en el club o una situación especial. Que no dependan del rendimiento deportivo, que se revisen cada semestre y que los nombres de los becados no se publiquen.</p></div></li>
           <li><div><h4>Por escrito</h4><p>La política se entrega en la inscripción y se explica en la primera reunión con las familias.</p></div></li>
         </ol>`
     },
@@ -33,7 +33,7 @@ export default {
       html: `<div class="cards">
           <div><h4>1. Recordatorio privado</h4><p>Un mensaje amable y en privado al acudiente, nunca en el grupo.</p></div>
           <div><h4>2. Conversación</h4><p>Si sigue el atraso, una conversación para entender qué pasa. Muchas veces aparece una dificultad real y se puede ofrecer un apoyo.</p></div>
-          <div><h4>3. Acuerdo de pago</h4><p>Por escrito, con cuotas que la familia pueda cumplir. Mejor recuperar algo que perder al jugador y la plata.</p></div>
+          <div><h4>3. Acuerdo de pago</h4><p>Por escrito, con cuotas que la familia pueda cumplir y sin intereses ni recargos que la asamblea no haya aprobado. Mejor recuperar algo que perder al jugador y la plata.</p></div>
         </div>
         <p class="tip">Mientras tanto, el jugador sigue entrenando y jugando. La deuda es de la familia, no del jugador: se cobra por las vías normales, pero no se usa para impedir que juegue (lección L3.2).</p>`
     },
@@ -45,6 +45,8 @@ export default {
           <li>Dejarlo sin entrenar, sin jugar o sin uniforme por una deuda (lección L7.2).</li>
           <li>Que el entrenador cobre o sepa quién debe: su relación con el jugador es deportiva (lección L6.1).</li>
         </ul>
+        <p>Si los estatutos prevén la desafiliación por no pagar (lección L3.2), revísalos: con jugadores menores, lo coherente con esta política es no aplicarla, o dejarla como último recurso, después de ofrecer apoyos y un acuerdo de pago, con aviso por escrito y decisión de la comisión disciplinaria (lecciones L2.3 y L10.3).</p>
+        <p>El trabajo voluntario de la familia funciona si es ocasional (una jornada de mantenimiento, apoyo en un evento): si se vuelve un trabajo fijo, con horario y bajo órdenes, se parece a una relación laboral (lección L8.1). Si implica estar con los jugadores, regístrala como voluntaria y haz la consulta de inhabilidades (lección L4.1). Y si un comerciante apadrina un cupo, no necesita saber el nombre del jugador ni su situación familiar; el certificado de donación solo es posible si el club está en el régimen especial (lección L7.2).</p>
         <p class="tip">Para que la política sea sostenible, el presupuesto debe contar con el cumplimiento real y con el costo de las becas (lección A4.1).</p>`
     }
   ],

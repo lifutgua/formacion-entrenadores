@@ -8,9 +8,9 @@ import { esc } from '../ui.js';
 
 export const APOYOS = [
   { id: 'aHermanos', t: 'Descuento por hermanos' },
-  { id: 'aBeca', t: 'Becas totales o parciales, con criterios escritos' },
+  { id: 'aBeca', t: 'Becas totales o parciales, con criterios escritos y revisión cada semestre' },
   { id: 'aSocial', t: 'Cuota social para familias con dificultades' },
-  { id: 'aTrabajo', t: 'La familia aporta con trabajo voluntario (logística, rifas autorizadas, mantenimiento)' },
+  { id: 'aTrabajo', t: 'La familia aporta con trabajo voluntario ocasional (una jornada de mantenimiento, apoyo en un evento)' },
   { id: 'aAcuerdo', t: 'Acuerdos de pago por cuotas cuando hay deudas' },
   { id: 'aPadrino', t: 'Padrinos o patrocinadores que cubren cupos' }
 ];
@@ -29,6 +29,11 @@ export function alertas(d) {
   if (d.aBeca === 'si' && !d.criterios) a.push('Hay becas, pero no están escritos los criterios para darlas. Sin criterios, parecen favores.');
   if (!d.acta) a.push('Anota el acta de la asamblea que aprobó las cuotas.');
   if (d.canal && /entrenador|profe/i.test(d.canal)) a.push('El canal de pago menciona al entrenador. Los pagos los recibe la tesorería o van a la cuenta del club.');
+  if (d.canal && /personal|mi cuenta|mi nequi|mi daviplata/i.test(d.canal)) a.push('El canal de pago parece una cuenta personal. La plata va a una cuenta a nombre del club (lección L7.1).');
+  if (/inter[eé]s|recargo|multa/i.test((d.cuotas || '') + (d.paso2 || '') + (d.otras || ''))) a.push('La política menciona intereses, recargos o multas. Solo se cobran si los aprobó la asamblea, y no deben dejar a un jugador por fuera.');
+  if (/suspend|no (puede|podr[aá]) (jugar|entrenar)|desafili|retir/i.test((d.otras || '') + (d.paso2 || ''))) a.push('La política suspende o retira jugadores por mora. Con menores, la deuda no se usa para impedir que jueguen (lección L3.2).');
+  if (d.aBeca === 'si' && /rendimiento|mejor|talento|goleador/i.test(d.criterios || '')) a.push('Los criterios de beca mencionan el rendimiento deportivo. Las becas de inclusión se dan por la situación de la familia, no por el talento.');
+  if (d.aTrabajo === 'si') a.push('Recuerda: el trabajo de la familia es ocasional y, si implica estar con los jugadores, se registra como voluntario con consulta de inhabilidades (lecciones L4.1 y L8.1).');
   return a;
 }
 
@@ -55,8 +60,8 @@ Las familias lo piden en privado a ${v(d.contacto, '[quién]')}, y la informaci�
 SI HAY ATRASO
 1. Recordatorio privado y amable al acudiente: ${v(d.paso1, '[ej.: a los 15 días]')}.
 2. Conversación con el acudiente para entender qué pasa y ofrecer un apoyo o un acuerdo: ${v(d.paso2, '[ej.: al mes]')}.
-3. Acuerdo de pago por escrito, con cuotas que la familia pueda cumplir.
-Mientras tanto, el jugador sigue entrenando y jugando.
+3. Acuerdo de pago por escrito, con cuotas que la familia pueda cumplir y sin recargos que la asamblea no haya aprobado.
+Mientras tanto, el jugador sigue entrenando y jugando.${d.otras ? `\n\nOTRAS REGLAS\n${d.otras}` : ''}
 
 LO QUE EL CLUB NUNCA HACE
 ${NUNCA.map(x => '• ' + x).join('\n')}${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
@@ -81,13 +86,14 @@ export function montar(el, ctx) {
       </div>
       <fieldset><legend>Apoyos para quien no puede pagar</legend>
         ${APOYOS.map(caja).join('')}
-        ${campo('criterios', 'Criterios para becas y cuota social', d.criterios, { area: true, max: 300, placeholder: 'Ej.: situación económica de la familia, hermanos en el club, compromiso con los entrenamientos' })}
+        ${campo('criterios', 'Criterios para becas y cuota social', d.criterios, { area: true, max: 300, placeholder: 'Ej.: grupo del Sisbén, hermanos en el club, una situación especial de la familia' })}
         ${campo('contacto', 'A quién se le pide un apoyo', d.contacto, { max: 80 })}
       </fieldset>
       <div class="pair">
         ${campo('paso1', 'Recordatorio privado', d.paso1, { max: 60 })}
         ${campo('paso2', 'Conversación con la familia', d.paso2, { max: 60 })}
       </div>
+      ${campo('otras', 'Otras reglas (opcional: descuento por pago anticipado, etc.)', d.otras, { area: true, max: 300 })}
     </form>
     ${salida()}
   </div>`;

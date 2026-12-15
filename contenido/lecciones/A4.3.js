@@ -23,7 +23,7 @@ export default {
       titulo: 'Qué lleva la página',
       html: `<ol class="ladder">
           <li><div><h4>Saldo al inicio y al final</h4><p>Con cuánto empezó el periodo y con cuánto terminó. El saldo final debe coincidir con lo que hay en caja y en el banco.</p></div></li>
-          <li><div><h4>Lo que entró y lo que salió</h4><p>Agrupado en pocos conceptos: mensualidades, patrocinios, actividades; arbitrajes, transporte, material, póliza.</p></div></li>
+          <li><div><h4>Lo que entró y lo que salió</h4><p>Agrupado en pocos conceptos: mensualidades, patrocinios, actividades; arbitrajes, transporte, material, póliza. Si tienes el presupuesto (lección A4.1), pon al lado lo presupuestado: así las familias ven si el club cumplió el plan.</p></div></li>
           <li><div><h4>En qué se notó</h4><p>Lo que las familias pueden ver: balones nuevos, inscripción al torneo, la póliza de todos los jugadores, el viaje a la final.</p></div></li>
           <li><div><h4>Lo que viene</h4><p>Los próximos gastos grandes y cómo se van a cubrir (lección A4.1).</p></div></li>
         </ol>`
@@ -31,8 +31,8 @@ export default {
     {
       titulo: 'Reglas de la rendición',
       html: `<div class="cards">
-          <div><h4>Con soportes</h4><p>Los recibos, comprobantes y extractos están disponibles para cualquier familia que quiera verlos (lección L7.3).</p></div>
-          <div><h4>Revisada por otro</h4><p>La presenta la tesorería y la revisa otra persona de la junta o el órgano de control (lección L2.3).</p></div>
+          <div><h4>Con soportes</h4><p>Los recibos, comprobantes y extractos se pueden consultar con la tesorería, en persona y sin sacar copias de los datos de otras familias (lecciones L6.1 y L7.3). Las becas y las deudas de cada familia son reservadas.</p></div>
+          <div><h4>Revisada por otro</h4><p>Antes de presentar, dos personas cuentan el efectivo y firman el arqueo. La presenta la tesorería y la revisa otra persona de la junta o el órgano de control; si el club tiene personería, también el revisor fiscal (lecciones L1.2 y L2.3).</p></div>
           <div><h4>Sin nombres de deudores</h4><p>Las cuotas pendientes se informan solo en total (lección L6.1).</p></div>
           <div><h4>Con frecuencia</h4><p>Como ejemplo, cada semestre a las familias, cada mes a la junta y cada año a la asamblea (lección L7.2).</p></div>
         </div>`
@@ -45,7 +45,7 @@ export default {
           <li>Deja espacio para preguntas. Si no sabes una respuesta, comprométete a traerla con el soporte.</li>
           <li>Si hubo un error, dilo y explica cómo se corrigió. Ocultarlo hace más daño que el error.</li>
         </ul>
-        <p class="tip">Si el club tiene personería, la rendición a las familias no reemplaza el informe a la asamblea ni las obligaciones con la DIAN (lección L7.1).</p>`
+        <p class="tip">La rendición a las familias es una buena práctica; la rendición formal es a la asamblea, donde los jugadores menores están representados según los estatutos (lección L2.3). Si el club tiene personería, tampoco reemplaza las obligaciones con la DIAN (lección L7.1). Los patrocinadores también esperan saber en qué se usó su aporte (capítulo A5).</p>`
     }
   ],
 

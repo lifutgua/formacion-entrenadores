@@ -7,10 +7,10 @@ import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { pesos, num, leerLineas } from './presupuesto.js';
 
 export function calcular(d) {
-  const ing = leerLineas(d.ingresos), gas = leerLineas(d.gastos);
+  const ing = leerLineas(d.ingresos, false), gas = leerLineas(d.gastos, false);
   const ti = ing.reduce((a, x) => a + x.v, 0), tg = gas.reduce((a, x) => a + x.v, 0);
   const inicial = num(d.inicial), final = inicial + ti - tg;
-  const real = d.real ? num(d.real) : null;
+  const real = d.caja || d.banco ? num(d.caja) + num(d.banco) : null;
   return { ing, gas, ti, tg, inicial, final, real, malas: ing.concat(gas).filter(x => x.mala).map(x => x.c) };
 }
 
@@ -36,7 +36,7 @@ LO QUE SALIÓ
 ${lista(r.gas)}
 Total: ${pesos(r.tg)}
 
-SALDO AL FINAL: ${pesos(r.final)}${r.real !== null ? `\nEn caja y banco: ${pesos(r.real)}` : ''}${d.porCobrar ? `\nCuotas pendientes por cobrar (total): ${pesos(num(d.porCobrar))}` : ''}
+SALDO AL FINAL: ${pesos(r.final)}${r.real !== null ? `\nEn caja (arqueo firmado por dos personas): ${pesos(num(d.caja))} · En banco: ${pesos(num(d.banco))} · Total: ${pesos(r.real)}` : ''}${d.porCobrar ? `\nCuotas pendientes por cobrar (total): ${pesos(num(d.porCobrar))}` : ''}
 
 EN QUÉ SE NOTÓ LA PLATA
 ${v(d.logros, '[Ej.: 20 balones nuevos, inscripción de 3 categorías al torneo, póliza para todos los jugadores]')}
@@ -44,7 +44,7 @@ ${v(d.logros, '[Ej.: 20 balones nuevos, inscripción de 3 categorías al torneo,
 LO QUE VIENE
 ${v(d.pendientes, '[Próximos gastos grandes y cómo se van a cubrir]')}
 
-Los soportes (recibos, comprobantes y extractos) están disponibles para cualquier familia que quiera revisarlos: ${v(d.soportes, '[dónde y con quién]')}.
+Los soportes (recibos, comprobantes y extractos) se pueden consultar con la tesorería, en persona y sin copias de los datos de otras familias: ${v(d.soportes, '[dónde y con quién]')}. Las becas y las deudas de cada familia son reservadas.
 
 Presenta: ${v(d.tesorero, '[tesorería]')} · Revisó: ${v(d.reviso, '[otra persona de la junta o el control]')}${a.length ? '\n\nANTES DE PRESENTAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
@@ -63,12 +63,15 @@ export function montar(el, ctx) {
       ${campo('ingresos', 'Lo que entró (uno por línea: concepto: valor)', d.ingresos, { area: true, max: 1000, placeholder: 'Mensualidades: 4.500.000\nPatrocinio: 600.000' })}
       ${campo('gastos', 'Lo que salió (concepto: valor)', d.gastos, { area: true, max: 1000, placeholder: 'Arbitrajes: 900.000\nBalones: 450.000' })}
       <div class="pair">
-        ${campo('real', 'Lo que hay hoy en caja y banco ($)', d.real, { max: 14 })}
+        ${campo('caja', 'Efectivo en caja hoy, según el arqueo ($)', d.caja, { max: 14 })}
+        ${campo('banco', 'Saldo en el banco hoy ($)', d.banco, { max: 14 })}
+      </div>
+      <div class="pair">
         ${campo('porCobrar', 'Cuotas pendientes por cobrar, en total ($)', d.porCobrar, { max: 14 })}
       </div>
       ${campo('logros', 'En qué se notó la plata', d.logros, { area: true, max: 400 })}
       ${campo('pendientes', 'Lo que viene', d.pendientes, { area: true, max: 300 })}
-      ${campo('soportes', 'Dónde pueden ver los soportes', d.soportes, { max: 120, placeholder: 'Ej.: carpeta del club, con la tesorera, previa cita' })}
+      ${campo('soportes', 'Dónde pueden consultar los soportes', d.soportes, { max: 120, placeholder: 'Ej.: con la tesorera, en la sede, previa cita' })}
       <div class="pair">
         ${campo('tesorero', 'Presenta', d.tesorero, { max: 60 })}
         ${campo('reviso', 'Revisó', d.reviso, { max: 60 })}
