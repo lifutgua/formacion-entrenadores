@@ -85,7 +85,10 @@ export const BLOQUES = [
       { id: 'A5.4', cap: 5, titulo: 'Convocatorias públicas', minutos: 13, producto: 'Carpeta para convocatorias' },
       { id: 'A6.1', cap: 6, titulo: 'Escuela de iniciación como semillero', minutos: 13, producto: 'Plan de la escuela de iniciación' },
       { id: 'A6.2', cap: 6, titulo: 'Cómo organizar una visoría bien hecha', minutos: 14, producto: 'Plan de visoría' },
-      { id: 'A6.3', cap: 6, titulo: 'Abrir o fortalecer la rama femenina', minutos: 13, producto: 'Plan para la rama femenina' }
+      { id: 'A6.3', cap: 6, titulo: 'Abrir o fortalecer la rama femenina', minutos: 13, producto: 'Plan para la rama femenina' },
+      { id: 'A7.1', cap: 7, titulo: 'Por qué se van los jugadores', minutos: 13, producto: 'Diagnóstico de permanencia' },
+      { id: 'A7.2', cap: 7, titulo: 'Informe de progreso y reunión de padres', minutos: 13, producto: 'Formato de informe para las familias' },
+      { id: 'A7.3', cap: 7, titulo: 'El padre conflictivo: guion', minutos: 13, producto: 'Guion de conversación' }
     ]
   },
   {
