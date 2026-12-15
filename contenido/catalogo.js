@@ -75,7 +75,10 @@ export const BLOQUES = [
       { id: 'A2.2', cap: 2, titulo: 'Cómo conseguir y negociar canchas', minutos: 13, producto: 'Carta de solicitud de cancha' },
       { id: 'A2.3', cap: 2, titulo: 'Logística de un día de partido sin caos', minutos: 13, producto: 'Lista del día de partido' },
       { id: 'A3.1', cap: 3, titulo: 'Los 5 formatos que todo club necesita', minutos: 13, producto: 'Kit de formatos del club' },
-      { id: 'A3.2', cap: 3, titulo: 'Organiza tu club desde el celular', minutos: 13, producto: 'Plan digital del club' }
+      { id: 'A3.2', cap: 3, titulo: 'Organiza tu club desde el celular', minutos: 13, producto: 'Plan digital del club' },
+      { id: 'A4.1', cap: 4, titulo: 'Arma el presupuesto del año', minutos: 14, producto: 'Presupuesto anual del club' },
+      { id: 'A4.2', cap: 4, titulo: 'Mensualidades y morosidad sin perder jugadores', minutos: 13, producto: 'Política de pagos del club' },
+      { id: 'A4.3', cap: 4, titulo: 'Rinde cuentas a los padres en una página', minutos: 13, producto: 'Rendición de cuentas a las familias' }
     ]
   },
   {
