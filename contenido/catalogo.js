@@ -78,7 +78,11 @@ export const BLOQUES = [
       { id: 'A3.2', cap: 3, titulo: 'Organiza tu club desde el celular', minutos: 13, producto: 'Plan digital del club' },
       { id: 'A4.1', cap: 4, titulo: 'Arma el presupuesto del año', minutos: 14, producto: 'Presupuesto anual del club' },
       { id: 'A4.2', cap: 4, titulo: 'Mensualidades y morosidad sin perder jugadores', minutos: 13, producto: 'Política de pagos del club' },
-      { id: 'A4.3', cap: 4, titulo: 'Rinde cuentas a los padres en una página', minutos: 13, producto: 'Rendición de cuentas a las familias' }
+      { id: 'A4.3', cap: 4, titulo: 'Rinde cuentas a los padres en una página', minutos: 13, producto: 'Rendición de cuentas a las familias' },
+      { id: 'A5.1', cap: 5, titulo: '10 formas de generar ingresos propios', minutos: 13, producto: 'Plan de ingresos propios' },
+      { id: 'A5.2', cap: 5, titulo: 'Arma tu portafolio de patrocinio', minutos: 14, producto: 'Portafolio de patrocinio' },
+      { id: 'A5.3', cap: 5, titulo: 'Cómo presentarte ante un comerciante', minutos: 13, producto: 'Guion de visita y acuerdo de patrocinio' },
+      { id: 'A5.4', cap: 5, titulo: 'Convocatorias públicas', minutos: 13, producto: 'Carpeta para convocatorias' }
     ]
   },
   {
