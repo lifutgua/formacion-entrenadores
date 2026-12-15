@@ -22,9 +22,9 @@ export default {
     {
       titulo: 'Las fechas que entran primero',
       html: `<ol class="ladder">
-          <li><div><h4>Lo que no depende del club</h4><p>El calendario de la liga y de los torneos (inscripciones, fechas, finales), el calendario escolar (vacaciones, exámenes, semana de receso) y los festivos. Pide el calendario a la liga y al colegio en enero.</p></div></li>
-          <li><div><h4>Lo que el club debe cumplir</h4><p>Los vencimientos del mapa de funciones: consultas de inhabilidades, póliza, reconocimiento, afiliaciones (lección A1.2).</p></div></li>
-          <li><div><h4>Lo que el club decide</h4><p>Pretemporada, evaluaciones de los jugadores, reuniones con las familias, festivales internos, actividades para recoger fondos y el descanso.</p></div></li>
+          <li><div><h4>Lo que no depende del club</h4><p>El calendario de la liga y de los torneos (inscripciones, fechas, finales), el calendario escolar (vacaciones, exámenes, semana de receso), los festivos, las temporadas de lluvias y las fiestas del municipio. Pide el calendario a la liga y al colegio en enero. Si la liga programa finales en noviembre, cuando muchos colegios cierran el año, avisa a las familias desde que se conozca la fecha.</p></div></li>
+          <li><div><h4>Lo que el club debe cumplir</h4><p>El calendario de vencimientos que lleva la función de cumplimiento: consultas de inhabilidades cada 4 meses, póliza, reconocimiento, aviso de nuevos afiliados y, si el club tiene personería, las fechas de la DIAN (lección A1.2).</p></div></li>
+          <li><div><h4>Lo que el club decide</h4><p>Pretemporada, evaluaciones de los jugadores, reuniones con las familias, festivales internos, fechas de cobro y actividades para recoger fondos (capítulo A4), la asamblea y la rendición de cuentas según los estatutos, la elección de la junta cuando termine su periodo (lección L2.3) y el descanso.</p></div></li>
         </ol>`
     },
     {
@@ -33,7 +33,7 @@ export default {
           <div><h4>Pretemporada</h4><p>Inscripciones, carpetas al día, evaluación inicial y reunión con las familias. De 3 a 6 semanas, como ejemplo.</p></div>
           <div><h4>Competencia</h4><p>Torneos, con partidos que no choquen con exámenes. Deja semanas sin partido para recuperar.</p></div>
           <div><h4>Cierre</h4><p>Evaluación final, informe a las familias (capítulo A7), rendición de cuentas (capítulo A4) y celebración.</p></div>
-          <div><h4>Descanso</h4><p>Unas semanas sin entrenamientos formales. Los jugadores en formación necesitan pausas, no doce meses seguidos de competencia.</p></div>
+          <div><h4>Descanso</h4><p>Como referencia, de 4 a 6 semanas sin entrenamientos formales entre diciembre y enero, y una semana más liviana después de cada bloque de competencia. Los jugadores en formación necesitan pausas, no doce meses seguidos de competencia (las cargas se ven en el bloque Deportivo).</p></div>
         </div>
         <p class="tip">Si tu club no juega torneos oficiales, organiza festivales con clubes vecinos: también se planean en el calendario.</p>`
     },
@@ -41,9 +41,9 @@ export default {
       titulo: 'Que el calendario se use',
       html: `<ul>
           <li>Revísalo con los entrenadores antes de publicarlo: cada uno sabe qué fechas le complican.</li>
-          <li>Compártelo con las familias en la primera reunión y en el grupo de familias, en una imagen o un PDF de una página.</li>
+          <li>Compártelo con las familias en la primera reunión y en el grupo de familias, en una imagen o un PDF de una página, sin datos de los jugadores (lección L6.1).</li>
           <li>Cuando cambie una fecha, avisa por el mismo canal y con la mayor anticipación posible.</li>
-          <li>Ten a mano el plan para la lluvia y el calor: a qué horas no se entrena y quién avisa si se cancela.</li>
+          <li>Ten a mano el plan para la lluvia y el calor: quién decide cancelar, hasta qué hora se avisa y por qué canal.</li>
         </ul>`
     }
   ],
@@ -51,7 +51,7 @@ export default {
   herramienta: {
     tipo: 'temporada',
     titulo: 'Arma el calendario de la temporada',
-    intro: 'Escribe un evento por línea, con la fecha al inicio. La herramienta los ordena por mes, agrega los festivos y te avisa qué te falta planear.'
+    intro: 'Escribe un evento por línea, con la fecha al inicio. La herramienta los ordena por mes, agrega los festivos, te avisa si un partido cae en un puente festivo o en semana de exámenes y te dice qué te falta planear.'
   },
 
   quiz: [

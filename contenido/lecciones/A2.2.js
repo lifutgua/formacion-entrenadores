@@ -23,8 +23,9 @@ export default {
       titulo: 'A quién pedir',
       html: `<div class="cards">
           <div><h4>La alcaldía o el ente deportivo municipal</h4><p>Los municipios tienen a su cargo la construcción, administración y mantenimiento de los escenarios deportivos (Ley 181 de 1995, art. 70). Pregunta cómo se asignan los horarios y qué requisitos piden.</p></div>
-          <div><h4>Los colegios</h4><p>Muchos tienen cancha libre en las tardes o los fines de semana. A cambio, el club puede abrir cupos para sus estudiantes o apoyar sus eventos.</p></div>
-          <div><h4>Empresas, iglesias y juntas de acción comunal</h4><p>A veces tienen espacios que se usan poco. Un acuerdo claro les da tranquilidad.</p></div>
+          <div><h4>Los colegios</h4><p>Muchos tienen cancha libre en las tardes o los fines de semana. En los colegios públicos, el consejo directivo establece el procedimiento para usar las instalaciones en actividades deportivas y recreativas de la comunidad (Decreto 1860 de 1994, art. 23, lit. l). Pregunta por ese procedimiento y pide que el préstamo quede en el acta del consejo: así no depende del rector de turno. A cambio, el club puede abrir cupos para sus estudiantes o apoyar sus eventos.</p></div>
+          <div><h4>Empresas, iglesias y juntas de acción comunal</h4><p>A veces tienen espacios que se usan poco. Un comodato o permiso escrito, con duración y causas para terminarlo, les da tranquilidad.</p></div>
+          <div><h4>Canchas sintéticas privadas</h4><p>Si el club alquila por horas, pide factura o documento soporte (lección L7.3) y mete el gasto en el presupuesto (capítulo A4).</p></div>
         </div>
         <p class="tip">El reconocimiento deportivo vigente (lección L2.2) abre muchas puertas: es lo primero que piden las entidades públicas.</p>`
     },
@@ -33,13 +34,14 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>Por escrito</h4><p>Una carta corta: quiénes son, cuántos jugadores, qué horario piden, por cuánto tiempo y quién responde. Radícala y guarda la copia con el sello o el correo de recibido.</p></div></li>
           <li><div><h4>Con algo a cambio</h4><p>Aseo, jornadas de mantenimiento, cupos sin costo para niños del barrio o del colegio, apoyo en eventos. Ofrece solo lo que el club puede cumplir.</p></div></li>
-          <li><div><h4>Con una reunión</h4><p>Pide que el acuerdo quede en un acta o un permiso escrito con horarios, reglas, llaves y a quién avisar si hay daños.</p></div></li>
+          <li><div><h4>Con una reunión</h4><p>Pide que el acuerdo quede en un acta o un permiso escrito a nombre del club, no del presidente ni del entrenador, con horarios, duración, reglas, llaves y a quién avisar si hay daños. Pregunta si piden póliza de responsabilidad civil (lección L5.2).</p></div></li>
         </ol>`
     },
     {
       titulo: 'Cuidar la relación',
       html: `<ul>
-          <li>Un adulto del club en cada sesión, que llegue antes y se vaya después de los jugadores.</li>
+          <li>Al menos un adulto responsable del club en cada sesión, que llegue antes y se vaya después de los jugadores, y nunca un solo adulto a solas con un jugador (lección L4.1).</li>
+          <li>Si el club abre cupos para estudiantes del colegio, esos niños quedan a su cuidado durante la sesión: autorización de las familias, ficha y las mismas reglas de protección y datos (lecciones L4.1 y L6.1).</li>
           <li>Deja la cancha mejor de lo que la encontraste. Si algo se daña, avisa el mismo día.</li>
           <li>Respeta el horario: si otro grupo entra después, entrega a tiempo.</li>
           <li>Invita a quien presta la cancha a un partido o a la celebración de fin de año, y menciónalo en las redes del club.</li>
@@ -79,7 +81,7 @@ export default {
     texto: 'El préstamo de la cancha es uno de los activos más valiosos del club. Que no dependa de una persona.',
     tareas: [
       'Escribe la carta y radícala, o actualiza el permiso que ya tienes.',
-      'Anota en el mapa de funciones quién lleva la relación con quien presta la cancha.',
+      'Anota en el mapa de funciones quién lleva la relación con quien presta la cancha, y en el calendario la fecha en que vence el permiso.',
       'Invita a quien presta la cancha a una actividad del club.'
     ]
   }

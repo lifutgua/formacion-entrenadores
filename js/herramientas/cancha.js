@@ -21,8 +21,8 @@ export function texto(d, usuario) {
   return `${v(d.lugar, '[Municipio]')}, ${v(d.fecha, '[fecha]')}
 
 Señores
-${v(d.destinatario, '[Alcaldía, ente deportivo municipal o colegio]')}
-Atención: ${v(d.persona, '[nombre y cargo de quien decide]')}
+${d.consejo === 'si' ? `Consejo Directivo\n${v(d.destinatario, '[nombre del colegio]')}` : v(d.destinatario, '[Alcaldía, ente deportivo municipal o colegio]')}
+Atención: ${v(d.persona, d.consejo === 'si' ? '[rector o rectora, como presidente del consejo]' : '[nombre y cargo de quien decide]')}
 
 Asunto: Solicitud de uso de ${v(d.escenario, '[nombre del escenario]')}
 
@@ -31,16 +31,18 @@ ${club}, club de fútbol formativo con reconocimiento deportivo ${v(d.reconocimi
 Horario solicitado: ${v(d.horario, '[días y horas]')}
 Periodo: ${v(d.periodo, '[desde y hasta]')}
 
+Solicitamos que el permiso se otorgue a nombre del club${d.consejo === 'si' ? ' y que su aprobación quede en el acta del Consejo Directivo, conforme al procedimiento que este haya establecido para el uso de las instalaciones' : ''}.
+
 NUESTROS COMPROMISOS
-• Un adulto responsable del club estará presente en cada sesión y responderá por el uso del escenario: ${v(d.responsable, '[nombre y teléfono]')}.
+• Un adulto responsable del club estará presente en cada sesión y responderá por el uso del escenario: ${v(d.responsable, '[nombre y teléfono]')}${d.suplente ? `; suplente: ${d.suplente}` : ''}. Nunca un solo adulto quedará a solas con un jugador.
 • Usaremos solo el horario asignado y dejaremos el escenario como lo encontramos.
 • Respetaremos el reglamento de uso del escenario y las indicaciones de la entidad.
 • Los jugadores están cubiertos por la póliza de accidentes del club${d.poliza ? ` (${d.poliza})` : ''}.
 
 LO QUE OFRECEMOS A CAMBIO
-${ofertas.length ? ofertas.join('\n') : '[Elige al menos una propuesta]'}
+${ofertas.length ? ofertas.join('\n') : '[Elige al menos una propuesta]'}${d.frecuencia ? `\nFrecuencia: ${d.frecuencia}` : ''}
 
-Adjuntamos la resolución de reconocimiento deportivo, el listado de categorías y la hoja de identidad del club. Quedamos atentos a una reunión para acordar los detalles.
+Adjuntamos copia de la resolución de reconocimiento deportivo${d.poliza ? ', de la póliza' : ''}, el listado de categorías y la hoja de identidad del club. Si la entidad exige póliza de responsabilidad civil, agradecemos que nos lo indique. Quedamos atentos a una reunión para acordar los detalles.
 
 Atentamente,
 
@@ -61,7 +63,7 @@ export function montar(el, ctx) {
         ${campo('reconocimiento', 'Reconocimiento deportivo', d.reconocimiento, { max: 80, placeholder: 'Resolución número y fecha' })}
       </div>
       <div class="pair">
-        ${campo('destinatario', 'A quién va dirigida', d.destinatario, { max: 120, placeholder: 'Ej.: Instituto Municipal de Deportes' })}
+        ${campo('destinatario', 'A quién va dirigida (entidad o colegio)', d.destinatario, { max: 120, placeholder: 'Ej.: Instituto Municipal de Deportes' })}
         ${campo('persona', 'Persona que decide', d.persona, { max: 120, placeholder: 'Nombre y cargo' })}
       </div>
       <div class="pair">
@@ -76,10 +78,15 @@ export function montar(el, ctx) {
         ${campo('categorias', 'Categorías', d.categorias, { max: 80 })}
         ${campo('poliza', 'Póliza de accidentes (aseguradora y número)', d.poliza, { max: 80 })}
       </div>
-      ${campo('responsable', 'Adulto responsable en cada sesión', d.responsable, { max: 120, placeholder: 'Nombre y teléfono' })}
+      <label class="confirma"><input type="checkbox" id="consejo" ${d.consejo === 'si' ? 'checked' : ''}><span>Es un colegio público: dirigir la carta al consejo directivo.</span></label>
+      <div class="pair">
+        ${campo('responsable', 'Adulto responsable en cada sesión', d.responsable, { max: 120, placeholder: 'Nombre y teléfono' })}
+        ${campo('suplente', 'Suplente', d.suplente, { max: 120, placeholder: 'Nombre y teléfono' })}
+      </div>
       <fieldset><legend>Qué ofrece el club a cambio</legend>
         ${OFERTAS.map(caja).join('')}
         ${campo('otraOferta', 'Otra propuesta', d.otraOferta, { max: 200 })}
+        ${campo('frecuencia', 'Con qué frecuencia', d.frecuencia, { max: 120, placeholder: 'Ej.: una jornada de mantenimiento al mes' })}
       </fieldset>
       <div class="pair">
         ${campo('lugar', 'Municipio', d.lugar, { max: 60 })}
@@ -97,6 +104,7 @@ export function montar(el, ctx) {
   const cambio = () => {
     Object.assign(d, leerCampos(form));
     OFERTAS.forEach(o => { d[o.id] = form.querySelector('#' + o.id).checked ? 'si' : ''; });
+    d.consejo = form.querySelector('#consejo').checked ? 'si' : '';
     pintar();
     ctx.guardar(Object.assign({}, d));
   };
