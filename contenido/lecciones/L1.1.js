@@ -1,4 +1,4 @@
-/** Bloque Legal · L1. Estructura del fútbol en Colombia · Lección 1: Quién es quién en el fútbol colombiano. */
+/** Bloque Legal · L1. El club dentro del fútbol colombiano · Lección 1: Quién es quién en el fútbol colombiano. */
 export default {
   id: 'L1.1',
   lead: 'Ministerio, instituto departamental, alcaldía, liga, Difútbol, Federación… Cada una cumple un papel distinto con tu club. Al final te llevas el mapa de las entidades que te tocan, con sus contactos.',

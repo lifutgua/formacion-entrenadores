@@ -1,120 +1,124 @@
-/** Bloque Legal · L1. Estructura del fútbol en Colombia · Lección 2: Dónde está tu club y qué te exige cada entidad. */
+/** Bloque Legal · L1. El club dentro del fútbol colombiano · Lección 2: Qué tipo de club ser: club de hecho o club legal. */
 export default {
   id: 'L1.2',
-  lead: 'Ya sabes quién es quién. Ahora, lo que cada entidad espera de tu club y cada cuánto. Al final te llevas la lista de obligaciones del club, con las fechas que no se pueden pasar.',
-  momentos: { situacion: 1, clave: 5, herramienta: 3, comprueba: 2 },
+  lead: 'Muchos clubes funcionan años sin papeles, hasta el día en que los necesitan. Aquí ves qué pierde un club mientras no se legalice, qué figura le sirve al tuyo y en qué orden se hacen las cosas. Al final te llevas el diagnóstico legal de tu club.',
+  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 2 },
 
   situacion: {
-    titulo: 'El reconocimiento que nadie renovó',
+    titulo: 'El torneo al que no pudieron entrar',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'El club de Marcela tiene reconocimiento deportivo desde hace años. Lo tramitó el presidente anterior, que se fue del club. En la junta nadie sabe dónde quedó la resolución ni cuándo vence.',
-      'En la última asamblea eligieron un tesorero nuevo y un nuevo miembro de la comisión disciplinaria. Nadie le avisó a la alcaldía. Ahora el club quiere presentarse a una convocatoria de apoyo y le piden “reconocimiento vigente y actualizado”.'
+      'Yeison entrena desde hace cinco años una escuela con 25 jugadores en Uribia. Tienen uniformes, un nombre conocido en el barrio y buenos resultados en torneos de integración.',
+      'Este año su sub-13 tiene nivel para el torneo de la liga. Cuando va a inscribirse le preguntan por el reconocimiento deportivo del club. No lo tiene. Su categoría se queda por fuera, y los papás preguntan por qué otros clubes sí pudieron.'
     ],
     pregunta: {
-      titulo: '¿Qué falló aquí?',
-      texto: 'No fue falta de papeles: el club los tuvo. Piensa qué obligaciones siguen después de obtener el reconocimiento.'
+      titulo: 'Antes de seguir',
+      texto: '¿Tu club tiene reconocimiento deportivo? Si no lo sabes, esa ya es una respuesta: probablemente funciona como club de hecho.'
     }
   },
 
-  tituloClave: 'Lo que te pide cada entidad',
+  tituloClave: 'De club de hecho a club legal',
   ideas: [
     {
-      titulo: 'El municipio: reconocimiento vigente y al día',
-      html: `<p>La Resolución 1286 de 2024 del Ministerio del Deporte reglamenta los clubes deportivos. Sobre el reconocimiento deportivo dice:</p>
+      titulo: 'Club de hecho: funciona, pero no existe para el sistema',
+      html: `<p>Un <b>club de hecho</b> es un grupo que entrena y juega, pero sin reconocimiento deportivo. Mientras siga así:</p>
         <ul>
-          <li><b>Dura cinco años</b> desde que queda en firme la resolución que lo otorga (art. 17). “En firme” no es el día en que se firma: es cuando ya se notificó y pasó el plazo para presentar recursos. Antes de que venza hay que pedir la <b>renovación</b>.</li>
-          <li>Si cambian los miembros de la administración o del control, hay que pedir la <b>actualización</b> (art. 20). No esperes a la renovación.</li>
-          <li>Los <b>nuevos afiliados</b> se informan a la entidad que otorgó el reconocimiento dentro de los cinco días siguientes (arts. 18 a 20).</li>
-          <li>La alcaldía revisa que el club siga cumpliendo los requisitos <b>como mínimo una vez al año</b>.</li>
+          <li>No puede afiliarse a la liga ni jugar sus torneos oficiales (capítulo L4).</li>
+          <li>No accede a los beneficios que exigen reconocimiento vigente (Resolución 1286 de 2024, art. 16).</li>
+          <li>No puede recibir recursos públicos.</li>
+          <li>No tiene órganos ni reglas escritas: las decisiones dependen de quien lo dirige, y cualquier conflicto con una familia se resuelve “de palabra”.</li>
+          <li>Le cuesta probar la formación de sus jugadores si un día uno llega al profesionalismo (capítulo L5).</li>
         </ul>
-        <p class="tip">El período de la junta (4 años) y la vigencia del reconocimiento (5 años) <b>no coinciden</b>. Anota las dos fechas por separado.</p>`
+        <p class="tip">El reconocimiento hace que el club exista en el sistema deportivo, pero <b>no lo convierte en una persona jurídica</b>. La personería jurídica es la que lo separa como entidad con patrimonio propio (lección L2.3). Sin ella, ante una deuda o una demanda responden los directivos y asociados.</p>`
     },
     {
-      titulo: 'La liga: afiliación y competencia',
-      html: `<p>Para jugar los torneos oficiales, el club se afilia a la liga. La Resolución 1286 de 2024 (arts. 24 y 25) fija los requisitos para afiliarse a un organismo superior, y la liga además tiene sus propios estatutos y reglamentos.</p>
-        <ul>
-          <li>Pide a la liga, <b>por escrito</b>, la lista de requisitos de afiliación y las cuotas.</li>
-          <li>Cada temporada la liga publica el reglamento de sus torneos, con fechas de inscripción de equipos y jugadores. Si te pasas de la fecha, ese año no juegas.</li>
-        </ul>
-        <p>La inscripción de jugadores, las fichas y los reglamentos de torneo los vemos en el capítulo L3.</p>`
+      titulo: 'Tres figuras posibles',
+      html: `<div class="cards">
+          <div><h4>Club deportivo</h4><p>Para un solo deporte. Necesita <b>mínimo 10 deportistas inscritos</b>, u 8 si es un club de personas con discapacidad (Resolución 1286 de 2024, art. 3). Es la figura de la mayoría de clubes de fútbol.</p></div>
+          <div><h4>Club promotor</h4><p>Fomenta varios deportes y puede inscribir cualquier número plural de deportistas. Lo promueve la entidad de deportes del municipio. Hay un límite: en los municipios de categorías tercera a sexta, máximo uno por municipio; en los de categoría especial, primera y segunda, uno por comuna y uno por corregimiento (art. 3). Pregunta en la alcaldía si ya existe uno.</p></div>
+          <div><h4>Club de una entidad no deportiva</h4><p>Un colegio, una caja de compensación, una junta de acción comunal o una empresa pueden tener su club sin cambiar su propia estructura (Decreto Ley 1228 de 1995, art. 2). La Resolución 1286 de 2024 les pide documentos distintos, como el certificado de existencia de la entidad o el nombramiento del rector (arts. 12 y 18).</p></div>
+        </div>
+        <p class="tip">¿Tu escuela funciona dentro de un colegio o con la junta de acción comunal? Pregunta si te sirve la tercera figura: usa la personería de esa entidad y el trámite es distinto.</p>`
     },
     {
-      titulo: 'La Gobernación: solo si vas a recibir recursos públicos',
-      html: `<p>Un club deportivo del nivel municipal <b>no está obligado a tener personería jurídica</b>. Solo la necesita si quiere acceder a recursos públicos o en los demás casos que diga la ley (Resolución 1286 de 2024, art. 23). La personería la otorga la Gobernación.</p>
-        <p>Si el club va por ese camino, además debe:</p>
-        <ul>
-          <li>Tener <b>revisor fiscal</b> (contador público titulado).</li>
-          <li>Ajustar sus estatutos y sacar el <b>RUT y el NIT</b>.</li>
-        </ul>
-        <p class="tip">No confundas: <b>reconocimiento deportivo</b> (alcaldía) es para existir como club en el sistema deportivo; <b>personería jurídica</b> (Gobernación) es para manejar recursos públicos como entidad sin ánimo de lucro.</p>`
+      titulo: 'El camino, en orden',
+      html: `<ol class="ladder">
+          <li><div><h4>Reunir a los deportistas y fundar el club</h4><p>Asamblea de constitución, acta y primeros afiliados. Si el jugador es menor de edad, la solicitud de afiliación la presenta su papá, mamá o representante legal (Resolución 1286 de 2024, art. 6). Lección L2.1.</p></div></li>
+          <li><div><h4>Aprobar los estatutos y elegir los órganos</h4><p>Las reglas del club y quién lo dirige. Capítulo L3.</p></div></li>
+          <li><div><h4>Pedir el reconocimiento deportivo</h4><p>Lo otorga el alcalde por medio de la entidad de deportes del municipio. Lección L2.2.</p></div></li>
+          <li><div><h4>Afiliarse a la liga</h4><p>Con el reconocimiento vigente, el club pide su afiliación y después afilia e inscribe a sus jugadores. Capítulo L4.</p></div></li>
+          <li><div><h4>Personería jurídica, solo si hace falta</h4><p>Para recibir recursos públicos (art. 23). Lección L2.3.</p></div></li>
+        </ol>
+        <p class="tip">El listado de deportistas tiene datos personales de menores. Pide a las familias autorización por escrito para tratarlos (Ley 1581 de 2012) y guárdalo con acceso restringido.</p>`
     }
   ],
 
   herramienta: {
     tipo: 'checklist',
-    titulo: 'Revisa las obligaciones de tu club',
-    intro: 'Marca cómo está tu club en cada punto. La herramienta calcula cuándo vence el reconocimiento y te deja la lista de lo pendiente.',
-    tituloSalida: 'OBLIGACIONES DEL CLUB ANTE CADA ENTIDAD',
+    titulo: 'Diagnóstico legal de tu club',
+    intro: 'Responde con honestidad cómo está tu club hoy. Al final sabrás si funciona como club de hecho, si va en camino o si ya está legalizado, y qué lección te toca primero.',
+    tituloSalida: 'DIAGNÓSTICO LEGAL DEL CLUB',
     campos: [
-      { id: 'fechaReconocimiento', etiqueta: 'Fecha en que quedó en firme la resolución (ejecutoria) del reconocimiento deportivo', tipo: 'date', ayuda: 'Si no la sabes, pregúntala en la oficina de deportes. Si solo tienes la fecha de la resolución, súmale un mes de margen.' },
-      { id: 'fechaJunta', etiqueta: 'Fecha en que se eligió la junta actual', tipo: 'date' }
+      { id: 'figura', etiqueta: 'Figura que le sirve al club', placeholder: 'Club deportivo, club promotor o club de una entidad no deportiva' }
     ],
-    vence: { campo: 'fechaReconocimiento', anos: 5, etiqueta: 'El reconocimiento vence el' },
+    requeridos: ['figura'],
     grupos: [
-      { nombre: 'Alcaldía (ente deportivo municipal o distrital)', items: [
-        { t: 'Tenemos la resolución del reconocimiento deportivo guardada (física y digital).', nota: 'Pide una copia en la entidad de deportes del municipio.' },
-        { t: 'El reconocimiento está vigente.', nota: 'Si venció o está por vencer, prepara la renovación (lección L2.2).' },
-        { t: 'Después del último cambio de junta pedimos la actualización.', nota: 'Pide la actualización con el acta de elección de los nuevos miembros.' },
-        { t: 'Informamos los nuevos afiliados dentro de los 5 días siguientes.', nota: 'Envía la resolución de afiliación de los jugadores nuevos.' }
+      { nombre: 'Fundación del club', items: [
+        { t: 'Tenemos al menos 10 deportistas que quieren afiliarse (o el número que pida la figura elegida).', nota: 'Haz la lista de jugadores con nombre completo y documento (lección L2.1).' },
+        { t: 'Los papás o representantes de los jugadores menores firmaron la solicitud de afiliación.', nota: 'Prepara un formato de afiliación para que lo firmen las familias (lección L2.1).' },
+        { t: 'Tenemos acta de constitución firmada.', nota: 'Convoca la asamblea de constitución (lección L2.1).' }
       ] },
-      { nombre: 'Liga de Fútbol de La Guajira', items: [
-        { t: 'El club está afiliado a la liga.', nota: 'Pide por escrito los requisitos de afiliación.' },
-        { t: 'Estamos al día con las cuotas de la liga.', nota: 'Pregunta el estado de cuenta en la secretaría de la liga.' },
-        { t: 'Tenemos el reglamento de los torneos de esta temporada y sus fechas de inscripción.', nota: 'Pídelo a la liga y anota las fechas en el calendario del club.' }
+      { nombre: 'Estatutos y órganos', items: [
+        { t: 'Tenemos estatutos aprobados por la asamblea.', nota: 'Redáctalos con la lista de la lección L3.1.' },
+        { t: 'Hay un presidente o una junta elegida por la asamblea.', nota: 'Elígelos en la asamblea y déjalo en el acta (lección L3.2).' },
+        { t: 'Hay comisión disciplinaria de 3 miembros.', nota: 'Dos los elige la asamblea y uno la administración (lección L3.2).' },
+        { t: 'Los directivos tienen certificado de capacitación en administración deportiva (mínimo 40 horas).', nota: 'Inscríbanse en un curso antes de la elección (lección L2.2).' }
       ] },
-      { nombre: 'Gobernación y DIAN (solo si el club recibe recursos públicos)', items: [
-        { t: 'Sabemos si el club necesita personería jurídica.', nota: 'Si van a pedir apoyos económicos públicos, la necesitan.' },
-        { t: 'Si tenemos personería: hay revisor fiscal, RUT y NIT.', nota: 'Si no tienen personería, marquen “Listo” en este punto: no les aplica.' }
+      { nombre: 'Reconocimiento y liga', items: [
+        { t: 'El club tiene reconocimiento deportivo vigente.', nota: 'Sigue el paso a paso de la lección L2.2.' },
+        { t: 'El club está afiliado a la liga.', nota: 'Primero el reconocimiento; después la afiliación (lección L4.1).' },
+        { t: 'Los jugadores están afiliados al club e inscritos en los torneos.', nota: 'Lecciones L4.2 y L4.3.' }
       ] }
     ],
-    veredicto: r => r.no ? 'Hay obligaciones sin cumplir: empieza por las de la alcaldía, porque sin reconocimiento vigente el club no accede a beneficios.' : r.tramite ? 'Vas bien: termina lo que está en trámite y pon las fechas en el calendario del club.' : 'El club está al día. Revisa esta lista cada año, después de la asamblea.'
+    veredicto: r => r.si === r.total ? 'RESULTADO: club legalizado. Mantén vigente el reconocimiento y al día la afiliación.'
+      : r.si + r.tramite >= r.total / 2 ? 'RESULTADO: club en camino. Termina lo pendiente en el orden de la lista.'
+      : 'RESULTADO: club de hecho. Empieza por los deportistas y el acta de constitución (lección L2.1).'
   },
 
   quiz: [
     {
-      q: 'El club de Marcela cambió de tesorero en marzo. Su reconocimiento vence en dos años. ¿Qué debe hacer?',
+      q: 'La escuela de Yeison tiene 25 jugadores de fútbol, todos menores de edad. ¿Cuál es la figura más adecuada?',
       o: [
-        ['Esperar a la renovación y reportar ahí todos los cambios juntos.', 0, 'Es lo que hacen muchos clubes, pero la norma pide actualizar cuando cambian los órganos de administración o control, no esperar a la renovación.'],
-        ['Pedir ya la actualización del reconocimiento deportivo.', 1, 'Correcto. Un cambio en la administración obliga a pedir la actualización (Resolución 1286 de 2024, art. 20).'],
-        ['Nada: el tesorero no es el representante legal.', 0, 'El tesorero hace parte del órgano de administración, así que el cambio sí se reporta.']
+        ['Club promotor, porque trabaja con niños y jóvenes.', 0, 'El club promotor es para fomentar varios deportes, y lo promueve la entidad de deportes del municipio. La edad no define la figura.'],
+        ['Club deportivo, porque es un solo deporte y supera los 10 deportistas.', 1, 'Correcto. Es la figura de la mayoría de clubes de fútbol.'],
+        ['Ninguna: los menores de edad no pueden afiliarse a un club.', 0, 'Sí pueden. La solicitud de afiliación la presenta su representante legal.']
       ]
     },
     {
-      q: 'Un club con reconocimiento deportivo vigente quiere pedir un apoyo económico a la alcaldía. ¿Qué le falta?',
+      q: 'Un directivo dice: “Primero saquemos la personería jurídica en la Gobernación y después vemos lo del reconocimiento”. ¿Qué le respondes?',
       o: [
-        ['Nada: el reconocimiento deportivo es suficiente para recibir recursos públicos.', 0, 'El reconocimiento le permite existir en el sistema deportivo, pero los recursos públicos exigen personería jurídica.'],
-        ['Afiliarse a Difútbol.', 0, 'La afiliación sirve para competir, no para recibir recursos públicos.'],
-        ['Personería jurídica de la Gobernación, revisor fiscal y RUT y NIT.', 1, 'Así es. Para recursos públicos el club debe formalizarse (Resolución 1286 de 2024, art. 23).']
+        ['Tiene razón: sin personería no se puede pedir el reconocimiento.', 0, 'Un club municipal no está obligado a tener personería para obtener el reconocimiento deportivo.'],
+        ['Tiene razón: la personería es lo que habilita para jugar en la liga.', 0, 'Para competir se necesita reconocimiento y afiliación a la liga, no personería.'],
+        ['El orden es otro: la personería solo hace falta si el club va a recibir recursos públicos.', 1, 'Así es. Lo que el club necesita primero es el reconocimiento deportivo (Resolución 1286 de 2024, arts. 12 y 23).']
       ]
     },
     {
-      q: 'La resolución del reconocimiento quedó en firme en junio de 2025 y la junta se eligió en febrero de 2026. ¿Qué es correcto?',
+      q: 'Una escuela de fútbol funciona dentro de un colegio. ¿Qué es cierto?',
       o: [
-        ['El reconocimiento vence en junio de 2030 y el período de la junta termina en febrero de 2030.', 1, 'Correcto. El reconocimiento dura 5 años y el período de la junta 4. Son fechas distintas y hay que vigilar las dos.'],
-        ['Los dos vencen en febrero de 2030, porque el reconocimiento se ajusta al período de la junta.', 0, 'La norma dice expresamente que la vigencia del reconocimiento no coincide con el período de los directivos.'],
-        ['El reconocimiento vence en junio de 2029, porque dura lo mismo que el período de la junta: 4 años.', 0, 'El período de la junta es de 4 años, pero el reconocimiento dura 5 (Resolución 1286 de 2024, art. 17).']
+        ['Puede ser el club del colegio sin que el colegio cambie su estructura, con los documentos que la norma pide a las entidades no deportivas.', 1, 'Correcto. Es la figura de club de una entidad no deportiva (Decreto Ley 1228 de 1995, art. 2).'],
+        ['Tiene que separarse del colegio y crear un club independiente.', 0, 'Puede hacerlo, pero no es obligatorio: la norma permite que el colegio tenga su propio club.'],
+        ['No necesita reconocimiento deportivo, porque el colegio ya tiene licencia de funcionamiento.', 0, 'Igual necesita reconocimiento deportivo. Lo que cambia son los documentos que presenta.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Encuentra las fechas del club',
-    texto: 'Las obligaciones que no tienen fecha en el calendario se olvidan.',
+    titulo: 'Habla con tu junta',
+    texto: 'El diagnóstico solo sirve si lo conoce quien puede actuar.',
     tareas: [
-      'Encuentra la resolución del reconocimiento deportivo del club (o pide una copia en la alcaldía).',
-      'Llena la herramienta con las dos fechas: la del reconocimiento y la de la elección de la junta.',
-      'Pon en el calendario del club, seis meses antes, la fecha de vencimiento del reconocimiento.'
+      'Llena el diagnóstico con la información real de tu club.',
+      'Compártelo con el presidente o la junta del club.',
+      'Acuerden quién se encarga del primer punto pendiente y para qué fecha.'
     ]
   }
 };
