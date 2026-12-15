@@ -31,12 +31,13 @@ export default {
     {
       titulo: 'Los 10 indicadores',
       html: `<div class="cards">
-          <div><h4>Jugadores</h4><p>1. Permanencia: cuántos siguen desde el inicio de la temporada (lección A7.1).<br>2. Asistencia promedio a los entrenamientos (lección A3.1).</p></div>
-          <div><h4>Legal y protección</h4><p>3. Reconocimiento deportivo y afiliación a la liga al día (lecciones L2.2 y L3.1).<br>4. Adultos verificados en los últimos cuatro meses (lección L4.1).<br>5. Ruta de protección escrita, con responsable y suplente (lecciones I3 y L4.3).<br>6. Autorizaciones de datos e imagen firmadas (lección L6.2).</p></div>
-          <div><h4>Plata</h4><p>7. Familias al día con las mensualidades (lección A4.2).<br>8. Ingresos que no vienen de mensualidades (lección A5.1).<br>9. Rendición de cuentas en el último semestre (lección A4.3).</p></div>
-          <div><h4>Familias</h4><p>10. Asistencia a la última reunión de padres (lección A7.2).</p></div>
+          <div><h4>Jugadores</h4><p>1. Permanencia: jugadores que siguen ÷ jugadores al inicio de la temporada, sin contar mudanzas ni cambios de categoría (lección A7.1). Referencia sugerida: 80 %.<br>2. Asistencia: promedio de asistencia a los entrenamientos, con el formato de la lección A3.1. Referencia sugerida: 75 %.</p></div>
+          <div><h4>Legal y protección</h4><p>3. Reconocimiento deportivo, afiliación a la liga y obligaciones tributarias (RUT y declaración) al día (lecciones L2.2, L3.1 y L7.1). Referencia: sí.<br>4. Adultos verificados: adultos con consulta de menos de cuatro meses ÷ adultos con contacto con jugadores (lección L4.1). Referencia: 100 %.<br>5. Ruta de protección escrita, con responsable y suplente (lecciones I3 y L4.3). Referencia: sí.<br>6. Autorizaciones: jugadores con autorización de datos e imagen firmada ÷ jugadores (lección L6.2). Referencia: 100 %.</p></div>
+          <div><h4>Plata</h4><p>7. Familias al día con las mensualidades ÷ familias (lección A4.2). Referencia sugerida: 80 %. Acompáñalo con cuántos jugadores tienen beca o descuento, y recuerda que nadie queda por fuera por una deuda (lecciones L3.2 y A4.2).<br>8. Ingresos que no vienen de mensualidades ÷ presupuesto (lección A5.1). Referencia sugerida: 30 %.<br>9. Rendición de cuentas a las familias en el último semestre (lección A4.3). Referencia: sí. La rendición formal es a la asamblea, cada año, según los estatutos.</p></div>
+          <div><h4>Familias</h4><p>10. Familias que asistieron a la última reunión de padres ÷ familias (lección A7.2). Referencia sugerida: 60 %.</p></div>
         </div>
-        <p class="tip">Si un dato no existe, ese ya es un hallazgo: el club no lo está midiendo. Empieza a medirlo desde ahora.</p>`
+        <p class="tip">En los indicadores de protección (4, 5 y 6) la referencia no se negocia: 100 % o sí. Las demás son sugeridas: la junta las discute y las fija antes de medir.</p>
+        <p class="tip">Si un dato no existe, ese ya es un hallazgo: el club no lo está midiendo. Empieza a medirlo desde ahora. Si quieres ir más allá, mide también los entrenadores con registro al día (lección L4.1), la permanencia de la rama femenina por separado (lección A6.3) y los jugadores con afiliación a salud confirmada, solo el total (lección L5.1).</p>`
     },
     {
       titulo: 'Leer el resultado',
@@ -44,7 +45,7 @@ export default {
           <li><div><h4>Primero lo que protege</h4><p>La verificación de adultos, la ruta de protección y las autorizaciones van antes que todo: protegen a los jugadores y casi no cuestan plata.</p></div></li>
           <li><div><h4>Tres prioridades, no diez</h4><p>Elige los tres indicadores que más hay que mejorar. Diez al tiempo no se mejoran.</p></div></li>
           <li><div><h4>Responsable y meta</h4><p>Cada prioridad con una persona a cargo y una meta para la próxima evaluación.</p></div></li>
-          <li><div><h4>Compartir</h4><p>Con la junta, el cuerpo técnico y las familias, en la reunión de padres o en la rendición de cuentas. Solo cifras totales, sin datos de ningún jugador ni de ninguna familia (lección L6.1).</p></div></li>
+          <li><div><h4>Compartir</h4><p>Con la junta, el cuerpo técnico y las familias, en la reunión de padres o en la rendición de cuentas. Solo cifras totales del club, sin datos de ningún jugador ni de ninguna familia (lección L6.1). Si una categoría es pequeña, no se dan cifras por categoría, sino las del club completo.</p></div></li>
         </ol>`
     },
     {
@@ -54,7 +55,7 @@ export default {
           <li>Pregunta también a los jugadores qué les gusta del club y qué cambiarían, según su edad.</li>
           <li>Cada indicador apunta a una lección de este bloque: cuando uno sale mal, vuelve a esa lección y a su herramienta.</li>
         </ul>
-        <p class="tip">Con esta lección cierras el bloque Administrativo. Los productos que construiste en cada lección son el manual de funcionamiento de tu club: guárdalos en la carpeta del club y revísalos cada temporada.</p>`
+        <p class="tip">Con esta lección cierras el bloque Administrativo. Los productos que construiste en cada lección son el manual de funcionamiento de tu club: guárdalos en la carpeta del club y revísalos cada temporada. Esa carpeta también tiene datos personales de menores: acceso restringido y las reglas de conservación y supresión de la lección L6.1.</p>`
     }
   ],
 
@@ -77,7 +78,7 @@ export default {
       q: 'La evaluación muestra: adultos verificados 50 %, ingresos propios 10 %, asistencia a la reunión de padres 30 %. ¿Por dónde empiezas?',
       o: [
         ['Por los ingresos propios: sin plata no hay nada.', 0, 'Es importante, pero la verificación protege a los jugadores y no depende de la plata.'],
-        ['Por la verificación de adultos: protege a los jugadores y casi no cuesta.', 1, 'Así es: lo que protege va primero (lección L4.1).'],
+        ['Por la verificación de adultos: protege a los jugadores y casi no cuesta.', 1, 'Así es: lo que protege va primero (lección L4.1), igual que la ruta de protección y las autorizaciones.'],
         ['Por los tres a la vez, con la misma fuerza.', 0, 'Todo al tiempo suele terminar en nada. Se prioriza.']
       ]
     },

@@ -8,7 +8,7 @@ import { esc } from '../ui.js';
 export const INDICADORES = [
   { id: 'i1', t: 'Permanencia: % de jugadores que siguen desde el inicio de la temporada', tipo: 'pct', ref: 80, leccion: 'A7.1', mejora: 'Diagnóstico de permanencia y criterio de minutos' },
   { id: 'i2', t: 'Asistencia promedio a los entrenamientos (%)', tipo: 'pct', ref: 75, leccion: 'A3.1', mejora: 'Formato de asistencia y llamada tras dos faltas seguidas' },
-  { id: 'i3', t: 'Reconocimiento deportivo vigente y afiliación a la liga al día', tipo: 'sino', leccion: 'L2.2 y L3.1', mejora: 'Calendario de vencimientos del club' },
+  { id: 'i3', t: 'Reconocimiento deportivo, afiliación a la liga y obligaciones tributarias al día', tipo: 'sino', leccion: 'L2.2, L3.1 y L7.1', mejora: 'Calendario de vencimientos y calendario tributario del club' },
   { id: 'i4', t: 'Adultos con contacto con jugadores verificados en los últimos cuatro meses (%)', tipo: 'pct', ref: 100, leccion: 'L4.1', mejora: 'Registro de adultos verificados' },
   { id: 'i5', t: 'Ruta de protección escrita, con responsable y suplente', tipo: 'sino', leccion: 'I3 y L4.3', mejora: 'Protocolo del club ante un caso' },
   { id: 'i6', t: 'Jugadores con autorización de datos e imagen firmada (%)', tipo: 'pct', ref: 100, leccion: 'L6.2', mejora: 'Formato de autorización' },
@@ -25,7 +25,8 @@ export function estado(x, val) {
   const n = Number(String(val).replace(',', '.'));
   if (!isFinite(n) || n < 0 || n > 100) return null;
   if (n >= x.ref) return 2;
-  return n >= x.ref - (x.ref === 100 ? 10 : 15) ? 1 : 0;
+  if (x.ref === 100) return 0;
+  return n >= x.ref - 15 ? 1 : 0;
 }
 
 const SIMBOLO = ['✗ Lejos', '~ Cerca', '✓ Cumple'];
@@ -40,9 +41,10 @@ export function texto(d, usuario) {
   const lejos = filas.filter(f => f.e === 0).concat(filas.filter(f => f.e === 1));
   const prioridad = lejos.sort((p, q) => {
     const crit = f => (['i4', 'i5', 'i6', 'i3'].includes(f.x.id) ? 0 : 1);
-    return p.e - q.e || crit(p) - crit(q);
+    return crit(p) - crit(q) || p.e - q.e;
   }).slice(0, 3);
   if (filas.some(f => ['i4', 'i5'].includes(f.x.id) && f.e === 0)) a.push('La verificación de adultos y la ruta de protección van primero: protegen a los jugadores y no dependen de la plata.');
+  const extras = [['o1', 'Entrenadores con registro al día'], ['o2', 'Permanencia de la rama femenina'], ['o3', 'Jugadores con afiliación a salud confirmada']].filter(([k]) => d[k]).map(([k, t]) => `- ${t}: ${d[k]} %`);
   const pct = medidos.length ? Math.round(medidos.filter(f => f.e === 2).length / medidos.length * 100) : 0;
   return `EVALUACIÓN DEL CLUB · ${v(d.club || (usuario && usuario.club))}
 Periodo: ${v(d.periodo, '[periodo]')} · Evaluó: ${v(d.quien, '[quiénes]')}
@@ -50,13 +52,13 @@ Periodo: ${v(d.periodo, '[periodo]')} · Evaluó: ${v(d.quien, '[quiénes]')}
 ${filas.map((f, i) => `${String(i + 1).padStart(2, ' ')}. ${f.x.t}
     ${f.e === null ? '· Sin dato' : SIMBOLO[f.e]} · ${f.x.tipo === 'sino' ? (f.val === 'si' ? 'Sí' : f.val === 'no' ? 'No' : '—') : (f.val ? f.val + ' %' : '—') + ' (referencia: ' + f.x.ref + ' %)'}`).join('\n')}
 
-${medidos.length ? `Cumple ${medidos.filter(f => f.e === 2).length} de ${medidos.length} indicadores medidos (${pct} %).` : 'Todavía no hay indicadores medidos.'}
+${medidos.length ? `Cumple ${medidos.filter(f => f.e === 2).length} de ${medidos.length} indicadores medidos (${pct} %).` : 'Todavía no hay indicadores medidos.'}${d.antes ? `\nEn la evaluación anterior cumplía ${d.antes}.` : ''}${d.becas ? `\nJugadores con beca o descuento del club: ${d.becas}. Nadie queda por fuera por una deuda (lecciones L3.2 y A4.2).` : ''}${extras.length ? '\n\nINDICADORES ADICIONALES\n' + extras.join('\n') : ''}
 
 LO PRIMERO QUE VAMOS A MEJORAR
-${prioridad.length ? prioridad.map((f, i) => `${i + 1}. ${f.x.t.split(':')[0].replace(/ \(.*\)$/, '')}: ${f.x.mejora} (${f.x.leccion.includes(' y ') ? 'lecciones' : 'lección'} ${f.x.leccion}).
+${prioridad.length ? prioridad.map((f, i) => `${i + 1}. ${f.x.t.split(':')[0].replace(/ \(.*\)$/, '')}: ${f.x.mejora} (${/ y |,/.test(f.x.leccion) ? 'lecciones' : 'lección'} ${f.x.leccion}).
    Responsable: ____________  Meta para la próxima evaluación: ____________`).join('\n') : medidos.length ? 'El club cumple todos los indicadores medidos. Mantenlos, y sube una referencia o mide algo nuevo.' : '[Completa los indicadores]'}
 
-Las referencias de esta herramienta son ejemplos. Si tu club usa otras, escríbelas en el acta desde el inicio y no las cambies a mitad de año.
+Las referencias de esta herramienta son ejemplos. Si tu club usa otras, escríbelas en el acta desde el inicio y no las cambies a mitad de año. Las de protección (4, 5 y 6) no se negocian: 100 % o sí.\nSi una categoría es pequeña, comparte solo las cifras del club completo.
 Se repite cada semestre con las mismas preguntas, y el resultado se comparte con la junta, el cuerpo técnico y las familias, sin datos de ningún jugador.${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
@@ -78,6 +80,15 @@ export function montar(el, ctx) {
         ${campo('quien', 'Quiénes evaluaron', d.quien, { max: 100, placeholder: 'Ej.: junta y coordinación deportiva' })}
       </div>
       <fieldset><legend>Los 10 indicadores</legend>${INDICADORES.map(control).join('')}</fieldset>
+      <fieldset><legend>Para completar la lectura (opcional)</legend>
+        <div class="pair">
+          ${campo('becas', 'Jugadores con beca o descuento', d.becas, { tipo: 'number', max: 5 })}
+          ${campo('antes', 'Cuántos cumplía en la evaluación anterior', d.antes, { max: 20, placeholder: 'Ej.: 5 de 10' })}
+        </div>
+        ${campo('o1', 'Entrenadores con registro al día (%)', d.o1, { tipo: 'number', max: 5 })}
+        ${campo('o2', 'Permanencia de la rama femenina (%)', d.o2, { tipo: 'number', max: 5 })}
+        ${campo('o3', 'Jugadores con afiliación a salud confirmada (%)', d.o3, { tipo: 'number', max: 5 })}
+      </fieldset>
     </form>
     ${salida()}
   </div>`;

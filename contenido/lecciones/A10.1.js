@@ -26,6 +26,7 @@ export default {
           <li>A un voluntario no se le paga, pero se le cuida. Se queda porque aprende, porque se siente parte de algo y porque alguien reconoce lo que hace.</li>
           <li>Reconoce en público y corrige en privado. Nunca se corrige a un entrenador delante de sus jugadores o de las familias.</li>
           <li>Da el ejemplo: puntualidad, trato, cumplir lo que se acuerda. El cuerpo técnico hace lo que ve, no lo que se le dice.</li>
+          <li>El voluntario puede pedir una certificación de los servicios que prestó (Ley 720 de 2001, art. 7; lección L8.2): dásela, con las horas. Si el club recibe bachilleres en su servicio social estudiantil, van como apoyo y siempre acompañados por un adulto verificado.</li>
         </ul>`
     },
     {
@@ -42,21 +43,21 @@ export default {
     {
       titulo: 'Reunión, acompañamiento y formación',
       html: `<ol class="ladder">
-          <li><div><h4>Una reunión al mes</h4><p>Como referencia, una hora: cómo van las categorías, un tema de formación, lo que viene, qué necesita cada uno y los acuerdos con responsable y fecha.</p></div></li>
-          <li><div><h4>Observar para aprender</h4><p>Cada mes, la coordinación u otro entrenador observa una sesión. Después, en privado: algo que funcionó y una cosa para ajustar. No es vigilar: es la forma más barata de mejorar.</p></div></li>
-          <li><div><h4>Formación</h4><p>Que cada entrenador sepa qué curso le toca: este, los de la liga, otros. Si el club puede, paga la inscripción de alguno.</p></div></li>
-          <li><div><h4>Los nuevos</h4><p>Antes de empezar: verificación de inhabilidades (lección L4.1), código de conducta firmado (lección I2) y vinculación por escrito (lecciones L8.1 y L8.2). Después, las primeras semanas al lado de un entrenador con experiencia.</p></div></li>
+          <li><div><h4>Una reunión al mes</h4><p>Como referencia, una hora: cómo van las categorías, un tema de formación, lo que viene, qué necesita cada uno y los acuerdos con responsable y fecha, en un acta corta. Esa acta sirve después si alguien no cumple lo acordado.</p></div></li>
+          <li><div><h4>Observar para aprender</h4><p>Cada mes, la coordinación u otro entrenador observa una sesión. Después, en privado: algo que funcionó y una cosa para ajustar. No es vigilar: es la forma más barata de mejorar. Es también la ocasión de revisar que en cada categoría haya otro adulto verificado, porque ningún adulto se queda a solas con un jugador (lección L4.1).</p></div></li>
+          <li><div><h4>Formación</h4><p>Primero lo obligatorio: para ejercer, cada entrenador debe estar inscrito en el Registro de Entrenadores Deportivos del COCED, con tarjeta o registro provisional (Ley 2210 de 2022; lecciones L4.1 y L8.1). Después, lo que lo hace mejor: este curso, los de la liga y otros. Si el club puede, paga la inscripción de alguno.</p></div></li>
+          <li><div><h4>Los nuevos</h4><p>Antes de empezar: verificación de inhabilidades (lección L4.1), código de conducta firmado (lección I2) y vinculación por escrito (lecciones L8.1 y L8.2). Después, las primeras semanas al lado de un entrenador con experiencia. La consulta de inhabilidades se repite cada cuatro meses para todo el cuerpo técnico (lección L4.1).</p></div></li>
         </ol>`
     },
     {
       titulo: 'Cuando alguien no cumple',
       html: `<ol class="ladder">
           <li><div><h4>Hablar pronto y en privado</h4><p>Con hechos concretos (“el sábado, Juan no jugó ni un minuto”), no con etiquetas (“eres injusto”).</p></div></li>
-          <li><div><h4>Escuchar</h4><p>Puede haber una razón que no conoces: cansancio, problemas en casa, falta de material.</p></div></li>
+          <li><div><h4>Escuchar</h4><p>Puede haber una razón que no conoces: cansancio, problemas en casa, falta de material. Lo personal que cuente queda entre él y quien coordina: no va al acta ni al grupo de entrenadores.</p></div></li>
           <li><div><h4>Un acuerdo escrito</h4><p>Qué va a cambiar y cuándo se revisa.</p></div></li>
-          <li><div><h4>Si no cambia</h4><p>La directiva decide según su vinculación y el reglamento del club (lecciones L8.3 y L10.3).</p></div></li>
+          <li><div><h4>Si no cambia</h4><p>La directiva decide según cómo está vinculado: el reglamento de voluntariado y su acuerdo, o su contrato (lecciones L8.1 a L8.3). Si el club aplica su reglamento disciplinario también a los adultos, el reglamento debe decirlo (lección L10.3).</p></div></li>
         </ol>
-        <p class="tip">Si hay maltrato o riesgo para un jugador, no se espera ni se negocia: se activa la ruta de protección y la persona se aparta del contacto con los jugadores como medida preventiva (lección L4.3).</p>`
+        <p class="tip">Subir la voz para dar instrucciones se corrige con estos pasos. Insultar, humillar, amenazar o tocar con violencia a un jugador es maltrato (lección L4.2): no se espera ni se negocia. Se activa la ruta de protección y la persona se aparta del contacto con los jugadores como medida preventiva (lección L4.3).</p>`
     }
   ],
 

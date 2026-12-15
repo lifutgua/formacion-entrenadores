@@ -24,9 +24,10 @@ export default {
       html: `<div class="cards">
           <div><h4>Entre adultos del club</h4><p>Entrenadores, directivos, voluntarios: se conversa y, si hace falta, se media, como en esta lección.</p></div>
           <div><h4>Dentro de la junta</h4><p>Lo que no se resuelva conversando se decide como dicen los estatutos: en la junta o en la asamblea (lección L2.3).</p></div>
-          <div><h4>Faltas de los jugadores</h4><p>Van por el reglamento disciplinario interno y su procedimiento (lección L10.3).</p></div>
+          <div><h4>Entre jugadores</h4><p>Peleas y faltas van por el reglamento disciplinario interno (lección L10.3). Si hay acoso o violencia, además la ruta de protección. Si comparten colegio, se informa a la familia para que el colegio active su ruta de convivencia escolar (Ley 1620 de 2013).</p></div>
           <div><h4>Con una familia</h4><p>Con el guion de conversación y las normas para las familias (lección A7.3).</p></div>
           <div><h4>Con otro club o con el torneo</h4><p>Por la vía de la justicia deportiva y en sus plazos (lecciones L10.1 y L10.2).</p></div>
+          <div><h4>Sospecha sobre la plata</h4><p>Si falta plata o hay gastos sin soporte, no se media: lo revisa el órgano de control del club, si lo tiene (lección L2.3), se informa a la asamblea y, si hay indicios de un delito, se denuncia (lecciones L7.2 y A4.3).</p></div>
           <div><h4>Riesgo para un jugador</h4><p>No se media ni se “arregla internamente”: se activa la ruta de protección (lecciones L2.3 y L4.3).</p></div>
         </div>`
     },
@@ -34,7 +35,7 @@ export default {
       titulo: 'Mediar paso a paso',
       html: `<ol class="ladder">
           <li><div><h4>Preparar</h4><p>Hablar con cada parte por separado. Un lugar neutral y una hora sin prisa, nunca en la cancha ni delante de jugadores.</p></div></li>
-          <li><div><h4>Reglas al empezar</h4><p>Uno habla a la vez, sin interrumpir y con respeto. Lo que se diga ahí queda ahí. El objetivo es una salida que sirva al club.</p></div></li>
+          <li><div><h4>Reglas al empezar</h4><p>Uno habla a la vez, sin interrumpir y con respeto. Lo que se diga ahí queda ahí, con una excepción que se dice desde el principio: si aparece un riesgo para un jugador o un posible delito, la mediación se para y se sigue la ruta de protección (lección L4.3). El objetivo es una salida que sirva al club.</p></div></li>
           <li><div><h4>Cada uno cuenta</h4><p>Quien media escucha y resume: “Lo que te molesta es… ¿es así?”. Sentirse escuchado baja la tensión.</p></div></li>
           <li><div><h4>De lo que piden a lo que necesitan</h4><p>Detrás de cada posición hay una necesidad. La tesorera necesita que la compra sea transparente; el coordinador, que los uniformes lleguen a tiempo. Las dos cosas caben.</p></div></li>
           <li><div><h4>Opciones</h4><p>Se buscan entre todos, sin descartar ninguna al principio: por ejemplo, dos cotizaciones rápidas esta misma semana.</p></div></li>
@@ -48,14 +49,15 @@ export default {
           <li>Alguien que no esté involucrado y a quien las dos partes respeten. No un directivo que tenga interés en el resultado.</li>
           <li>Puede ser alguien de fuera del club, como un profesor o un líder comunal, igual que en la comisión disciplinaria (lección L2.3).</li>
           <li>Quien media no decide quién tiene la razón: ayuda a que las partes lleguen a un acuerdo.</li>
-          <li>Si es un tema de plata, lo que más calma son las cuentas claras: soportes, dos firmas y rendición de cuentas (lecciones L7.2, A1.2 y A4.3).</li>
-          <li>Si la mediación interna no funciona, en muchos municipios hay conciliadores en equidad y casas de justicia que pueden ayudar.</li>
+          <li>Si es un desacuerdo sobre la plata, lo que más calma son las cuentas claras: soportes, dos firmas y rendición de cuentas (lecciones L7.2, A1.2 y A4.3). Y para que no se repita, una regla de compras aprobada por la junta: cuántas cotizaciones se piden según el monto y quién aprueba una compra urgente.</li>
+          <li>Si el conflicto involucra a una familia wayuu, pregúntale si prefiere que participe una autoridad tradicional o un palabrero (pütchipü’ü), la figura propia de su sistema para resolver conflictos.</li>
+          <li>El acuerdo de una mediación interna es un acuerdo del club. Si la mediación interna no funciona, en muchos municipios hay conciliadores en equidad y casas de justicia; el acta de una conciliación tiene efectos legales (Ley 2220 de 2022), útil sobre todo en conflictos de plata con terceros.</li>
         </ul>`
     },
     {
       titulo: 'Lo que nunca se hace',
       html: `<div class="cards">
-          <div><h4>Discutir en público</h4><p>Ni en el grupo de familias ni en redes (lección A8.1). Si ya empezó, se pide con calma llevarlo a privado.</p></div>
+          <div><h4>Discutir en público</h4><p>Ni en el grupo de familias ni en redes (lección A8.1). Si ya empezó, quien administra el grupo puede dejar por un tiempo que solo escriban los administradores, y la junta avisa en una línea que el tema se está tratando.</p></div>
           <div><h4>Delante de los jugadores</h4><p>Los jugadores no son testigos ni mensajeros de los problemas de los adultos.</p></div>
           <div><h4>Usar a los jugadores</h4><p>Ni minutos, ni convocatorias, ni sanciones como arma contra un adulto.</p></div>
           <div><h4>Tomar partido antes de escuchar</h4><p>Quien lidera escucha a las dos partes antes de opinar.</p></div>
@@ -74,7 +76,7 @@ export default {
       q: 'La tesorera y el coordinador discuten por la compra de los uniformes. ¿Qué hace la presidenta del club?',
       o: [
         ['Decide quién tiene la razón sin escucharlos, para cortar rápido.', 0, 'Corta la discusión, pero deja a uno de los dos sintiéndose ignorado, y el conflicto vuelve.'],
-        ['Pide a alguien no involucrado que medie: los escucha por separado, después juntos, y buscan un acuerdo escrito con fecha.', 1, 'Correcto: escuchar, buscar lo que necesita cada uno y acordar por escrito.'],
+        ['Pide a alguien no involucrado que medie: los escucha por separado, después juntos, y buscan un acuerdo escrito con fecha.', 1, 'Correcto: escuchar, buscar lo que necesita cada uno y acordar por escrito. Si la presidenta tiene interés en el resultado, mejor que no medie ella.'],
         ['Lo lleva al grupo de familias para que todas opinen.', 0, 'Es justo lo que convirtió el caso en una pelea de bandos (lección A8.1).']
       ]
     },
@@ -102,7 +104,7 @@ export default {
     tareas: [
       'Piensa en un conflicto que el club tiene sin resolver y decide a dónde va.',
       'Si es entre adultos del club, busca quién puede mediar y arma el guion con la herramienta.',
-      'Acuerda con la junta una regla: los conflictos del club no se discuten en el grupo de familias.'
+      'Acuerda con la junta dos reglas: los conflictos del club no se discuten en el grupo de familias, y una regla de compras escrita.'
     ]
   }
 };
