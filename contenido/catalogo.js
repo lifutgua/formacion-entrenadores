@@ -55,7 +55,10 @@ export const BLOQUES = [
       { id: 'L8.3', cap: 8, titulo: 'Seguridad social, pagos y terminación', minutos: 12, producto: 'Lista de cumplimiento laboral del club' },
       { id: 'L9.1', cap: 9, titulo: 'Derechos de formación: qué son y cuándo se cobran', minutos: 12, producto: 'Cálculo de la indemnización por formación de un jugador' },
       { id: 'L9.2', cap: 9, titulo: 'Las pruebas de la formación: el expediente de cada jugador', minutos: 11, producto: 'Expediente de formación del jugador' },
-      { id: 'L9.3', cap: 9, titulo: 'Ojeadores, empresarios y ofertas: lo que no se puede firmar', minutos: 12, producto: 'Protocolo del club ante ofertas por un jugador' }
+      { id: 'L9.3', cap: 9, titulo: 'Ojeadores, empresarios y ofertas: lo que no se puede firmar', minutos: 12, producto: 'Protocolo del club ante ofertas por un jugador' },
+      { id: 'L10.1', cap: 10, titulo: 'La justicia deportiva: quién sanciona y cómo', minutos: 13, producto: 'Mapa disciplinario del club' },
+      { id: 'L10.2', cap: 10, titulo: 'Reclamaciones y recursos: defender al club a tiempo', minutos: 13, producto: 'Escrito de recurso contra una sanción' },
+      { id: 'L10.3', cap: 10, titulo: 'Disciplina dentro del club: corregir sin maltratar', minutos: 13, producto: 'Reglamento disciplinario interno del club' }
     ]
   },
   {
