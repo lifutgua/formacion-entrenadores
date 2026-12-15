@@ -63,11 +63,15 @@ export const BLOQUES = [
   },
   {
     id: 'administrativo',
+    letra: 'A',
     nombre: 'Bloque Administrativo',
-    disponible: false,
+    disponible: true,
     descripcion: 'Gestión diaria, finanzas, patrocinios, captación, familias, comunicación y liderazgo.',
     capitulos: ['Identidad del club', 'Gestión diaria', 'Formatos y herramientas', 'Finanzas', 'Recursos y patrocinios', 'Captación', 'Fidelización y familias', 'Comunicación', 'Proyección de jugadores', 'Liderazgo'],
-    lecciones: []
+    lecciones: [
+      { id: 'A1.1', cap: 1, titulo: 'El ADN de tu club en una hoja', minutos: 13, producto: 'Hoja de identidad del club' },
+      { id: 'A1.2', cap: 1, titulo: 'Quién hace qué: roles en un club pequeño', minutos: 13, producto: 'Mapa de quién hace qué' }
+    ]
   },
   {
     id: 'deportivo',
