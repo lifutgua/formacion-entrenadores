@@ -33,19 +33,19 @@ export default {
       html: `<div class="cards">
           <div><h4>En el partido</h4><p>El árbitro. Su informe se presume veraz, pero se puede probar lo contrario (Código Disciplinario Único, art. 159).</p></div>
           <div><h4>En el campeonato</h4><p>El Comité Disciplinario del Campeonato, en primera instancia, y el Comité Disciplinario de Apelación, en segunda (arts. 141 y 143).</p></div>
-          <div><h4>Dentro del club</h4><p>La comisión disciplinaria del club, para las faltas de sus directivos, deportistas y afiliados; su decisión se apela ante la de la liga (art. 183; Ley 49 de 1993, art. 8; Ley 845 de 2003, art. 41).</p></div>
+          <div><h4>Dentro del club</h4><p>La comisión disciplinaria del club, para las faltas de sus directivos, deportistas y afiliados; su decisión se apela ante la de la liga (art. 183; Ley 49 de 1993, art. 8). La Ley 845 de 2003 (art. 41) les dio el nombre de comisiones disciplinarias.</p></div>
           <div><h4>El entrenador</h4><p>Las faltas éticas del entrenador las juzga el Tribunal Nacional de Ética en Entrenamiento Deportivo (Ley 2521 de 2025, arts. 8 a 10).</p></div>
         </div>`
     },
     {
       titulo: 'Las sanciones más comunes en el fútbol aficionado',
       html: `<ul>
-          <li><b>Tres amarillas</b> en el campeonato de la liga o de Difútbol: suspensión automática para el siguiente partido (art. 58, num. 4). La expulsión también implica suspensión automática (art. 60). Las suspensiones se cumplen desde las 24 horas siguientes a la notificación, que puede ser la publicación del boletín (art. 21, lit. e).</li>
+          <li><b>Tres amarillas o una expulsión</b> en el campeonato de la liga o de Difútbol: la fecha de suspensión es <b>automática</b>. El jugador no juega el siguiente partido, aunque no haya llegado ninguna notificación (arts. 21, lit. e; 58, num. 4, y 60). Las demás suspensiones que impone el comité se cumplen desde las 24 horas siguientes a la notificación, que puede ser la publicación del boletín (art. 21, lit. e).</li>
           <li><b>Alinear a un jugador suspendido, no inscrito o suplantado:</b> el club pierde el partido 0-3 y el jugador recibe el doble de la sanción (arts. 21 y 83). La falsificación de documentos o la suplantación se sanciona con 2 a 5 años (art. 94).</li>
           <li><b>Agresión al árbitro:</b> de 12 a 24 meses de suspensión si hay vías de hecho (art. 64). El cuerpo técnico recibe las mismas sanciones que los jugadores (art. 75).</li>
           <li><b>Espectadores:</b> el club responde por la conducta impropia de sus seguidores, incluidos los padres (art. 84).</li>
         </ul>
-        <p class="tip">En el fútbol aficionado no hay multas para los jugadores (art. 19). Pero el club sí puede recibirlas, y perder puntos o partidos.</p>`
+        <p class="tip">En los partidos y campeonatos aficionados no hay multas para los jugadores (art. 19, lit. h). Pero el club sí puede recibirlas, reducidas a la mitad, y perder puntos o partidos.</p>`
     }
   ],
 
@@ -56,7 +56,8 @@ export default {
     tituloSalida: 'MAPA DISCIPLINARIO DEL CLUB',
     campos: [
       { id: 'delegado', etiqueta: 'Quién revisa los boletines y lleva el control de tarjetas', placeholder: 'Nombre y cargo' },
-      { id: 'torneo', etiqueta: 'Torneo principal del club', placeholder: 'Ej.: Torneo de la liga sub-15' }
+      { id: 'torneo', etiqueta: 'Torneo principal del club', placeholder: 'Ej.: Torneo de la liga sub-15' },
+      { id: 'pendientes', etiqueta: 'Jugadores con suspensión pendiente y partidos que les faltan', placeholder: 'Ej.: J. P., 1 partido; M. R., 2 partidos' }
     ],
     requeridos: ['delegado'],
     grupos: [
@@ -71,7 +72,7 @@ export default {
       ] },
       { nombre: 'Control', items: [
         { t: 'Llevamos el registro de tarjetas y suspensiones de cada jugador.', nota: 'Tres amarillas: suspensión automática.' },
-        { t: 'Revisamos el boletín después de cada fecha, antes del siguiente partido.', nota: 'La publicación es la notificación.' },
+        { t: 'Revisamos el boletín después de cada fecha, antes del siguiente partido.', nota: 'La publicación es la notificación de las demás sanciones.' },
         { t: 'Antes de cada partido verificamos que nadie esté suspendido ni sin inscribir.', nota: 'Si no, se pierde 0-3.' }
       ] },
       { nombre: 'Tribuna', items: [
@@ -83,10 +84,10 @@ export default {
 
   quiz: [
     {
-      q: 'Un jugador vio su tercera amarilla del campeonato de la liga el sábado. El boletín se publicó el lunes. El entrenador lo alinea el martes porque “nadie nos notificó”. ¿Qué pasa?',
+      q: 'Un jugador vio su tercera amarilla del campeonato de la liga el sábado. El martes es el siguiente partido y el club no ha recibido ninguna notificación, así que el entrenador lo alinea. ¿Qué pasa?',
       o: [
-        ['Nada, porque el club no recibió una notificación personal.', 0, 'La publicación del boletín vale como notificación, y la suspensión por tres amarillas es automática (arts. 21 y 58).'],
-        ['El club puede perder el partido 0-3 y el jugador recibir el doble de la sanción.', 1, 'Correcto (arts. 21, lit. j, y 83). Por eso hay que revisar el boletín después de cada fecha.'],
+        ['Nada, porque el club no recibió ninguna notificación.', 0, 'La fecha de suspensión por tres amarillas es automática: no necesita notificación (arts. 21, lit. e, y 58, num. 4).'],
+        ['El club puede perder el partido 0-3 y el jugador recibir el doble de la sanción.', 1, 'Correcto (arts. 21, lit. j, y 83). Por eso el club debe llevar su propio registro de tarjetas.'],
         ['El jugador recibe una multa, pero el resultado se mantiene.', 0, 'En el fútbol aficionado no hay multas a jugadores (art. 19), y alinear a un suspendido hace perder el partido.']
       ]
     },
@@ -94,7 +95,7 @@ export default {
       q: 'Un papá del club lanza una botella a la cancha. ¿Quién responde ante la justicia deportiva?',
       o: [
         ['Nadie, porque el papá no está inscrito en el torneo.', 0, 'Los espectadores están sujetos al Código Disciplinario Único (art. 9).'],
-        ['El club, por la conducta impropia de sus seguidores, según su grado de culpa.', 1, 'Así es (art. 84). Además, el papá puede responder ante la Policía (Ley 1801 de 2016, art. 27).'],
+        ['El club, por la conducta impropia de sus seguidores, según su grado de culpa.', 1, 'Así es (art. 84). Además, el papá puede responder ante la Policía por lanzar objetos que puedan causar daño (Ley 1801 de 2016, art. 27, num. 2).'],
         ['Solo el entrenador, porque es el responsable del equipo.', 0, 'La norma pone la responsabilidad en el club.']
       ]
     },
@@ -102,7 +103,7 @@ export default {
       q: 'Una entrenadora es sancionada por la junta directiva de una liga, sin pliego de cargos ni oportunidad de defenderse. ¿Qué puede hacer?',
       o: [
         ['Nada: las decisiones deportivas no se discuten fuera del deporte.', 0, 'La Corte ha protegido el debido proceso frente a sanciones deportivas (T-143 de 2016).'],
-        ['Usar los recursos deportivos y, si se le violó el debido proceso, la tutela.', 1, 'Correcto. Los organismos que sancionan deben seguir sus reglas y respetar la defensa.'],
+        ['Usar los recursos deportivos y, si se le violó el debido proceso, la tutela.', 1, 'Correcto. La tutela es subsidiaria: primero se agotan los recursos deportivos, salvo que haya un perjuicio irremediable.'],
         ['Demandar a la liga por daños antes de agotar los recursos.', 0, 'Primero van los recursos deportivos; la tutela protege el debido proceso.']
       ]
     }

@@ -33,10 +33,10 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>Reglas conocidas</h4><p>Solo se puede sancionar por lo que el reglamento del club dice antes que es falta (Ley 49 de 1993, arts. 5 y 9).</p></div></li>
           <li><div><h4>Escuchar</h4><p>El jugador tiene derecho a ser escuchado y a contar su versión, con su familia informada (Ley 1098 de 2006, art. 26; Ley 49 de 1993, art. 6).</p></div></li>
-          <li><div><h4>Proporción</h4><p>La medida debe corresponder a la falta. Las faltas leves se corrigen con una conversación o una medida formativa; las graves pueden llevar a una suspensión temporal.</p></div></li>
-          <li><div><h4>Por escrito y con recurso</h4><p>Las medidas graves las decide la comisión disciplinaria del club, por escrito, y se pueden apelar ante la de la liga (Código Disciplinario Único, art. 183).</p></div></li>
+          <li><div><h4>Proporción</h4><p>La medida debe corresponder a la falta. Las faltas leves no se sancionan: el entrenador las corrige con medidas formativas. Las graves pueden llevar a una sanción, como una suspensión temporal.</p></div></li>
+          <li><div><h4>Por escrito y con recurso</h4><p>Solo la comisión disciplinaria del club puede imponer sanciones, por escrito, y se pueden apelar ante la de la liga (Ley 49 de 1993, art. 8; Código Disciplinario Único, art. 183). El entrenador no sanciona: aplica medidas formativas.</p></div></li>
         </ol>
-        <p class="tip">Si tu club no tiene comisión disciplinaria, empieza por un reglamento sencillo aprobado por la junta y pregúntale a la liga cómo conformarla según los estatutos.</p>`
+        <p class="tip">Si tu club no tiene comisión disciplinaria, empieza por un reglamento sencillo aprobado por la junta y pregúntale a la liga cómo conformarla según los estatutos. Sus miembros no pueden ser afiliados al club ni integrar sus órganos de administración y control (Ley 49 de 1993, art. 54). Evita también a papás de jugadores del mismo equipo: tendrían conflicto de interés.</p>`
     },
     {
       titulo: 'Medidas formativas',
@@ -46,7 +46,7 @@ export default {
           <div><h4>Perder un privilegio</h4><p>No ser titular en el próximo partido o no ser capitán por un tiempo.</p></div>
           <div><h4>Acordar con la familia</h4><p>Un compromiso escrito si la conducta se repite.</p></div>
         </div>
-        <p>Si la conducta del jugador refleja un problema en casa o una situación de riesgo, no es un asunto disciplinario: activa la ruta de protección (lección L4.3).</p>`
+        <p>Si la conducta del jugador refleja un problema en casa o una situación de riesgo, no es un asunto disciplinario: activa la ruta de protección (lección L4.3). Lo mismo si hay acoso sexual o digital entre jugadores (fotos, mensajes, grupos): se activa la ruta y las imágenes no se copian ni se reenvían.</p>`
     }
   ],
 
@@ -68,7 +68,8 @@ export default {
       ] },
       { nombre: 'Proceso', items: [
         { t: 'Antes de una medida, escuchamos al jugador e informamos a su familia.', nota: 'Ley 1098, art. 26.' },
-        { t: 'Las medidas graves las decide la comisión disciplinaria, por escrito.', nota: 'Código Disciplinario Único, art. 183.' },
+        { t: 'Solo la comisión disciplinaria impone sanciones, por escrito; el entrenador aplica medidas formativas.', nota: 'Ley 49 de 1993, art. 8; Código Disciplinario Único, art. 183.' },
+        { t: 'Los miembros de la comisión no son afiliados ni directivos del club.', nota: 'Ley 49 de 1993, art. 54.' },
         { t: 'El jugador puede pedir que se revise la decisión.', nota: 'Apelación ante la comisión de la liga.' }
       ] },
       { nombre: 'Entrenadores', items: [
@@ -81,13 +82,13 @@ export default {
 
 1. Principios. El club corrige para formar. Nadie será sancionado por una conducta que este reglamento no defina antes como falta. Toda persona será escuchada antes de una medida. Se prohíben el castigo físico, el ejercicio físico como castigo, negar agua o descanso, y todo trato humillante o degradante.
 
-2. Faltas leves (ejemplos): llegar tarde sin aviso, no traer el uniforme, desobedecer una indicación del entrenador. Medidas: conversación, reparación o pérdida de un privilegio. Las decide el entrenador e informa a la familia.
+2. Faltas leves (ejemplos): llegar tarde sin aviso, no traer el uniforme, desobedecer una indicación del entrenador. No se sancionan: el entrenador las corrige con medidas formativas (conversación, reparación, pérdida de un privilegio deportivo como la titularidad o la capitanía) e informa a la familia. Si la conducta se repite, se remite a la comisión disciplinaria como falta grave.
 
-3. Faltas graves (ejemplos): insultar a un compañero, un rival o el árbitro; dañar el material del club; repetir faltas leves. Medidas: compromiso escrito con la familia o suspensión de uno a tres partidos. Las decide la comisión disciplinaria.
+3. Faltas graves (ejemplos): insultar a un compañero, un rival o el árbitro; dañar el material del club; repetir faltas leves. Solo la comisión disciplinaria puede imponer sanciones: compromiso escrito con la familia o suspensión de uno a tres partidos, con el procedimiento del punto 5.
 
-4. Faltas muy graves (ejemplos): agresión física, acoso a un compañero, falsificar documentos. Medidas: suspensión temporal o retiro del club. Las decide la comisión disciplinaria. Si el hecho puede ser un delito o afecta a un menor, primero se activa la ruta de protección.
+4. Faltas muy graves (ejemplos): agresión física, acoso a un compañero, falsificar documentos. Solo la comisión disciplinaria puede imponer sanciones: suspensión temporal o, como última opción, retiro del club. El retiro equivale a la desafiliación: debe ser proporcional y se actualiza el registro de afiliados del club (lección L3.2). Si el hecho puede ser un delito, afecta a un menor o es acoso sexual o digital, primero se activa la ruta de protección y no se copian ni reenvían imágenes.
 
-5. Procedimiento. La comisión informa por escrito al jugador y a su familia los hechos, escucha su versión, revisa las pruebas y decide por escrito, con sus razones. La decisión se puede apelar ante la comisión disciplinaria de la liga.
+5. Procedimiento. La comisión, cuyos miembros no son afiliados ni directivos del club (Ley 49 de 1993, art. 54), informa por escrito al jugador y a su familia los hechos, escucha su versión, revisa las pruebas y decide por escrito, con sus razones. La decisión se puede apelar ante la comisión disciplinaria de la liga.
 
 6. Entrenadores y directivos. Las mismas reglas aplican a los adultos del club. Las faltas éticas del entrenador pueden informarse al Tribunal Nacional de Ética en Entrenamiento Deportivo (Ley 2521 de 2025).
 

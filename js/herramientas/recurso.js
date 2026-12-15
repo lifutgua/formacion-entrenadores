@@ -1,23 +1,53 @@
 /**
  * Herramienta L10.2: escrito de recurso contra una decisión del Comité Disciplinario de un campeonato
  * (Código Disciplinario Único de la FCF, arts. 171 a 175). Calcula el plazo de dos días hábiles
- * desde la notificación (sin contar sábados ni domingos; los festivos los verifica el usuario).
+ * desde la notificación, sin contar sábados, domingos ni festivos nacionales de Colombia.
  */
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { esc } from '../ui.js';
 
-/** Suma n días hábiles (lunes a viernes) a una fecha AAAA-MM-DD. Devuelve AAAA-MM-DD o ''. */
+const iso = d => d.toISOString().slice(0, 10);
+const utc = (a, m, d) => new Date(Date.UTC(a, m - 1, d));
+const masDias = (d, n) => { const x = new Date(d); x.setUTCDate(x.getUTCDate() + n); return x; };
+/** Traslada una fecha al lunes siguiente si no cae en lunes (Ley 51 de 1983). */
+const alLunes = d => { const dia = d.getUTCDay(); return dia === 1 ? d : masDias(d, (8 - dia) % 7); };
+
+/** Domingo de Pascua (algoritmo de Meeus para el calendario gregoriano). */
+function pascua(a) {
+  const b = a % 19, c = Math.floor(a / 100), e = a % 100, f = Math.floor(c / 4), g = c % 4;
+  const h = Math.floor((c + 8) / 25), i = Math.floor((c - h + 1) / 3);
+  const k = (19 * b + c - f - i + 15) % 30, l = Math.floor(e / 4), m = e % 4;
+  const n = (32 + 2 * g + 2 * l - k - m) % 7, o = Math.floor((b + 11 * k + 22 * n) / 451);
+  const mes = Math.floor((k + n - 7 * o + 114) / 31), dia = ((k + n - 7 * o + 114) % 31) + 1;
+  return utc(a, mes, dia);
+}
+
+const cache = {};
+/** Festivos nacionales de Colombia de un año, como AAAA-MM-DD. */
+export function festivos(a) {
+  if (cache[a]) return cache[a];
+  const fijos = [[1, 1], [5, 1], [7, 20], [8, 7], [12, 8], [12, 25]].map(([m, d]) => utc(a, m, d));
+  const trasladables = [[1, 6], [3, 19], [6, 29], [8, 15], [10, 12], [11, 1], [11, 11]].map(([m, d]) => alLunes(utc(a, m, d)));
+  const p = pascua(a);
+  const religiosos = [masDias(p, -3), masDias(p, -2), masDias(p, 43), masDias(p, 64), masDias(p, 71)];
+  cache[a] = new Set([...fijos, ...trasladables, ...religiosos].map(iso));
+  return cache[a];
+}
+
+/** ¿Es día hábil? Ni sábado (Código Disciplinario Único, art. 151), ni domingo, ni festivo nacional. */
+export const esHabil = d => d.getUTCDay() !== 0 && d.getUTCDay() !== 6 && !festivos(d.getUTCFullYear()).has(iso(d));
+
+/** Suma n días hábiles a una fecha AAAA-MM-DD. Devuelve AAAA-MM-DD o ''. */
 export function sumarHabiles(fecha, n) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(fecha || '');
   if (!m) return '';
-  const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+  let d = utc(+m[1], +m[2], +m[3]);
   let quedan = n;
   while (quedan > 0) {
-    d.setUTCDate(d.getUTCDate() + 1);
-    const dia = d.getUTCDay();
-    if (dia !== 0 && dia !== 6) quedan--;
+    d = masDias(d, 1);
+    if (esHabil(d)) quedan--;
   }
-  return d.toISOString().slice(0, 10);
+  return iso(d);
 }
 
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -68,7 +98,7 @@ Conformidad: __________________
 
 ────────────────────────
 NOTAS PARA EL CLUB (no las envíes)
-• Plazo: dos días hábiles desde la notificación (art. 173).${limite ? ` Si la notificación fue el ${legible(d.notificacion)}, el último día es el ${legible(limite)}. Si hay un festivo en medio, corre un día más.` : ' Escribe la fecha de notificación para calcularlo.'}
+• Plazo: dos días hábiles desde la notificación (art. 173).${limite ? ` Si la notificación fue el ${legible(d.notificacion)}, el último día es el ${legible(limite)}, sin contar sábados, domingos ni festivos nacionales (art. 151). Si hay un festivo local, corre un día más.` : ' Escribe la fecha de notificación para calcularlo.'}
 • La reposición procede siempre. La apelación solo contra las sanciones mayores, como suspensiones largas, pérdida del partido o deducción de puntos (art. 171).${apela ? '\n• Para apelar hay que consignar el depósito que exija el reglamento del torneo o el Código (art. 174) dentro del mismo plazo; si no, el recurso se declara desierto.' : ''}
 • El recurso no suspende la sanción: el jugador no juega mientras se decide (art. 175).
 • Revisa el reglamento del torneo: puede tener plazos o depósitos distintos.`;

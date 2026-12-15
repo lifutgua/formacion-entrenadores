@@ -23,17 +23,18 @@ export default {
       titulo: 'Reclamar contra otro equipo',
       html: `<ul>
           <li>Si un rival alinea a un jugador suspendido, no inscrito, suplantado o fuera de la edad, el club afectado puede presentar una queja por escrito dentro de los <b>dos días hábiles</b> siguientes al partido, con los hechos y las pruebas (Código Disciplinario Único, art. 83, parágrafo).</li>
-          <li>En los campeonatos de Difútbol los plazos son más cortos. Por ejemplo, en el Interligas 2026 la reclamación se presenta <b>dentro de las dos horas siguientes al partido</b> (una hora en sede fija), firmada por el presidente de la liga, con un depósito de 5 salarios mínimos que se devuelve si prospera (Reglamento Interligas 2026, arts. 58 y 59).</li>
-          <li>La edad se prueba con el registro civil, y en algunos torneos con exámenes como la resonancia magnética (Interligas 2026, arts. 17, 18 y 83).</li>
+          <li>En los campeonatos nacionales de Difútbol los plazos pueden ser mucho más cortos. Por ejemplo, en el Interligas 2026, que juegan las selecciones de las ligas y no los clubes, la reclamación se presenta <b>dentro de las dos horas siguientes al partido</b> (una hora en sede fija), firmada por el presidente de la liga, con un depósito de 5 salarios mínimos que se devuelve si prospera (Reglamento Interligas 2026, arts. 58 y 59). Cada torneo fija sus propios plazos: revisa el reglamento del tuyo.</li>
+          <li>La edad se prueba con el registro civil, y en algunos torneos con exámenes como la resonancia magnética (Interligas 2026, arts. 17, 18 y 83). Es un procedimiento médico sobre un menor: requiere el consentimiento informado de su representante legal (lección L3.3).</li>
+          <li>La reclamación y el recurso se presentan por el canal oficial que fije el reglamento, normalmente un correo del comité, no por WhatsApp. Guarda la constancia de envío.</li>
         </ul>
         <p class="tip">Una sospecha no es una prueba. Si crees que un rival es mayor, presenta la reclamación en el plazo y pide la verificación; no lo comentes con las familias ni lo expongas en redes: es un menor (lección L6.3).</p>`
     },
     {
       titulo: 'Recurrir una sanción',
       html: `<ol class="ladder">
-          <li><div><h4>Plazo</h4><p>Dos días hábiles desde la notificación de la decisión del comité del campeonato (Código Disciplinario Único, art. 173). La notificación puede ser la publicación del boletín.</p></div></li>
+          <li><div><h4>Plazo</h4><p>Dos días hábiles desde la notificación de la decisión del comité del campeonato (Código Disciplinario Único, art. 173). La notificación puede ser la publicación del boletín. El sábado no es día hábil (art. 151).</p></div></li>
           <li><div><h4>Qué recurso</h4><p>La reposición, ante el mismo comité, procede siempre. La apelación solo contra sanciones mayores, como suspensiones largas, pérdida del partido o deducción de puntos (art. 171). Se puede pedir la reposición y, en subsidio, la apelación.</p></div></li>
-          <li><div><h4>Quién</h4><p>El representante legal del club o la persona sancionada. Si recurre el club, necesita la conformidad expresa de la persona sancionada (arts. 172 y 173); si es menor, la de su representante legal.</p></div></li>
+          <li><div><h4>Quién</h4><p>El representante legal del club o la persona sancionada. Si recurre el club, necesita la conformidad expresa de la persona sancionada (arts. 172 y 173); si es menor, la de su representante legal, después de escuchar al jugador su versión y lo que quiere (Ley 1098 de 2006, art. 26).</p></div></li>
           <li><div><h4>Depósito</h4><p>Para apelar hay que consignar el valor que exija el reglamento o el Código dentro del mismo plazo, o el recurso se declara desierto (art. 174).</p></div></li>
           <li><div><h4>Efecto</h4><p>El recurso no suspende la sanción: el jugador no juega mientras se decide (art. 175).</p></div></li>
         </ol>`
@@ -53,7 +54,7 @@ export default {
   herramienta: {
     tipo: 'recurso',
     titulo: 'Prepara un recurso',
-    intro: 'Úsalo con una sanción real o inventada. La herramienta calcula el último día del plazo; si hay un festivo en medio, suma un día.'
+    intro: 'Úsalo con una sanción real o inventada. La herramienta calcula el último día del plazo sin contar sábados, domingos ni festivos nacionales.'
   },
 
   quiz: [
@@ -81,7 +82,7 @@ export default {
     tareas: [
       'Averigua en el reglamento de tu torneo los plazos y depósitos para reclamar y recurrir.',
       'Guarda el formato de recurso con los datos del club ya completos.',
-      'Define quién graba los partidos del club para tener pruebas.'
+      'Define quién graba los partidos del club para tener pruebas. Los videos son de uso interno: se guardan en la carpeta del club y no se publican (lección L6.3).'
     ]
   }
 };
