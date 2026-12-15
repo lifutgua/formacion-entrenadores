@@ -90,7 +90,9 @@ export const BLOQUES = [
       { id: 'A7.2', cap: 7, titulo: 'Informe de progreso y reunión de padres', minutos: 13, producto: 'Formato de informe para las familias' },
       { id: 'A7.3', cap: 7, titulo: 'El padre conflictivo: guion', minutos: 13, producto: 'Guion de conversación' },
       { id: 'A8.1', cap: 8, titulo: 'Redes sociales desde el celular', minutos: 12, producto: 'Manual de redes del club' },
-      { id: 'A8.2', cap: 8, titulo: 'Plan de contenido mensual', minutos: 13, producto: 'Plan de contenido del mes' }
+      { id: 'A8.2', cap: 8, titulo: 'Plan de contenido mensual', minutos: 13, producto: 'Plan de contenido del mes' },
+      { id: 'A9.1', cap: 9, titulo: 'Mostrar a un jugador ante clubes profesionales', minutos: 13, producto: 'Plan para mostrar jugadores' },
+      { id: 'A9.2', cap: 9, titulo: 'Becas universitarias deportivas', minutos: 13, producto: 'Ruta hacia una beca deportiva' }
     ]
   },
   {
