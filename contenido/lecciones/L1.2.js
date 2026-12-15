@@ -38,7 +38,8 @@ export default {
           <div><h4>Club promotor</h4><p>Fomenta varios deportes y puede inscribir cualquier número plural de deportistas. Lo promueve la entidad de deportes del municipio. Hay un límite: en los municipios de categorías tercera a sexta, máximo uno por municipio; en los de categoría especial, primera y segunda, uno por comuna y uno por corregimiento (art. 3). Pregunta en la alcaldía si ya existe uno.</p></div>
           <div><h4>Club de una entidad no deportiva</h4><p>Un colegio, una caja de compensación, una junta de acción comunal o una empresa pueden tener su club sin cambiar su propia estructura (Decreto Ley 1228 de 1995, art. 2). La Resolución 1286 de 2024 les pide documentos distintos, como el certificado de existencia de la entidad o el nombramiento del rector (arts. 12 y 18).</p></div>
         </div>
-        <p class="tip">¿Tu escuela funciona dentro de un colegio o con la junta de acción comunal? Pregunta si te sirve la tercera figura: usa la personería de esa entidad y el trámite es distinto.</p>`
+        <p class="tip">¿Tu escuela funciona dentro de un colegio o con la junta de acción comunal? Pregunta si te sirve la tercera figura: el trámite es distinto. Con una junta de acción comunal, la plata del club se maneja dentro de la contabilidad de la junta y su asamblea debe aprobar el club. Un colegio oficial no tiene personería propia, por eso se pide el nombramiento del rector; su consejo directivo debe aprobarlo y la plata tiene reglas más estrictas.</p>
+        <p class="tip">Los 10 deportistas son el mínimo para constituir el club. Para competir, cada torneo pide además un número mínimo de jugadores inscritos por categoría (lección L4.3).</p>`
     },
     {
       titulo: 'El camino, en orden',
@@ -47,9 +48,9 @@ export default {
           <li><div><h4>Aprobar los estatutos y elegir los órganos</h4><p>Las reglas del club y quién lo dirige. Capítulo L3.</p></div></li>
           <li><div><h4>Pedir el reconocimiento deportivo</h4><p>Lo otorga el alcalde por medio de la entidad de deportes del municipio. Lección L2.2.</p></div></li>
           <li><div><h4>Afiliarse a la liga</h4><p>Con el reconocimiento vigente, el club pide su afiliación y después afilia e inscribe a sus jugadores. Capítulo L4.</p></div></li>
-          <li><div><h4>Personería jurídica, solo si hace falta</h4><p>Para recibir recursos públicos (art. 23). Lección L2.3.</p></div></li>
+          <li><div><h4>Personería jurídica, cuando el club empiece a manejar plata o a firmar contratos</h4><p>Es obligatoria para recibir recursos públicos (art. 23). Además, en la práctica la necesitas para abrir una cuenta bancaria a nombre del club, firmar contratos con patrocinadores y separar el patrimonio del club del de sus directivos. Lección L2.3.</p></div></li>
         </ol>
-        <p class="tip">El listado de deportistas tiene datos personales de menores. Pide a las familias autorización por escrito para tratarlos (Ley 1581 de 2012) y guárdalo con acceso restringido.</p>`
+        <p class="tip">El listado de deportistas tiene datos personales de menores. Pide a las familias autorización por escrito para tratarlos (Ley 1581 de 2012): la firma el representante legal, después de escuchar la opinión del jugador según su madurez (Decreto 1377 de 2013, art. 12). Guárdalo con acceso restringido (lección L4.2).</p>`
     }
   ],
 
@@ -64,7 +65,7 @@ export default {
     requeridos: ['figura'],
     grupos: [
       { nombre: 'Fundación del club', items: [
-        { t: 'Tenemos al menos 10 deportistas que quieren afiliarse (o el número que pida la figura elegida).', nota: 'Haz la lista de jugadores con nombre completo y documento (lección L2.1).' },
+        { t: 'Tenemos al menos 10 deportistas que quieren afiliarse (o el número que pida la figura elegida).', nota: 'Haz la lista de jugadores con nombre completo y documento, y guárdala con acceso restringido (lección L2.1).' },
         { t: 'Los papás o representantes de los jugadores menores firmaron la solicitud de afiliación.', nota: 'Prepara un formato de afiliación para que lo firmen las familias (lección L2.1).' },
         { t: 'Tenemos acta de constitución firmada.', nota: 'Convoca la asamblea de constitución (lección L2.1).' }
       ] },
@@ -78,9 +79,14 @@ export default {
         { t: 'El club tiene reconocimiento deportivo vigente.', nota: 'Sigue el paso a paso de la lección L2.2.' },
         { t: 'El club está afiliado a la liga.', nota: 'Primero el reconocimiento; después la afiliación (lección L4.1).' },
         { t: 'Los jugadores están afiliados al club e inscritos en los torneos.', nota: 'Lecciones L4.2 y L4.3.' }
+      ] },
+      { nombre: 'Protección de los jugadores', items: [
+        { t: 'Las familias firmaron la autorización para el tratamiento de los datos de los jugadores.', nota: 'Pídela al afiliar a cada jugador (lección L4.2).' },
+        { t: 'Consultamos el registro de inhabilidades de todos los adultos que trabajan con los jugadores.', nota: 'Entrenadores, asistentes, transportadores y voluntarios (lección L3.2).' },
+        { t: 'Tenemos una ruta de protección escrita, con responsable.', nota: 'Inducción I3.' }
       ] }
     ],
-    veredicto: r => r.si === r.total ? 'RESULTADO: club legalizado. Mantén vigente el reconocimiento y al día la afiliación.'
+    veredicto: r => r.si === r.total ? 'RESULTADO: club legalizado y que protege a sus jugadores. Mantén vigente el reconocimiento y al día la afiliación.'
       : r.si + r.tramite >= r.total / 2 ? 'RESULTADO: club en camino. Termina lo pendiente en el orden de la lista.'
       : 'RESULTADO: club de hecho. Empieza por los deportistas y el acta de constitución (lección L2.1).'
   },
@@ -99,7 +105,7 @@ export default {
       o: [
         ['Tiene razón: sin personería no se puede pedir el reconocimiento.', 0, 'Un club municipal no está obligado a tener personería para obtener el reconocimiento deportivo.'],
         ['Tiene razón: la personería es lo que habilita para jugar en la liga.', 0, 'Para competir se necesita reconocimiento y afiliación a la liga, no personería.'],
-        ['El orden es otro: la personería solo hace falta si el club va a recibir recursos públicos.', 1, 'Así es. Lo que el club necesita primero es el reconocimiento deportivo (Resolución 1286 de 2024, arts. 12 y 23).']
+        ['El orden es otro: primero el reconocimiento. La personería es obligatoria para recibir recursos públicos, y conviene cuando el club empieza a manejar plata o a firmar contratos.', 1, 'Así es. Lo que el club necesita primero es el reconocimiento deportivo (Resolución 1286 de 2024, arts. 12 y 23).']
       ]
     },
     {
@@ -118,7 +124,7 @@ export default {
     tareas: [
       'Llena el diagnóstico con la información real de tu club.',
       'Compártelo con el presidente o la junta del club.',
-      'Acuerden quién se encarga del primer punto pendiente y para qué fecha.'
+      'Acuerden quién se encarga del primer punto pendiente y para qué fecha. Repitan el diagnóstico al inicio de cada temporada y llévenlo a la asamblea.'
     ]
   }
 };

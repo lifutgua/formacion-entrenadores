@@ -16,6 +16,8 @@ LÍNEA DEL ESTADO (reconoce, vigila y apoya)
 • Ente deportivo municipal de ${v(municipio)}: ${v(d.munNombre, '[nombre de la entidad]')}
   ${contacto(d, 'mun')}
   → Otorga el reconocimiento deportivo del club, a nombre del alcalde.
+• Gobernación de La Guajira
+  → Otorga la personería jurídica, si el club la necesita (plata pública, cuenta bancaria, contratos).
 
 LÍNEA DEL FÚTBOL (organiza la competencia oficial)
 • FIFA y CONMEBOL
@@ -26,10 +28,19 @@ LÍNEA DEL FÚTBOL (organiza la competencia oficial)
   ${contacto(d, 'liga')}
   → El club se afilia aquí y por aquí inscribe a sus jugadores en los torneos oficiales.
 
-• MI CLUB: ${v(d.club || (usuario && usuario.club))}`;
+• MI CLUB: ${v(d.club || (usuario && usuario.club))}
+
+RUTA DE PROTECCIÓN (para el día de un problema)
+• ICBF, centro zonal: ${v(d.protIcbf, '[completar]')}
+• Comisaría de familia: ${v(d.protComisaria, '[completar]')}
+• Policía de Infancia y Adolescencia: ${v(d.protPolicia, '[completar]')}
+• Línea 141 del ICBF · 123 de la Policía · 122 de la Fiscalía
+• Responsable de protección del club: ${v(d.protClub, '[completar]')} (inducción I3)
+
+Revisar cada año, sobre todo en enero.`;
 }
 
-export const listo = d => Boolean(d && d.munNombre && (d.munTel || d.munCorreo) && (d.ligaTel || d.ligaCorreo));
+export const listo = d => Boolean(d && d.munNombre && (d.munTel || d.munCorreo) && (d.ligaTel || d.ligaCorreo) && (d.protIcbf || d.protComisaria));
 
 export function montar(el, ctx) {
   const d = Object.assign({ club: ctx.usuario.club || '', municipio: ctx.usuario.municipio || '' }, ctx.datos);
@@ -51,6 +62,12 @@ export function montar(el, ctx) {
       </fieldset>
       <fieldset><legend>Liga de Fútbol de La Guajira</legend>
         ${contactos('liga', 'Ej.: secretaría de la liga')}
+      </fieldset>
+      <fieldset><legend>Ruta de protección de tu municipio</legend>
+        ${campo('protIcbf', 'ICBF, centro zonal', d.protIcbf, { max: 100, placeholder: 'Dirección o teléfono' })}
+        ${campo('protComisaria', 'Comisaría de familia', d.protComisaria, { max: 100 })}
+        ${campo('protPolicia', 'Policía de Infancia y Adolescencia', d.protPolicia, { max: 100 })}
+        ${campo('protClub', 'Responsable de protección del club', d.protClub, { max: 80 })}
       </fieldset>
       <fieldset><legend>Instituto Departamental del Deporte (opcional)</legend>
         ${contactos('dep', 'Ej.: área de fomento deportivo')}

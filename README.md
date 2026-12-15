@@ -83,8 +83,29 @@ Luego abre http://localhost:8080. Para borrar los datos de prueba, en la consola
 | `js/vistas/` | Una pantalla por archivo: entrar, registro, inicio, lección, perfil, seguimiento, detalle-usuario, admin |
 | `js/herramientas/` | La herramienta interactiva de cada lección (`montar`, `texto`, `listo`). `checklist.js` es genérica: una lista de verificación que se configura desde la lección |
 | `contenido/catalogo.js` | Bloques, capítulos y lecciones publicadas |
-| `contenido/lecciones/` | Contenido de cada lección (textos, quiz, reto): inducción `I1…I4` y bloque Legal `L1.1…L10.3` y bloque Administrativo `A1.1…A10.3` |
+| `contenido/lecciones/` | Contenido de cada lección (textos, quiz, reto): inducción `I1…I4` y bloque Legal `L1.1…L5.4` (ver la tabla del bloque Legal) y bloque Administrativo `A1.1…A10.3` |
 | `apps-script/` | Backend: acciones, autenticación, progreso, panel e instalación |
+
+### Tabla del bloque Legal
+Antes de citar una lección del bloque Legal, revisa esta tabla. La versión anterior del bloque (L1.1 a L10.3) está en la etiqueta `bloque-legal-v1`.
+
+| Lección | Tema |
+|---|---|
+| L1.1 | Quién es quién en el fútbol colombiano |
+| L1.2 | Qué tipo de club ser: club de hecho o club legal |
+| L2.1 | Fundar el club paso a paso: asamblea de constitución, acta y primeros afiliados |
+| L2.2 | El reconocimiento deportivo: requisitos, trámite, vigencia y actualización |
+| L2.3 | Personería jurídica, RUT y cuenta bancaria |
+| L3.1 | Qué deben decir los estatutos |
+| L3.2 | Los órganos del club (asamblea, administración, control, comisión disciplinaria) y la verificación de inhabilidades de los adultos |
+| L3.3 | Asambleas, actas y cambio de junta |
+| L4.1 | Afiliar el club a la liga |
+| L4.2 | Afiliar jugadores al club (incluye la autorización de datos de las familias) |
+| L4.3 | Inscribir jugadores en los torneos |
+| L5.1 | Qué son los derechos deportivos y quién es su dueño |
+| L5.2 | Carta de libertad y transferencia de jugadores aficionados |
+| L5.3 | Derechos de formación y el expediente de cada jugador |
+| L5.4 | Ojeadores, empresarios y ofertas |
 
 ### Para agregar una lección (siguientes fases)
 1. Copia `contenido/lecciones/I1.js` con el nuevo ID (por ejemplo, `L1.1.js`) y cambia el contenido.

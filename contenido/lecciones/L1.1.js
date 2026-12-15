@@ -27,14 +27,15 @@ export default {
           <li><div><h4>Instituto Departamental del Deporte de La Guajira (IDDG)</h4><p>Es el ente deportivo del departamento: apoya programas y competencias en La Guajira.</p></div></li>
           <li><div><h4>El ente deportivo de tu municipio o distrito</h4><p>El instituto o la oficina de deportes de la alcaldía municipal o distrital (Riohacha es distrito). <b>Es el que le da el reconocimiento deportivo a tu club</b>, a nombre del alcalde.</p></div></li>
         </ol>
-        <p class="tip">Si en tu municipio no hay instituto de deportes, el trámite lo hace la dependencia de la alcaldía que maneja el deporte. Pregunta en la alcaldía quién otorga el reconocimiento deportivo.</p>`
+        <p class="tip">Si en tu municipio no hay instituto de deportes, el trámite lo hace la dependencia de la alcaldía que maneja el deporte. Pregunta en la alcaldía quién otorga el reconocimiento deportivo.</p>
+        <p>Hay una cuarta entidad del Estado que el club puede necesitar: la <b>Gobernación de La Guajira</b>, que otorga la personería jurídica a los clubes que la necesitan (lección L2.3). Es un trámite distinto del reconocimiento deportivo.</p>`
     },
     {
       titulo: 'La línea del fútbol: organiza la competencia oficial',
       html: `<p>La parte privada son los organismos deportivos, que funcionan en escalera:</p>
         <div class="cards">
           <div><h4>Tu club</h4><p>Se afilia a la liga de su departamento.</p></div>
-          <div><h4>La liga departamental</h4><p>En La Guajira es la Liga de Fútbol de La Guajira (LIFUTGUA). Por ley, solo puede haber una liga por deporte en cada departamento.</p></div>
+          <div><h4>La liga departamental</h4><p>En La Guajira es la Liga de Fútbol de La Guajira (LIFUTGUA). Por ley, solo puede haber una liga por deporte en cada departamento. La liga también tiene sus propias obligaciones: reconocimiento deportivo y personería jurídica.</p></div>
           <div><h4>Federación Colombiana de Fútbol</h4><p>Tiene dos divisiones: <b>Dimayor</b> (fútbol profesional) y <b>Difútbol</b> (fútbol aficionado y juvenil). La Federación es miembro de la CONMEBOL y de la FIFA.</p></div>
         </div>
         <p>Por eso, cuando alguien dice “hay que estar en Difútbol”, en la práctica tu club llega a los torneos oficiales a través de la liga: la liga es la puerta de entrada.</p>`
@@ -46,14 +47,14 @@ export default {
           <li><b>Sin reconocimiento deportivo</b> (alcaldía), el club no existe para el Sistema Nacional del Deporte: no accede a los beneficios que exigen reconocimiento vigente.</li>
           <li><b>Sin afiliación a la liga</b>, el club no juega los torneos oficiales ni inscribe jugadores en ellos.</li>
         </ul>
-        <p class="tip">Regla práctica: <b>papeles del club → alcaldía</b>; <b>competencia y jugadores → liga</b>. Si dudas a quién llamar, empieza por esa pregunta.</p>`
+        <p class="tip">Regla práctica: <b>papeles del club → alcaldía</b>; <b>competencia y jugadores → liga</b>; <b>plata pública y contratos → personería jurídica (Gobernación)</b>. Si dudas a quién llamar, empieza por esa pregunta.</p>`
     }
   ],
 
   herramienta: {
     tipo: 'mapa',
     titulo: 'Arma el mapa de entidades de tu club',
-    intro: 'Llena los contactos de las entidades que te tocan. Te queda un mapa para tener en el celular y saber a quién llamar en cada caso.'
+    intro: 'Llena los contactos de las entidades que te tocan: las del deporte y las de la ruta de protección de tu municipio (ICBF, comisaría de familia, Policía de Infancia y Adolescencia). Te queda un mapa para tener en el celular y saber a quién llamar en cada caso.'
   },
 
   quiz: [
@@ -89,7 +90,7 @@ export default {
     tareas: [
       'Averigua el nombre exacto de la entidad de deportes de tu municipio y un teléfono de contacto.',
       'Consigue el contacto de la secretaría de la liga.',
-      'Completa el mapa en la herramienta y compártelo con la junta o el presidente del club.'
+      'Completa el mapa en la herramienta y compártelo con la junta o el presidente del club. Revísenlo cada año, sobre todo en enero: con cada administración cambian funcionarios y teléfonos.'
     ]
   }
 };
