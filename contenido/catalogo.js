@@ -82,7 +82,10 @@ export const BLOQUES = [
       { id: 'A5.1', cap: 5, titulo: '10 formas de generar ingresos propios', minutos: 13, producto: 'Plan de ingresos propios' },
       { id: 'A5.2', cap: 5, titulo: 'Arma tu portafolio de patrocinio', minutos: 14, producto: 'Portafolio de patrocinio' },
       { id: 'A5.3', cap: 5, titulo: 'Cómo presentarte ante un comerciante', minutos: 13, producto: 'Guion de visita y acuerdo de patrocinio' },
-      { id: 'A5.4', cap: 5, titulo: 'Convocatorias públicas', minutos: 13, producto: 'Carpeta para convocatorias' }
+      { id: 'A5.4', cap: 5, titulo: 'Convocatorias públicas', minutos: 13, producto: 'Carpeta para convocatorias' },
+      { id: 'A6.1', cap: 6, titulo: 'Escuela de iniciación como semillero', minutos: 13, producto: 'Plan de la escuela de iniciación' },
+      { id: 'A6.2', cap: 6, titulo: 'Cómo organizar una visoría bien hecha', minutos: 14, producto: 'Plan de visoría' },
+      { id: 'A6.3', cap: 6, titulo: 'Abrir o fortalecer la rama femenina', minutos: 13, producto: 'Plan para la rama femenina' }
     ]
   },
   {
