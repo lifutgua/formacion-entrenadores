@@ -10,7 +10,7 @@ export function texto(d, usuario) {
   const club = v(d.club || (usuario && usuario.club));
   const quien = v(d.persona, '[nombre del comerciante]');
   return `GUION PARA LA VISITA · ${v(d.negocio, '[negocio]')}
-Quién va: ${v(d.van, '[dos personas del club, con la camiseta del club]')}
+Quién va: ${v(d.van, '[dos personas adultas del club, con la camiseta del club; sin jugadores]')}
 Llevar: portafolio impreso (lección A5.2), hoja de identidad y una foto autorizada del equipo.
 
 1. SALUDO (10 segundos)
@@ -33,25 +33,26 @@ Después de pedir, calla y escucha.
 • “Déjeme pensarlo.” → “Claro. ¿Le parece si paso o lo llamo el ${v(d.fechaSeguimiento, '[día]')}?”
 
 6. CIERRE
-Si dice que sí: acuerden por escrito lo que da cada parte (carta de abajo) y entreguen recibo de lo recibido.
+Si dice que sí: acuerden por escrito lo que da cada parte (acuerdo de abajo) y entreguen el soporte: factura si el club tiene personería y así lo indica el contador; recibo si es una donación.
 Si dice que no: agradezcan, dejen el portafolio y despídanse bien. La puerta queda abierta.
 
 7. SEGUIMIENTO
-Anotar en el registro de visitas: fecha, respuesta y próximo paso. Agradecer en redes solo si el comerciante está de acuerdo.
+Ese mismo día, mensaje de agradecimiento desde el número del club, con el portafolio en PDF. Anotar en el registro de visitas: fecha, respuesta y próximo paso. Agradecer en redes solo si el comerciante está de acuerdo.
 
 ────────────────────────
 
 ACUERDO DE PATROCINIO
 ${v(d.lugar, '[Municipio]')}, ${v(d.fecha, '[fecha]')}
 
-Entre ${club}, representado por ${v(d.representante, '[nombre]')}, y ${v(d.negocio, '[negocio]')}, representado por ${quien}, se acuerda:
+Entre ${club}${d.nit ? `, NIT ${d.nit}` : ''}, representado por ${v(d.representante, '[nombre]')}, y ${v(d.negocio, '[negocio]')}, representado por ${quien}, se acuerda:
 
-El patrocinador aporta: ${v(d.aporte, '[dinero o especie, valor y fechas de entrega]')}.
-El club se compromete a: ${v(d.cambio, '[contraprestaciones]')}, durante ${v(d.periodo, '[periodo]')}, y a entregar un informe de en qué se usó el aporte.
-El club entrega recibo por cada aporte en dinero o en especie.
-El patrocinador no recibe datos de jugadores ni de familias, no interviene en las decisiones deportivas y su marca no corresponde a licor, cigarrillo, vapeadores ni apuestas.
-Las fotos de jugadores solo se usan con la autorización de sus familias (lección L6.2).
-Cualquiera de las partes puede terminar el acuerdo avisando por escrito con ${v(d.aviso, '[un mes]')} de anticipación.
+1. Aporte: el patrocinador entrega ${v(d.aporte, '[dinero o especie, valor y fechas de entrega]')}.
+2. Contraprestaciones: el club se compromete a ${v(d.cambio, '[contraprestaciones]')}, durante ${v(d.periodo, '[periodo]')}, y a entregar un informe de en qué se usó el aporte.
+3. Soporte: el club entrega factura o recibo, según corresponda (lección L7.2).
+4. Marcas: el club usa el logo del patrocinador solo en lo acordado, y el patrocinador usa el nombre y el escudo del club solo para informar de este apoyo.
+5. Imagen de los jugadores: solo con la autorización de sus familias. El patrocinador no usa fotos o videos de jugadores en su publicidad sin una autorización expresa para ese fin (lección L6.2).
+6. Límites: el patrocinador no recibe datos de jugadores ni de familias y no interviene en las decisiones deportivas.
+7. Incumplimiento y terminación: si una parte no cumple, la otra puede terminar el acuerdo. Cualquiera puede terminarlo avisando por escrito con ${v(d.aviso, '[un mes]')} de anticipación.${d.exclusividad ? `\n8. Exclusividad: ${d.exclusividad}.` : ''}
 
 Por el club: ____________________   Por el patrocinador: ____________________`;
 }
@@ -88,6 +89,10 @@ export function montar(el, ctx) {
       <div class="pair">
         ${campo('representante', 'Representante del club', d.representante, { max: 80 })}
         ${campo('aviso', 'Aviso para terminar', d.aviso, { max: 40 })}
+      </div>
+      <div class="pair">
+        ${campo('nit', 'NIT del club (si tiene personería)', d.nit, { max: 20 })}
+        ${campo('exclusividad', 'Exclusividad (opcional: alcance y duración)', d.exclusividad, { max: 160 })}
       </div>
       <div class="pair">
         ${campo('lugar', 'Municipio', d.lugar, { max: 60 })}

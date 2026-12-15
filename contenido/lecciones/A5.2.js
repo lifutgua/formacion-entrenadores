@@ -23,7 +23,7 @@ export default {
       titulo: 'Las partes del portafolio',
       html: `<ol class="ladder">
           <li><div><h4>Quiénes somos</h4><p>El propósito y los valores de la hoja de identidad (lección A1.1), en pocas líneas.</p></div></li>
-          <li><div><h4>El club en cifras</h4><p>Jugadores, categorías, familias, partidos al año, seguidores en redes. Al patrocinador le interesa a cuánta gente llega.</p></div></li>
+          <li><div><h4>El club en cifras</h4><p>Jugadores, categorías, familias, partidos al año, seguidores en redes. Al patrocinador le interesa a cuánta gente llega. Solo cifras totales, sin datos de nadie (lección L6.1), y sin inflar: el patrocinador lo puede comprobar.</p></div></li>
           <li><div><h4>Para qué es la plata</h4><p>Necesidades concretas: “con 500.000 pesos se compran 10 balones”. Lo concreto convence más que “apoyar el deporte”.</p></div></li>
           <li><div><h4>Formas de apoyar</h4><p>Dos o tres paquetes, de menor a mayor, con lo que incluye cada uno. Que haya uno pequeño, para que cualquier negocio pueda entrar.</p></div></li>
           <li><div><h4>Lo que el club da y lo que no</h4><p>Las contraprestaciones que puede cumplir, y los límites que protegen a los jugadores.</p></div></li>
@@ -32,9 +32,9 @@ export default {
     {
       titulo: 'Contraprestaciones que se pueden cumplir',
       html: `<div class="cards">
-          <div><h4>Visibilidad</h4><p>Logo en el uniforme, pendón en la cancha, publicaciones de agradecimiento en redes, mención en eventos.</p></div>
+          <div><h4>Visibilidad</h4><p>Logo en el uniforme, pendón en la cancha, publicaciones de agradecimiento en redes, mención en eventos. Antes de prometer el logo en la camiseta de juego, revisa el reglamento del torneo: muchos limitan la publicidad. La camiseta de entrenamiento suele tener menos restricciones.</p></div>
           <div><h4>Relación</h4><p>Invitación a la premiación, una foto con el equipo (con autorización de las familias) y un informe de en qué se usó el aporte.</p></div>
-          <div><h4>Tributario</h4><p>El certificado de donación solo se puede dar si el club está en el régimen tributario especial (lección L7.2). Si no, no lo ofrezcas.</p></div>
+          <div><h4>Tributario</h4><p>Un patrocinio no es una donación: es un pago por publicidad, normalmente gravado con IVA. Si el club tiene personería, el contador debe decir cómo facturarlo. El certificado de donación es para las donaciones, y solo si el club está en el régimen tributario especial (lección L7.2).</p></div>
         </div>
         <p class="tip">Ofrece solo lo que el club puede cumplir todo el año. Un patrocinador decepcionado no vuelve y cuenta su experiencia.</p>`
     },
@@ -43,7 +43,10 @@ export default {
       html: `<ul>
           <li>Las fotos y videos de los jugadores solo se usan con la autorización de sus familias (lección L6.2).</li>
           <li>El patrocinador no recibe datos de las familias ni de los jugadores.</li>
-          <li>Como criterio del club, en uniformes y actividades de jugadores menores no va publicidad de licor, cigarrillo, vapeadores o apuestas.</li>
+          <li>Por ley, las empresas de cigarrillo, vapeadores y demás productos de tabaco no pueden patrocinar eventos deportivos (Ley 1335 de 2009, art. 17; Ley 2354 de 2024, art. 4).</li>
+          <li>Como criterio del club, en uniformes y actividades de jugadores menores tampoco va publicidad de licor ni de apuestas.</li>
+          <li>Como criterio del club, no se acepta publicidad de candidatos, partidos o campañas en uniformes, eventos o redes. El club no hace política.</li>
+          <li>Si un patrocinador pide exclusividad (“ninguna otra droguería”), que quede escrita, con duración y alcance: puede cerrarle puertas al club.</li>
           <li>El patrocinador no decide quién juega ni quién entrena.</li>
           <li>Todo patrocinio queda por escrito (lección L7.2) y cada aporte tiene recibo.</li>
         </ul>`
@@ -68,7 +71,7 @@ export default {
     {
       q: 'Una casa de apuestas ofrece pagar los uniformes de todas las categorías a cambio de poner su logo grande en la camiseta. ¿Qué haces?',
       o: [
-        ['Aceptar: es mucha plata.', 0, 'La publicidad de apuestas en uniformes de menores choca con la protección de los jugadores.'],
+        ['Aceptar: es mucha plata.', 0, 'La publicidad de apuestas en uniformes de menores choca con la protección de los jugadores. Si fuera una tabacalera, ni siquiera habría que discutirlo: la ley lo prohíbe.'],
         ['Agradecer y no aceptar el logo en uniformes de jugadores menores; si quiere apoyar, buscar otra forma que no exponga a los jugadores a su publicidad.', 1, 'Así es: el club protege a sus jugadores aunque pierda un ingreso. Deja ese criterio por escrito en el portafolio.'],
         ['Aceptar, pero solo en la categoría sub-17.', 0, 'La sub-17 también son menores de edad.']
       ]

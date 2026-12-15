@@ -24,7 +24,7 @@ export default {
       html: `<ul>
           <li><b>Escoge bien:</b> negocios del barrio, cuyos clientes son las familias del club, o que ya apoyan el deporte.</li>
           <li><b>Averigua quién decide</b> y pide una cita en un momento tranquilo, no en la hora de más clientes.</li>
-          <li><b>Van dos personas</b> del club, con la camiseta del club. Llevan el portafolio impreso (lección A5.2).</li>
+          <li><b>Van dos personas</b> adultas del club, con la camiseta del club, sin llevar jugadores a pedir apoyo (lección A5.1). Llevan el portafolio impreso (lección A5.2).</li>
           <li><b>Escoge un paquete</b> para proponer, según el tamaño del negocio.</li>
         </ul>`
     },
@@ -35,19 +35,19 @@ export default {
           <li><div><h4>Por qué usted</h4><p>Lo que une al negocio con el club: es del barrio, sus clientes son familias del club, ya ha ayudado antes.</p></div></li>
           <li><div><h4>El club en 30 segundos</h4><p>Qué hace, a cuántos jugadores y familias llega, y un logro reciente.</p></div></li>
           <li><div><h4>La petición concreta</h4><p>Cuánto, para qué y qué recibe a cambio. Después de pedir, calla y escucha.</p></div></li>
-          <li><div><h4>Las objeciones</h4><p>“No tengo plata” abre la puerta a un aporte en especie o a otra fecha. “Déjeme pensarlo” se responde con una fecha concreta para volver.</p></div></li>
+          <li><div><h4>Las objeciones</h4><p>“No tengo plata” abre la puerta a un aporte en especie (agua y bebidas para los partidos, transporte, impresión de uniformes, botiquín) o a otra fecha. “Déjeme pensarlo” se responde con una fecha concreta para volver.</p></div></li>
           <li><div><h4>Cierre y seguimiento</h4><p>Si dice que sí, acuerdo por escrito y recibo. Si dice que no, agradece y deja el portafolio: la puerta queda abierta.</p></div></li>
         </ol>`
     },
     {
       titulo: 'Después del sí',
       html: `<div class="cards">
-          <div><h4>Por escrito</h4><p>Un acuerdo sencillo con lo que da cada parte, la duración y cómo se termina (lección L7.2).</p></div>
+          <div><h4>Por escrito</h4><p>Un acuerdo con las partes (con el NIT del club si tiene personería), el aporte y su fecha, las contraprestaciones y su duración, el uso de las marcas, la imagen de los jugadores (solo con autorización de las familias, y el patrocinador no la usa en su publicidad sin una autorización expresa para eso, lección L6.2), qué pasa si alguien no cumple y las firmas. Si el club tiene personería, pregunta al contador si el patrocinio se factura; si es una donación, recibo (lección L7.2).</p></div>
           <div><h4>Cumplir</h4><p>Las contraprestaciones a tiempo: el pendón en la cancha, las publicaciones, la invitación.</p></div>
           <div><h4>Rendir cuentas</h4><p>Un informe corto de en qué se usó el aporte, con fotos autorizadas (lecciones A4.3 y L6.2).</p></div>
           <div><h4>Agradecer</h4><p>En público solo si el patrocinador está de acuerdo, y siempre en privado.</p></div>
         </div>
-        <p class="tip">Lleva un registro de visitas: negocio, fecha, respuesta y próximo paso. Un “no” de hoy puede ser un “sí” el próximo semestre.</p>`
+        <p class="tip">Después de la visita, envía un mensaje corto de agradecimiento desde el número del club (lección A3.2), con el portafolio en PDF. Lleva un registro de visitas: negocio, fecha, respuesta y próximo paso. Un “no” de hoy puede ser un “sí” el próximo semestre.</p>`
     }
   ],
 
@@ -77,8 +77,8 @@ export default {
     {
       q: 'El comerciante aceptó dar 800.000 pesos para balones. ¿Qué sigue?',
       o: [
-        ['Recibir la plata en efectivo y darle las gracias.', 0, 'Falta el acuerdo escrito, el recibo y el informe de en qué se usó.'],
-        ['Firmar un acuerdo sencillo, entregar recibo, comprar los balones con soporte y enviarle después un informe con fotos autorizadas.', 1, 'Correcto: así el patrocinador confía y vuelve el próximo año.'],
+        ['Recibir la plata en efectivo y darle las gracias.', 0, 'Falta el acuerdo escrito, el soporte y el informe de en qué se usó.'],
+        ['Firmar el acuerdo, entregar el soporte que corresponda (factura si el club tiene personería y así lo indica el contador), comprar los balones con soporte y enviarle después un informe con fotos autorizadas.', 1, 'Correcto: así el patrocinador confía y vuelve el próximo año.'],
         ['Publicar enseguida su nombre en redes, aunque no lo haya pedido.', 0, 'Algunos patrocinadores prefieren no aparecer: pregúntale antes.']
       ]
     }

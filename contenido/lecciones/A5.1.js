@@ -22,14 +22,14 @@ export default {
     {
       titulo: 'Diez formas de generar ingresos',
       html: `<div class="cards">
-          <div><h4>1. Festival o torneo propio</h4><p>Inscripción por equipo, venta de comida y un patrocinador del evento.</p></div>
-          <div><h4>2. Escuela de vacaciones</h4><p>Cupos en junio o diciembre para niños que no son del club, con los mismos cuidados de protección y salud.</p></div>
+          <div><h4>1. Festival o torneo propio</h4><p>Inscripción por equipo, venta de comida y un patrocinador del evento. Pregunta en la alcaldía si necesitas permiso y plan de emergencias para el número de personas que esperas.</p></div>
+          <div><h4>2. Escuela de vacaciones</h4><p>Cupos en junio o diciembre para niños que no son del club. Como no los conoces, lo mínimo: inscripción y autorizaciones de cada familia (datos, imagen, quién recoge), adultos verificados y suficientes para el número de niños (lección L4.1), una póliza que los cubra (lección L5.2) y los protocolos de calor y de salida (lección A2.3).</p></div>
           <div><h4>3. Artículos del club</h4><p>Camisetas, gorras o termos con el escudo. Antes, consulta con el contador el IVA y la factura (lección L7.2).</p></div>
-          <div><h4>4. Venta de comida</h4><p>En partidos y eventos, con los permisos que pida la alcaldía.</p></div>
-          <div><h4>5. Rifas y bingos</h4><p>Solo con autorización previa: son juegos de suerte y azar (lección L7.2).</p></div>
-          <div><h4>6. Evento social</h4><p>Un bazar, un compartir o una noche cultural con la comunidad.</p></div>
-          <div><h4>7. Padrinos</h4><p>Una persona o un negocio cubre la cuota de un jugador (lección A4.2).</p></div>
-          <div><h4>8. Donaciones</h4><p>En dinero o en especie, siempre con recibo.</p></div>
+          <div><h4>4. Venta de comida</h4><p>En partidos y eventos, con los permisos de la alcaldía y personas con curso de manipulación de alimentos, que suele pedir la secretaría de salud.</p></div>
+          <div><h4>5. Rifas y bingos</h4><p>Solo con autorización previa: son juegos de suerte y azar. El premio de una rifa paga impuesto de ganancia ocasional, y puede haber que hacer retención (lección L7.2).</p></div>
+          <div><h4>6. Evento social</h4><p>Un bazar, un compartir o una noche cultural con la comunidad. Si hay venta de licor para adultos, en un espacio y un horario sin jugadores menores, y con los permisos correspondientes.</p></div>
+          <div><h4>7. Padrinos</h4><p>Una persona o un negocio cubre la cuota de un jugador, sin necesidad de saber quién es ni su situación familiar (lección A4.2).</p></div>
+          <div><h4>8. Donaciones</h4><p>En dinero o en especie, siempre con recibo. Lo que llega en especie se anota en el inventario (lección A3.1) y, si es grande, en la rendición de cuentas (lección A4.3).</p></div>
           <div><h4>9. Patrocinio</h4><p>Comercios y empresas que apoyan a cambio de visibilidad (lecciones A5.2 y A5.3).</p></div>
           <div><h4>10. Convocatorias</h4><p>Recursos públicos y de fundaciones para proyectos (lección A5.4).</p></div>
         </div>`
