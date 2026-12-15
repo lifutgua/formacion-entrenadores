@@ -22,16 +22,17 @@ export default {
     {
       titulo: 'Una herramienta para cada cosa',
       html: `<div class="cards">
-          <div><h4>Comunicación</h4><p>Un grupo de familias por categoría, configurado para que solo los administradores publiquen los avisos, o una lista de difusión para no exponer los números de todos (lección L6.1).</p></div>
+          <div><h4>Comunicación</h4><p>Un número de WhatsApp del club (una línea prepago o WhatsApp Business) que administren dos personas: así las familias escriben al club y no al número personal de un entrenador (lección L4.1). Para los avisos, una comunidad con un canal de anuncios y un grupo por categoría, o grupos donde solo los administradores publican. Una lista de difusión no muestra los números de todos (lección L6.1), pero solo le llega a quien tiene guardado el número del club.</p></div>
           <div><h4>Archivo</h4><p>Una carpeta en la nube a nombre del correo del club, con subcarpetas y acceso solo para quien lo necesita.</p></div>
-          <div><h4>Pagos y asistencia</h4><p>Una hoja de cálculo compartida entre la tesorería y la coordinación, que se llena con los recibos y las hojas de asistencia (lección A3.1).</p></div>
-          <div><h4>Inscripciones</h4><p>Un formulario en línea para los datos básicos, que incluya el aviso de privacidad. La firma del acudiente en la ficha y en la autorización sigue siendo necesaria (lección L6.2).</p></div>
+          <div><h4>Pagos y asistencia</h4><p>Dos archivos separados: pagos para la tesorería y quien revisa; asistencia para la coordinación y los entrenadores (lección A3.1). El entrenador necesita los contactos de emergencia, no las cuotas (lección L6.1).</p></div>
+          <div><h4>Inscripciones</h4><p>Un formulario en línea para los datos básicos, con el aviso de privacidad. Para los documentos, lo más sencillo suele ser recibirlos en persona el día de la inscripción o por un chat privado con el número del club, y pasarlos a la carpeta del club el mismo día: en los formularios de Google, subir archivos exige que la familia entre con una cuenta de Google, y muchas no la tienen. La firma del acudiente en la ficha y en la autorización sigue siendo necesaria (lección L6.2).</p></div>
         </div>
         <p class="tip">Usa herramientas gratuitas que la gente ya conoce. Una aplicación nueva que nadie entiende se abandona en un mes.</p>`
     },
     {
       titulo: 'Las cuentas son del club',
       html: `<ol class="ladder">
+          <li><div><h4>Primero, los celulares</h4><p>Quien maneje información del club tiene bloqueo de pantalla con clave o huella, el borrado a distancia activado (“Encontrar mi dispositivo” en Android, “Buscar” en iPhone) y la descarga automática de fotos de WhatsApp desactivada, para que los documentos que llegan por chat no queden en la galería.</p></div></li>
           <li><div><h4>Un correo del club</h4><p>Todas las cuentas (nube, redes, formularios) se crean con ese correo, no con el personal de un directivo.</p></div></li>
           <li><div><h4>Dos administradores, mínimo</h4><p>En el correo, la nube, el grupo de familias y las redes. Si uno pierde el celular, el otro sigue.</p></div></li>
           <li><div><h4>Verificación en dos pasos</h4><p>Actívala en el correo del club y en el WhatsApp de quienes administran. Es gratis y evita la mayoría de los robos de cuenta.</p></div></li>
@@ -44,9 +45,19 @@ export default {
           <li>No guardes fotos de registros civiles o fichas de salud en la galería del celular: súbelas a la carpeta del club y bórralas del teléfono.</li>
           <li>Ningún listado con datos de jugadores va en un enlace abierto ni en un grupo (lección L6.1).</li>
           <li>Los grupos son con las familias, no con los jugadores (lección L4.1).</li>
-          <li>Una vez al mes, copia de seguridad de lo importante y respaldo en papel de lo esencial: la lista de contactos de emergencia debe funcionar aunque no haya señal.</li>
+          <li>Una vez al mes, copia de seguridad de lo importante, con una persona encargada y un lugar fijo (por ejemplo, el segundo administrador, en una memoria que se guarda en la sede), y respaldo en papel de lo esencial: la lista de contactos de emergencia debe funcionar aunque no haya señal.</li>
+          <li>Los servicios gratuitos guardan la información en servidores que pueden estar fuera de Colombia: la política de datos del club debe decirlo (lección L6.1).</li>
         </ul>
         <p class="tip">Si en tu zona la señal es mala, no pasa nada: el papel sigue siendo el formato principal y el celular sirve para fotografiarlo y guardarlo cuando haya conexión.</p>`
+    },
+    {
+      titulo: 'Si se pierde o roban un celular con información del club',
+      html: `<ol class="ladder">
+          <li><div><h4>Bloquea la línea</h4><p>Llama al operador para bloquear la línea, así nadie puede usar el WhatsApp con ese número.</p></div></li>
+          <li><div><h4>Cambia las claves y borra el celular</h4><p>Desde otro equipo, cambia las claves del correo y la nube del club y, si se puede, borra el celular a distancia.</p></div></li>
+          <li><div><h4>Quita el número de las cuentas</h4><p>El otro administrador saca el número perdido del grupo, la comunidad y las redes del club.</p></div></li>
+          <li><div><h4>Avisa</h4><p>Si en el celular había documentos o datos de jugadores, avisa a las familias. El club debe informar a la Superintendencia de Industria y Comercio cuando se violan los códigos de seguridad y hay riesgo para la información (lección L6.1).</p></div></li>
+        </ol>`
     }
   ],
 
@@ -69,7 +80,7 @@ export default {
       q: 'Para agilizar las inscripciones, un directivo propone pedir por el grupo de familias que cada una envíe la foto del registro civil de su hijo. ¿Qué responderías?',
       o: [
         ['Está bien: es lo más rápido.', 0, 'En un grupo, todos verían los documentos de todos los jugadores.'],
-        ['Mejor que cada familia los entregue en privado o los suba a un formulario del club, y que se guarden en la carpeta del club con acceso restringido.', 1, 'Así es: los documentos de menores no circulan en grupos (lección L6.1).'],
+        ['Mejor que cada familia los entregue en persona o en privado al número del club, y que se guarden en la carpeta del club con acceso restringido.', 1, 'Así es: los documentos de menores no circulan en grupos (lección L6.1), y llegan a un número del club, no al de una persona.'],
         ['Pedirlos por correo a la cuenta personal del secretario.', 0, 'Quedan en una cuenta personal, fuera del control del club.']
       ]
     }
@@ -80,7 +91,7 @@ export default {
     texto: 'Un club que depende del celular de una persona está a un robo de perder su información.',
     tareas: [
       'Crea el correo del club, si no existe, y pasa a él las cuentas importantes.',
-      'Agrega un segundo administrador en cada cuenta y activa la verificación en dos pasos.',
+      'Agrega un segundo administrador en cada cuenta, activa la verificación en dos pasos y revisa el bloqueo y el borrado a distancia de los celulares.',
       'Sube a la carpeta del club los documentos que estén en celulares personales y bórralos de ahí.'
     ]
   }

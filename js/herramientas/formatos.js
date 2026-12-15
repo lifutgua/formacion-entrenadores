@@ -10,7 +10,7 @@ import { festivos } from './recurso.js';
 export const FORMATOS = [
   { id: 'fInscripcion', t: 'Ficha de inscripción del jugador' },
   { id: 'fAsistencia', t: 'Asistencia del mes' },
-  { id: 'fRecibo', t: 'Recibo de caja numerado' },
+  { id: 'fRecibo', t: 'Recibo de caja numerado y comprobante de pago' },
   { id: 'fActa', t: 'Acta de reunión' },
   { id: 'fInventario', t: 'Inventario y préstamo de material' }
 ];
@@ -39,7 +39,8 @@ Temporada: ______  Categoría: ______  Fecha: ______
 
 DATOS DEL JUGADOR
 Nombres y apellidos: ${linea}
-Fecha de nacimiento: ______  Documento: ______
+Fecha y lugar de nacimiento: ______________  Documento: ______
+Domicilio: ${linea}
 Colegio y grado: ${linea}
 EPS: ______________
 
@@ -49,8 +50,12 @@ Teléfono: ______________  Otro contacto de emergencia: ______________
 Personas autorizadas para recoger al jugador: ${linea}
 ☐ Autorizo que el jugador se vaya solo al terminar, según la política del club (firma del acudiente): ______
 
-SE ADJUNTA (lecciones L3.2, L5.1 y L6.2)
-☐ Copia del documento  ☐ Ficha de salud en sobre cerrado  ☐ Autorización de datos e imagen firmada
+SE ADJUNTA PARA AFILIAR (lección L3.2)
+☐ Copia del documento  ☐ Certificado de EPS  ☐ Certificado médico  ☐ Autorización de datos e imagen firmada (lección L6.2)
+La ficha de salud es voluntaria y va aparte, en sobre cerrado (lección L5.1).
+
+SOLICITUD DE AFILIACIÓN
+Como representante legal del jugador, solicito su afiliación al club, me comprometo a cumplir la Ley 181 de 1995 y el Decreto Ley 1228 de 1995, y acepto las normas antidopaje.
 
 CUOTA
 ☐ Cuota completa  ☐ Cuota social  ☐ Beca (según la política del club)
@@ -88,13 +93,28 @@ Forma de pago: ☐ Efectivo  ☐ Transferencia a la cuenta del club
 Recibió (nombre y firma): ${linea}
 
 Original para quien paga · Copia para el club, con el mismo número.
-Los recibos van en orden y ninguno se arranca: si uno se daña, se anula y se guarda (lección L7.2).`;
+Los recibos van en orden y ninguno se arranca: si uno se daña, se anula y se guarda (lección L7.2).
+
+────────────────────────
+
+COMPROBANTE INTERNO DE PAGO N.º ______ · ${club}
+(No reemplaza la factura ni el documento soporte; lección L7.3)
+Fecha: ______
+Pagado a: ${linea}  Documento: ______________
+Concepto: ${linea}
+Valor: $ ______________  Forma de pago: ☐ Transferencia  ☐ Efectivo
+Retención practicada: $ ______ (según indique el contador)
+¿Hay factura o documento soporte? ☐ Factura n.º ______  ☐ Documento soporte n.º ______
+Autorizan: ${linea}  ${linea}
+Recibí conforme (firma de quien recibe): ${linea}`;
 }
 
 function acta(club) {
   return `ACTA N.º ______ · ${club}
 Reunión de: ☐ Junta directiva  ☐ Asamblea  ☐ Familias de la categoría ______  ☐ Entrenadores
 Fecha: ______  Hora: ______  Lugar: ______
+
+Asistentes: ______ de ______ miembros (quórum, si es junta o asamblea)
 
 ASISTENTES (nombre y función)
 1. ${linea}   2. ${linea}
@@ -105,7 +125,7 @@ ORDEN DEL DÍA
 2. ${linea}
 3. ${linea}
 
-LO QUE SE HABLÓ Y LO QUE SE DECIDIÓ
+LO QUE SE HABLÓ Y LO QUE SE DECIDIÓ (con la votación: a favor, en contra, abstenciones)
 ${linea}${linea}
 ${linea}${linea}
 
@@ -115,7 +135,7 @@ Qué ______________  Quién ______________  Para cuándo ______
 
 Firma de quien preside: ${linea}   Firma de quien escribe el acta: ${linea}
 
-Las actas de la junta y de la asamblea siguen lo que dicen los estatutos (lección L2.3). Guárdalas en la carpeta del club, numeradas.`;
+Las actas de la junta y de la asamblea siguen lo que dicen los estatutos (lección L2.3). Numéralas por órgano (junta, asamblea) y guárdalas en orden en la carpeta del club: las actas de elección se presentan para actualizar el reconocimiento (lección L2.2).`;
 }
 
 function inventario(club) {
@@ -123,15 +143,16 @@ function inventario(club) {
   const items = ['Balones', 'Conos y platillos', 'Petos', 'Arcos portátiles', 'Uniformes de partido', 'Botiquín', '______________'];
   return `INVENTARIO DE MATERIAL · ${club}
 Fecha del conteo: ______  Responsable: ______
+Marca con D lo que llegó por donación o patrocinio (capítulo A5).
 
 ${items.map(x => `• ${x} · ${est}`).join('\n')}
 
 PRÉSTAMO DE UNIFORMES Y MATERIAL
-Fecha  ·  Qué se presta  ·  A quién (jugador o entrenador)  ·  Firma  ·  Fecha de devolución
+Fecha  ·  Qué se presta  ·  A quién (jugador o entrenador)  ·  Firma del acudiente o del entrenador  ·  Fecha de devolución
 ______  ${linea}  ${linea}  ______  ______
 ______  ${linea}  ${linea}  ______  ______
 
-Cuenta el material al empezar y al terminar la temporada. Lo que se pierde se anota; no se le cobra al jugador sin hablar antes con la familia.`;
+Cuenta el material al empezar y al terminar la temporada. Lo que se pierde se anota. Si un jugador pierde o daña el uniforme, se busca una solución con la familia, pero el jugador no queda por fuera.`;
 }
 
 export function texto(d, usuario) {

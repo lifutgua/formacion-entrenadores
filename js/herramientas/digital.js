@@ -8,32 +8,41 @@ import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { esc } from '../ui.js';
 
 export const NECESIDADES = [
-  { id: 'com', t: 'Comunicación con las familias', ej: 'Ej.: un grupo de familias por categoría, solo administradores publican' },
+  { id: 'com', t: 'Comunicación con las familias', ej: 'Ej.: número del club y una comunidad con un grupo por categoría' },
   { id: 'arch', t: 'Archivo del club (carpetas, actas, soportes)', ej: 'Ej.: carpeta compartida en la nube con el correo del club' },
-  { id: 'pagos', t: 'Registro de pagos', ej: 'Ej.: hoja de cálculo con los recibos numerados' },
-  { id: 'asist', t: 'Asistencia', ej: 'Ej.: formato impreso y foto al final del mes' },
-  { id: 'insc', t: 'Inscripciones', ej: 'Ej.: formulario en línea más la ficha firmada' },
+  { id: 'pagos', t: 'Registro de pagos (solo tesorería)', ej: 'Ej.: hoja de cálculo con los recibos y comprobantes' },
+  { id: 'asist', t: 'Asistencia (coordinación y entrenadores)', ej: 'Ej.: formato impreso y foto al final del mes' },
+  { id: 'insc', t: 'Inscripciones', ej: 'Ej.: formulario para datos básicos; documentos en persona' },
   { id: 'cal', t: 'Calendario', ej: 'Ej.: imagen del calendario fijada en el grupo' }
 ];
 
 export const SEGURIDAD = [
-  { id: 'sCorreo', t: 'El club tiene un correo propio, y las cuentas (redes, nube, grupos) están a nombre de ese correo, no de una persona.' },
-  { id: 'sDos', t: 'Cada cuenta del club tiene al menos dos administradores.' },
-  { id: 'sVerif', t: 'El correo del club y el WhatsApp de quienes administran tienen la verificación en dos pasos activada.' },
-  { id: 'sEnlaces', t: 'Ningún listado con datos de jugadores está en un enlace abierto ni en un grupo (lección L6.1).' },
-  { id: 'sCopia', t: 'Una vez al mes se hace una copia de seguridad de lo importante, y hay respaldo en papel de lo esencial.' },
-  { id: 'sClaves', t: 'Las claves se cambian cuando alguien deja su función, y se entregan con acta (lección A1.2).' }
+  { id: 'sDos', t: 'Cada cuenta del club (correo, nube, grupos, redes) tiene al menos dos administradores.', p: 1 },
+  { id: 'sCelular', t: 'No hay documentos de jugadores en celulares personales: están en la carpeta del club.', p: 1 },
+  { id: 'sCorreo', t: 'Las cuentas del club están a nombre de un correo del club, no del correo personal de alguien.', p: 1 },
+  { id: 'sBloqueo', t: 'Los celulares de quienes manejan datos tienen bloqueo de pantalla, borrado a distancia y sin descarga automática de fotos de WhatsApp.', p: 2 },
+  { id: 'sVerif', t: 'El correo del club y el WhatsApp de quienes administran tienen la verificación en dos pasos activada.', p: 2 },
+  { id: 'sEnlaces', t: 'Ningún listado con datos de jugadores está en un enlace abierto ni en un grupo (lección L6.1).', p: 2 },
+  { id: 'sNumero', t: 'El club tiene un número propio de WhatsApp, administrado por dos personas.', p: 3 },
+  { id: 'sCopia', t: 'La copia de seguridad mensual tiene responsable y lugar fijo, y hay respaldo en papel de los contactos de emergencia.', p: 3 },
+  { id: 'sClaves', t: 'Las claves se cambian cuando alguien deja su función, y se entregan con acta (lección A1.2).', p: 3 }
 ];
 
-const CARPETAS = `📁 ${'{club}'} (en la cuenta del club)
-  📁 1. Club: estatutos, reconocimiento, RUT, actas
-  📁 2. Jugadores: por categoría (acceso solo para secretaría y coordinación)
-  📁 3. Dinero: recibos, soportes, informes mensuales
-  📁 4. Deportivo: calendario, planes de entrenamiento, asistencia
-  📁 5. Comunicaciones: logos, fotos autorizadas, piezas para redes`;
+const CARPETAS = `📁 {club} (en la cuenta del club)
+  📁 01 Club: estatutos, reconocimiento, actas, contratos · acceso: junta
+  📁 02 Jugadores: por temporada; documentos y autorizaciones · acceso: secretaría y responsable de datos
+  📁 03 Tesorería: recibos, comprobantes, informes · acceso: tesorería y quien revisa
+  📁 04 Deportivo: calendario, asistencia, planillas · acceso: coordinación y entrenadores
+  📁 05 Comunicaciones: fotos autorizadas, piezas para redes · acceso: comunicaciones`;
+
+const PERDIDA = `SI SE PIERDE O ROBAN UN CELULAR CON INFORMACIÓN DEL CLUB
+1. Llamar al operador para bloquear la línea.
+2. Desde otro equipo, cambiar las claves del correo y la nube, y borrar el celular a distancia.
+3. El otro administrador saca ese número del grupo, la comunidad y las redes.
+4. Si había datos de jugadores, avisar a las familias y evaluar el aviso a la Superintendencia de Industria y Comercio (lección L6.1).`;
 
 export function alertas(d) {
-  const a = SEGURIDAD.filter(s => d[s.id] !== 'si').map(s => s.t);
+  const a = SEGURIDAD.filter(s => d[s.id] !== 'si').sort((x, y) => x.p - y.p).map(s => (s.p === 1 ? '[Prioridad] ' : '') + s.t);
   const admins = String(d.admins || '').split(/[,\n]/).map(x => x.trim()).filter(Boolean);
   if (d.admins && admins.length < 2) a.unshift('Solo hay un administrador anotado. Si esa persona se va o pierde el celular, el club pierde el acceso.');
   return a;
@@ -54,6 +63,8 @@ ${filas}
 
 ESTRUCTURA DE CARPETAS
 ${CARPETAS.replace('{club}', club)}
+
+${PERDIDA}
 
 REGLAS DE LOS GRUPOS DE FAMILIAS
 • Los grupos son con las familias, no con los jugadores (lección L4.1).
