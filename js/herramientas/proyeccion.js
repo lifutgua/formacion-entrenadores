@@ -19,11 +19,13 @@ export const PERFIL = [
   { id: 'fTrayectoria', t: 'Trayectoria: clubes, categorías y temporadas' },
   { id: 'fTorneos', t: 'Torneos oficiales y selecciones (liga, departamental)' },
   { id: 'fCarta', t: 'Carta corta del entrenador: cómo juega, cómo entrena, cómo es en el grupo' },
-  { id: 'fEstudio', t: 'Colegio y grado (sin notas ni datos de salud)' }
+  { id: 'fEstudio', t: 'Grado escolar; el nombre del colegio, solo si lo piden (sin notas ni datos de salud)' }
 ];
 
 const ALERTAS = [
-  [/empresari|agente|representante/i, 'Aparece un empresario o agente. Verifica su licencia de la FIFA con la liga y sigue el protocolo ante ofertas (lección L9.3).'],
+  [/empresari|agente|representante/i, 'Aparece un empresario o agente. Solo es legítimo con licencia de la FIFA, en el momento que permite el reglamento y con autorización escrita de los padres. Verifícalo con la liga y sigue el protocolo ante ofertas (lección L9.3).'],
+  [/sin licencia/i, 'Aparece un intermediario sin licencia. Con él no se trabaja (lección L9.3).'],
+  [/(n[uú]mero|celular|whatsapp|tel[eé]fono) (personal )?del jugador/i, 'El contacto debe ser el del club y el del acudiente, nunca el del jugador.'],
   [/pag[ao]|cobr|cuesta|\$/i, 'Aparece un pago. Un club profesional serio no cobra por probar a un jugador: desconfía y averigua con la liga.'],
   [/europa|exterior|extranjer|españa|argentina|brasil|estados unidos/i, 'Aparece una opción en el exterior. Un menor no puede ir a prueba al exterior antes de la temporada en que cumple 16, ni ser transferido antes de los 18, salvo excepciones (lección L9.3).']
 ];
@@ -35,7 +37,7 @@ export function texto(d, usuario) {
   const a = [];
   CONDICIONES.forEach(x => { if (d[x.id] !== 'si') a.push(x.falta); });
   const edad = Number(String(d.desde || '').match(/\d+/)?.[0] || 0);
-  if (edad && edad < 14) a.push(`Mostrar jugadores desde los ${edad} años es muy temprano. A esa edad lo que más importa es formarse; un agente ni siquiera puede acercarse todavía (lección L9.3).`);
+  if (edad && edad < 15) a.push(`Mostrar jugadores desde los ${edad} años (o la sub-${edad}) es temprano. Antes de la sub-15 lo que más importa es formarse; un agente ni siquiera puede acercarse todavía (lección L9.3).`);
   if (!canales.length) a.push('Escribe los canales que usa el club: torneos de la liga, selección departamental, convocatorias de clubes profesionales.');
   const txt = canales.join(' ') + ' ' + (d.nota || '');
   ALERTAS.forEach(([re, m]) => { if (re.test(txt)) a.push(m); });
@@ -60,8 +62,10 @@ Contacto: el número del club y el acudiente. Nunca el número personal del juga
 
 DESPUÉS DE CADA PRUEBA
 - Se pide al club profesional una respuesta, aunque sea un “no”, y se le cuenta al jugador con cuidado.
-- Si lo seleccionan, se revisan con la familia las condiciones: colegio, alojamiento, transporte, quién lo cuida y qué costos asume cada uno. Un abogado revisa cualquier documento antes de firmar.
+- Si lo seleccionan, se revisan con la familia las condiciones: colegio, alojamiento, transporte, quién lo cuida y qué costos asume cada uno. Un abogado revisa cualquier documento antes de firmar; el contrato profesional de un menor necesita autorización del inspector de trabajo (lección L9.3).
+- Cualquier acuerdo con el club profesional, por escrito y registrado ante la Federación, sin porcentajes de transferencias futuras (lecciones L9.2 y L9.3). El club conserva el expediente de formación.
 - Si firma como profesional, el club pide la indemnización por formación (lección L9.1).
+- El video se comparte por enlace privado, solo con ese club y para ese fin.
 - Si no queda, sigue en el club con el mismo trato. Un “no” en una prueba no define a un jugador.${d.nota ? '\n\nNota del club: ' + d.nota : ''}${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 

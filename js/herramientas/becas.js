@@ -19,8 +19,8 @@ function ruta(grado, destino) {
   const ext = destino !== 'colombia', col = destino !== 'exterior';
   const g = [];
   if (grado <= 9) g.push(['Hasta 9.°', ['Buenas notas desde ya: las becas piden promedio, no solo fútbol.', 'Jugar torneos oficiales de la liga, que son los que se pueden certificar.', ext ? 'Empezar con el inglés: es lo que más tiempo toma.' : null]]);
-  if (grado <= 10) g.push(['10.°', [col ? 'Hacer la lista de universidades con programas para deportistas y averiguar sus requisitos y fechas.' : null, ext ? 'Averiguar las reglas de elegibilidad en la página oficial de la asociación universitaria (por ejemplo, el NCAA Eligibility Center) y qué cursos del colegio cuentan.' : null, 'Grabar partidos para tener video reciente.']]);
-  g.push(['11.°', ['Prepararse bien para el Saber 11: es requisito para entrar a la universidad en Colombia y pesa en muchas becas.', col ? 'Pedir a tiempo los certificados de la liga y del club, y presentarse a las convocatorias de las universidades.' : null, ext ? 'Presentar el examen de inglés, contactar entrenadores universitarios con el perfil y el video, y revisar costos que la beca no cubre.' : null]]);
+  if (grado <= 10) g.push(['10.°', [col ? 'Hacer la lista de universidades con programas para deportistas y averiguar sus requisitos y fechas.' : null, ext ? 'Averiguar las reglas de elegibilidad en la página oficial de la asociación universitaria y qué cursos del colegio cuentan; registrarse en el centro de elegibilidad de la NCAA si apunta a las divisiones I o II, y averiguar la traducción y evaluación de las notas, que suele tener costo.' : null, 'Grabar partidos para tener video reciente.']]);
+  g.push(['11.°', ['Prepararse bien para el Saber 11: es requisito para entrar a la universidad en Colombia y pesa en muchas becas.', col ? 'Pedir a tiempo los certificados de la liga y del club, y presentarse a las convocatorias de las universidades.' : null, ext ? 'Presentar el examen de inglés que acepte cada universidad, contactar entrenadores universitarios con el perfil y el video, y revisar costos que la beca no cubre. Con visa de estudiante, no aceptar pagos sin averiguar antes con la universidad.' : null]]);
   return g.map(([t, xs]) => [t, xs.filter(Boolean)]);
 }
 
@@ -36,8 +36,9 @@ export function texto(d, usuario) {
   if (grado > 11) a.push('Si el jugador ya terminó el colegio, revisa con cada universidad si todavía puede aplicar y con qué requisitos.');
   if (destino !== 'colombia' && d.dIngles !== 'si' && grado >= 10) a.push('Para estudiar en el exterior suelen pedir un examen de inglés, y prepararlo toma tiempo.');
   if (!d.universidades) a.push('Escribe al menos dos o tres universidades o programas para averiguar.');
-  if (/agencia|asesor[ií]a|garantiz|asegura|100 ?%|pagar para/i.test((d.universidades || '') + ' ' + (d.nota || ''))) a.push('Aparece una agencia o una garantía. Ninguna agencia puede garantizar una beca: si cobra, que sea por escrito, con lo que incluye, y revísalo con la familia antes de pagar. El club no cobra por acompañar.');
-  if (d.dLiga !== 'si') a.push('Pide a la liga el certificado de torneos oficiales: es la prueba de la trayectoria deportiva que suelen pedir las universidades.');
+  if (/agencia|asesor[ií]a|garantiz|asegura|100 ?%|pagar para|por adelantado|anticipo/i.test((d.universidades || '') + ' ' + (d.nota || ''))) a.push('Aparece una agencia o una garantía. Ninguna agencia puede garantizar una beca, y anunciarlo así puede ser publicidad engañosa (queja ante la Superintendencia de Industria y Comercio). Si cobra, que sea por escrito, con lo que incluye, y revísalo con la familia antes de pagar. El club no cobra por acompañar.');
+  if (d.dLiga !== 'si' && grado >= 11) a.push('URGENTE: pide ya a la liga el certificado de torneos oficiales; en 11.° las convocatorias no esperan.');
+  else if (d.dLiga !== 'si') a.push('Pide a la liga el certificado de torneos oficiales: es la prueba de la trayectoria deportiva que suelen pedir las universidades.');
   return `RUTA HACIA UNA BECA DEPORTIVA · ${v(d.club || (usuario && usuario.club))}
 Destino: ${destino === 'colombia' ? 'universidades en Colombia' : destino === 'exterior' ? 'universidades en el exterior' : 'Colombia y el exterior'} · Grado actual: ${grado ? grado + '.°' : '[grado]'}
 Acompaña desde el club: ${v(d.acompana, '[nombre]')}

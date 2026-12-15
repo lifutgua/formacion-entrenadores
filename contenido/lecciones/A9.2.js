@@ -32,9 +32,9 @@ export default {
       titulo: 'La ruta empieza en 9.°',
       html: `<ol class="ladder">
           <li><div><h4>Las notas</h4><p>Las becas piden promedio, no solo fútbol. Un buen jugador con malas notas pierde la beca, o no la consigue.</p></div></li>
-          <li><div><h4>Torneos oficiales</h4><p>Los de la liga son los que se pueden certificar. Inscribir a los jugadores a tiempo también es abrirles esta puerta.</p></div></li>
-          <li><div><h4>El inglés, si piensa en el exterior</h4><p>Es lo que más tiempo toma. Mejor empezar años antes.</p></div></li>
-          <li><div><h4>La lista de universidades</h4><p>En 10.°: qué universidades tienen programas para deportistas, qué cubren, qué piden y cuándo abren sus convocatorias, que suelen ser meses antes de empezar el semestre.</p></div></li>
+          <li><div><h4>Torneos oficiales</h4><p>Los de la liga son los que se pueden certificar, y la liga solo certifica lo que está registrado. Inscribir a los jugadores cada temporada (lecciones L3.3 y L9.2) también es abrirles esta puerta.</p></div></li>
+          <li><div><h4>El inglés, si piensa en el exterior</h4><p>Es lo que más tiempo toma. Mejor empezar años antes. Cada universidad define qué examen acepta; algunos comunes son TOEFL, IELTS o Duolingo English Test.</p></div></li>
+          <li><div><h4>La lista de universidades</h4><p>En 10.°: qué universidades tienen programas para deportistas, qué cubren, qué piden y cuándo abren sus convocatorias, que suelen ser meses antes de empezar el semestre. Para Estados Unidos, también el registro en el centro de elegibilidad de la NCAA, si apunta a las divisiones I o II, y la traducción y evaluación de las notas del colegio, que suele tener costo.</p></div></li>
           <li><div><h4>El Saber 11</h4><p>Es requisito para entrar a la universidad en Colombia y pesa en muchas becas. Prepararlo es parte del plan deportivo.</p></div></li>
           <li><div><h4>Los documentos</h4><p>En 11.°: certificado de la liga, constancia del club, carta del entrenador, video y certificados de notas, con tiempo.</p></div></li>
         </ol>`
@@ -42,10 +42,10 @@ export default {
     {
       titulo: 'Agencias y promesas',
       html: `<div class="cards">
-          <div><h4>No hay becas garantizadas</h4><p>La beca la da la universidad, no la agencia. Quien garantiza una beca a cambio de dinero está prometiendo lo que no puede cumplir.</p></div>
+          <div><h4>No hay becas garantizadas</h4><p>La beca la da la universidad, no la agencia. Quien garantiza una beca a cambio de dinero está prometiendo lo que no puede cumplir. Un anuncio así puede ser publicidad engañosa, que el Estatuto del Consumidor prohíbe (Ley 1480 de 2011, art. 30): la familia puede quejarse ante la Superintendencia de Industria y Comercio.</p></div>
           <div><h4>Si la familia quiere un servicio pagado</h4><p>Que sea por escrito, con lo que incluye, lo que cuesta y qué pasa si no hay resultados. Que pida referencias de familias reales y lo revise con calma antes de pagar.</p></div>
           <div><h4>Se puede hacer sin intermediarios</h4><p>La familia puede escribir directamente a las universidades y a sus entrenadores, con el perfil y el video. El club puede ayudar.</p></div>
-          <div><h4>Cuidado con los pagos por jugar</h4><p>En algunas asociaciones, recibir dinero por jugar puede afectar la elegibilidad para una beca. Averigua antes de aceptar cualquier pago.</p></div>
+          <div><h4>Cuidado con los pagos por jugar</h4><p>En algunas asociaciones, recibir dinero por jugar puede afectar la elegibilidad para una beca. Y en Estados Unidos, un estudiante con visa de estudiante tiene restricciones fuertes para recibir pagos, por ejemplo por su nombre e imagen o por el reparto de ingresos, aunque sus compañeros estadounidenses sí puedan: puede poner en riesgo su visa. Averigua con la universidad antes de aceptar cualquier pago.</p></div>
         </div>`
     },
     {
@@ -57,7 +57,7 @@ export default {
           <li>Invita a exjugadores que estudian con apoyo deportivo a contar su experiencia a los jugadores y sus familias.</li>
           <li>No cobra, no promete becas y no decide por la familia.</li>
         </ul>
-        <p class="tip">Una beca deportiva no es la única puerta. En las universidades públicas hay programas de gratuidad de la matrícula para muchos estudiantes, y hay becas académicas y créditos educativos. Que la familia los averigüe también.</p>`
+        <p class="tip">Una beca deportiva no es la única puerta. En las instituciones públicas de educación superior existe la política de gratuidad de la matrícula en pregrado (Ley 2307 de 2023), que se aplica de forma progresiva y con los requisitos que fija el Ministerio de Educación. También están las tecnologías del SENA y las instituciones técnicas y tecnológicas públicas, a veces más cerca de los municipios, y las becas académicas y los créditos educativos. Que la familia pregunte en la institución que le interesa.</p>`
     }
   ],
 
