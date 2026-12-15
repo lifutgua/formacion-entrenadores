@@ -70,7 +70,10 @@ export const BLOQUES = [
     capitulos: ['Identidad del club', 'Gestión diaria', 'Formatos y herramientas', 'Finanzas', 'Recursos y patrocinios', 'Captación', 'Fidelización y familias', 'Comunicación', 'Proyección de jugadores', 'Liderazgo'],
     lecciones: [
       { id: 'A1.1', cap: 1, titulo: 'El ADN de tu club en una hoja', minutos: 13, producto: 'Hoja de identidad del club' },
-      { id: 'A1.2', cap: 1, titulo: 'Quién hace qué: roles en un club pequeño', minutos: 13, producto: 'Mapa de quién hace qué' }
+      { id: 'A1.2', cap: 1, titulo: 'Quién hace qué: roles en un club pequeño', minutos: 13, producto: 'Mapa de quién hace qué' },
+      { id: 'A2.1', cap: 2, titulo: 'Planea tu temporada en un calendario', minutos: 13, producto: 'Calendario de la temporada' },
+      { id: 'A2.2', cap: 2, titulo: 'Cómo conseguir y negociar canchas', minutos: 13, producto: 'Carta de solicitud de cancha' },
+      { id: 'A2.3', cap: 2, titulo: 'Logística de un día de partido sin caos', minutos: 13, producto: 'Lista del día de partido' }
     ]
   },
   {
