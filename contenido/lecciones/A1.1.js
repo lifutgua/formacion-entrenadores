@@ -20,12 +20,14 @@ export default {
   tituloClave: 'Una identidad que se ve en la cancha',
   ideas: [
     {
-      titulo: 'Las cuatro preguntas de la hoja',
+      titulo: 'Las preguntas de la hoja',
       html: `<ol class="ladder">
           <li><div><h4>¿Por qué existimos?</h4><p>Qué hace el club, con quién y para qué. Escríbelo como se lo contarías a una familia nueva en la cancha.</p></div></li>
-          <li><div><h4>¿A quiénes servimos?</h4><p>Edades, barrios o corregimientos, ramas. Un club que dice servir a todos no sabe a quién buscar.</p></div></li>
-          <li><div><h4>¿Hacia dónde vamos?</h4><p>Una meta a tres años con un número: jugadores, categorías, una rama femenina, un torneo.</p></div></li>
-          <li><div><h4>¿Qué nos hace distintos?</h4><p>Lo que una familia no encuentra en el club de al lado: horarios, acompañamiento escolar, transporte, la calidad de los entrenadores.</p></div></li>
+          <li><div><h4>¿A quiénes servimos?</h4><p>Edades, barrios o corregimientos, ramas. Un club que dice servir a todos no sabe a quién buscar. Pregúntate también: ¿hay niños y niñas en tu zona que hoy no llegan al club, por ejemplo de comunidades wayuu, familias migrantes o niñas sin rama femenina? ¿Por qué?</p></div></li>
+          <li><div><h4>¿Cómo incluimos a quien no puede pagar?</h4><p>Becas, cuota social, trabajo voluntario de la familia o apoyo de un patrocinador. Escríbelo: es lo primero que preguntan muchas familias y lo que más confianza genera. Y recuerda que ningún jugador queda por fuera de entrenar o jugar por una deuda de su familia (lecciones L3.2 y L7.2).</p></div></li>
+          <li><div><h4>¿Hacia dónde vamos?</h4><p>Una meta a tres años con un número y un año, que parta de dónde está hoy el club y de su capacidad real: canchas, horarios y entrenadores. Un entrenador para 60 niños no es una meta, es un problema. Agrega una meta de calidad, por ejemplo “todos los entrenadores con tarjeta del COCED” o “que 8 de cada 10 jugadores sigan el año siguiente”.</p></div></li>
+          <li><div><h4>¿Qué nos hace distintos?</h4><p>Lo que una familia no encuentra en el club de al lado: horarios, la calidad de los entrenadores, el trato a las familias. Promete solo lo que el club puede sostener: el transporte, por ejemplo, tiene reglas propias (lección L5.2).</p></div></li>
+          <li><div><h4>¿Qué no somos?</h4><p>No cobramos por probar a un jugador, no firmamos cesiones de derechos, no vendemos jugadores y no prometemos llevar a nadie al exterior (lección L9.3).</p></div></li>
         </ol>`
     },
     {
@@ -34,7 +36,7 @@ export default {
         <div class="cards">
           <div><h4>Así no</h4><p>“Respeto.” “Disciplina.” “Excelencia.” Todos los clubes los dicen y nadie sabe qué significan en la práctica.</p></div>
           <div><h4>Así sí</h4><p>“Respeto: saludamos al árbitro y al rival antes y después de cada partido, y nadie del club protesta las decisiones.”</p></div>
-          <div><h4>Así sí</h4><p>“Compromiso: el que no puede venir avisa antes de las 2 de la tarde por el grupo de su categoría.”</p></div>
+          <div><h4>Así sí</h4><p>“Compromiso: si un jugador no puede venir, su familia avisa antes de las 2 de la tarde por el grupo de familias de la categoría.”</p></div>
         </div>
         <p class="tip">Con tres valores basta. Si son más, nadie los recuerda.</p>`
     },
@@ -46,14 +48,14 @@ export default {
           <li><b>Para buscar apoyo:</b> es la primera página del portafolio de patrocinio (capítulo A5).</li>
           <li><b>Para decidir:</b> cuando haya una duda, como aceptar o no un torneo que choca con el colegio, la hoja ayuda a responder.</li>
         </ul>
-        <p class="tip">La hoja debe ser coherente con el objeto del club en sus estatutos (lección L2.3). Si el club cambia mucho de rumbo, revisa también los estatutos.</p>`
+        <p class="tip">Revisa la hoja una vez al año, por ejemplo antes de la asamblea, y mide si se cumplió la meta. Debe ser coherente con el objeto del club en sus estatutos (lección L2.3): si el club cambia mucho de rumbo, revisa también los estatutos.</p>`
     }
   ],
 
   herramienta: {
     tipo: 'identidad',
     titulo: 'Escribe la hoja de identidad',
-    intro: 'Hazla con la junta o con otro entrenador del club: es mejor si no la escribe una sola persona. La herramienta te avisa si una frase suena bonita pero no dice nada concreto.'
+    intro: 'Hazla con la junta o con otro entrenador del club, y pregúntales a los jugadores mayores y a algunas familias qué valoran del club. La herramienta te avisa si una frase suena bonita pero no dice nada concreto, y al final te da una versión corta para el grupo de familias.'
   },
 
   quiz: [
@@ -77,7 +79,7 @@ export default {
       q: 'Un entrenador nuevo grita y humilla a los jugadores, aunque gana partidos. La hoja del club dice “Respeto: corregimos sin gritos ni burlas”. ¿Qué hace el club?',
       o: [
         ['Nada, porque los resultados son buenos.', 0, 'Si el club no actúa, la hoja pierde todo valor, y además el trato humillante está prohibido (lección L10.3).'],
-        ['Hablar con él con la hoja en la mano y acordar cómo corregir sin gritos, con seguimiento.', 1, 'Correcto: la hoja sirve para dar retroalimentación concreta. Si hay maltrato, aplica la ruta de L4.2.'],
+        ['Hablar con él con la hoja en la mano y acordar cómo corregir sin gritos, con seguimiento.', 1, 'Correcto: la hoja sirve para dar retroalimentación concreta. Si hay maltrato, aplica lo de la lección L4.2 y la ruta de L4.3.'],
         ['Cambiar el valor para que se ajuste a su estilo.', 0, 'Eso le dice a las familias que los valores solo son un cartel.']
       ]
     }
@@ -87,9 +89,9 @@ export default {
     titulo: 'Que la hoja salga del papel',
     texto: 'Una identidad que solo está en un cartel no forma a nadie.',
     tareas: [
-      'Escribe la hoja con al menos otra persona del club.',
+      'Escribe la hoja con al menos otra persona del club y pregunta a jugadores y familias qué valoran.',
       'Compártela con los entrenadores y pregúntale a cada uno cómo vivirá cada valor en su categoría.',
-      'Entrégala a las familias en la próxima inscripción o reunión.'
+      'Entrégala a las familias en la próxima inscripción o reunión, y agenda su revisión anual.'
     ]
   }
 };
