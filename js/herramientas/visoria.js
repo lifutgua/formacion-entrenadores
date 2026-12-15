@@ -25,10 +25,16 @@ export function texto(d, usuario) {
   if (crit.length < 3) a.push('Elige al menos tres criterios, para que la decisión no dependa solo de la impresión del momento.');
   if (!d.noSeleccionados) a.push('Escribe qué se les dice a los que no quedan. Es la parte que más cuida la imagen del club.');
   if (!d.botiquin) a.push('Anota quién lleva el botiquín ese día (lección I4).');
+  if (d.poliza !== 'si') a.push('No marcaste que la póliza cubre a los participantes. No son afiliados: confírmalo o toma una póliza temporal (lección L5.2).');
+  const cupo = Number(d.cupo) || 0;
+  if (cupo && evaluadores.length && cupo / evaluadores.length > 20) a.push(`Son ${Math.ceil(cupo / evaluadores.length)} niños por evaluador. Como referencia, más de 20 por persona es difícil de ver bien: baja el cupo o suma evaluadores.`);
+  if (/voz alta|redes|public|lista/i.test((d.seleccionados || '') + (d.noSeleccionados || ''))) a.push('Los resultados se avisan en privado a cada familia, no en voz alta, en listas ni en redes.');
+  if (d.noSeleccionados && !/escuela|próxima|proxima|categor|seguir|volver|invit/i.test(d.noSeleccionados)) a.push('Ofrece a los que no quedan un lugar donde seguir jugando: la escuela, una categoría formativa o la próxima visoría.');
   return `CONVOCATORIA
 ${club} invita a ${v(d.quienes, '[edades, niñas y niños]')} a la visoría del ${v(d.fecha, '[fecha]')}, de ${v(d.hora, '[hora]')}, en ${v(d.lugar, '[lugar]')}.
 • ${v(d.costo, 'Sin costo')}.
 • Inscripción previa con ${v(d.inscripcion, '[quién y cómo]')}. El acudiente firma la autorización para participar y para el tratamiento de los datos (lección L6.2), y acompaña al jugador o autoriza por escrito a otro adulto.
+• En la inscripción: contacto de emergencia y, de forma voluntaria, si el niño tiene alguna condición de salud que debamos conocer (lección L5.1).
 • Traer ropa deportiva, agua y gorra. ${d.extra || ''}
 • El club no cobra por probar a nadie y no promete llevar jugadores a clubes profesionales ni al exterior (lecciones A1.1 y L9.3).
 
@@ -36,7 +42,9 @@ PLAN DEL DÍA
 • Recepción y verificación de inscritos: ${v(d.recepcion, '[quién]')}
 • Calentamiento y juegos por edades, y partidos reducidos donde todos juegan
 • Evaluadores: ${evaluadores.length ? evaluadores.join(', ') : '[al menos dos]'}
+• Todos los adultos del día, verificados (lección L4.1)
 • Botiquín y emergencias: ${v(d.botiquin, '[quién]')}
+• Póliza: ${d.poliza === 'si' ? 'cubre a los participantes' : '[confirmar que cubre a los participantes o tomar una temporal]'}
 • Salida: cada jugador se va con su acudiente o el adulto autorizado (lección A2.3)
 
 CRITERIOS (de 1 a 4)
@@ -49,10 +57,11 @@ N.º · Edad · ${crit.length ? crit.map(c => c.split(':')[0]).join(' · ') : '[
 DESPUÉS DE LA VISORÍA
 • Seleccionados: ${v(d.seleccionados, '[cuándo y cómo se avisa a la familia, y cuándo empiezan]')}
 • No seleccionados: ${v(d.noSeleccionados, '[qué se les dice, con respeto y en privado, y qué opciones tienen]')}
-• Las planillas se guardan solo el tiempo necesario y no se publican (lección L6.1).${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
+• Si un seleccionado está afiliado a otro club: carta de libertad, que pide el jugador por medio de su representante legal, sin costo y nunca en medio de un campeonato oficial (lecciones L3.2 y L3.3). Se habla con el otro club.
+• Las planillas no se publican. Las de los seleccionados pasan a su carpeta; las demás se destruyen al terminar, salvo que la familia autorice guardarlas (lección L6.1).${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
-export const listo = d => Boolean(d && d.fecha && d.lugar && d.quienes && d.inscripcion && d.noSeleccionados && d.botiquin
+export const listo = d => Boolean(d && d.poliza === 'si' && d.fecha && d.lugar && d.quienes && d.inscripcion && d.noSeleccionados && d.botiquin
   && String(d.evaluadores || '').split(/[,\n]/).filter(x => x.trim()).length >= 2 && CRITERIOS.filter(c => d[c.id] === 'si').length >= 3);
 
 export function montar(el, ctx) {
@@ -70,6 +79,8 @@ export function montar(el, ctx) {
         ${campo('lugar', 'Lugar', d.lugar, { max: 80 })}
         ${campo('costo', 'Costo', d.costo, { max: 60 })}
       </div>
+      ${campo('cupo', 'Cupo máximo de inscritos', d.cupo, { tipo: 'number', max: 3 })}
+      <label class="confirma"><input type="checkbox" id="poliza" ${d.poliza === 'si' ? 'checked' : ''}><span>La póliza cubre a los participantes de la visoría (o hay una temporal).</span></label>
       ${campo('inscripcion', 'Inscripción previa (con quién y cómo)', d.inscripcion, { max: 160, placeholder: 'Ej.: con la secretaria del club, en persona o al número del club' })}
       ${campo('extra', 'Otra indicación (opcional)', d.extra, { max: 160 })}
       <div class="pair">
@@ -87,7 +98,7 @@ export function montar(el, ctx) {
   const pintar = () => { el.querySelector('#hSalida').textContent = texto(d, ctx.usuario); };
   const cambio = () => {
     Object.assign(d, leerCampos(form));
-    CRITERIOS.forEach(c => { d[c.id] = form.querySelector('#' + c.id).checked ? 'si' : ''; });
+    CRITERIOS.map(c => c.id).concat('poliza').forEach(id => { d[id] = form.querySelector('#' + id).checked ? 'si' : ''; });
     pintar();
     ctx.guardar(Object.assign({}, d));
   };

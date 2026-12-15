@@ -18,11 +18,14 @@ export const DIFUSION = [
 export function texto(d, usuario) {
   d = d || {};
   const ninos = num(d.cupo), adultos = num(d.adultos);
+  const porAdulto = d.pequenos === 'si' ? 8 : 12;
+  const necesarios = Math.max(2, Math.ceil(ninos / porAdulto));
   const difusion = DIFUSION.filter(x => d[x.id] === 'si').map(x => '• ' + x.t);
   const a = [];
-  if (ninos && adultos && ninos / adultos > 12) a.push(`Son ${Math.ceil(ninos / adultos)} niños por adulto. En iniciación, como referencia, un adulto no debería tener más de 10 a 12 niños: busca otro adulto verificado o baja el cupo.`);
+  if (ninos && adultos && adultos < necesarios) a.push(`Para ${ninos} niños hacen falta al menos ${necesarios} adultos verificados (como referencia, uno por cada ${porAdulto} niños${d.pequenos === 'si' ? ', porque hay niños de 5 o 6 años' : ''}). Hoy hay ${adultos}: busca más adultos o baja el cupo.`);
   if (adultos === 1) a.push('Con un solo adulto, nadie puede atender una lesión sin dejar al grupo solo, y se rompe la regla de no quedar a solas con un niño (lección L4.1). Busca un segundo adulto.');
-  if (/campeon|ganar|torneo|competir|resultado/i.test((d.objetivo || '') + (d.metodo || ''))) a.push('El plan habla de ganar o competir. En iniciación, el objetivo es que los niños disfruten, aprendan a moverse y quieran volver.');
+  if (/campeon|ganar|torneo|competir|resultado|tabla|posicion/i.test((d.objetivo || '') + (d.metodo || ''))) a.push('El plan habla de torneos, tablas o ganar. En iniciación, el objetivo es que los niños disfruten, aprendan a moverse y quieran volver: mejor festivales donde todos juegan.');
+  if (!d.vinculo) a.push('Decide si los niños se afilian al club o participan en un programa, y confirma que la póliza los cubre.');
   if (!d.inclusion) a.push('Falta cómo entra un niño cuya familia no puede pagar (lección A1.1).');
   if (!difusion.length) a.push('Elige al menos una forma de dar a conocer la escuela.');
   return `PLAN DE LA ESCUELA DE INICIACIÓN · ${v(d.club || (usuario && usuario.club))}
@@ -34,7 +37,8 @@ QUIÉNES Y CUÁNDO
 • Edades: ${v(d.edades, '[ej.: 5 a 8 años, niñas y niños juntos]')}
 • Días y horario: ${v(d.horario, '[ej.: sábados de 8 a 9:30 a. m.]')}
 • Lugar: ${v(d.lugar, '[cancha]')}
-• Cupo: ${ninos || '[número]'} niños con ${adultos || '[número]'} adultos verificados (lección L4.1)
+• Cupo: ${ninos || '[número]'} niños con ${adultos || '[número]'} adultos verificados (lección L4.1)${ninos ? ` · referencia: al menos ${necesarios}` : ''}
+• Los niños: ${v(d.vinculo, '[se afilian al club (lección L3.2) o participan en un programa del club]')}
 
 CÓMO SE TRABAJA
 ${v(d.metodo, '[Juegos con balón, partidos reducidos, todos juegan el mismo tiempo, sin tablas de posiciones]')}
@@ -50,13 +54,15 @@ CÓMO LA DAMOS A CONOCER
 ${difusion.length ? difusion.join('\n') : '[Elige]'}
 
 ANTES DE EMPEZAR
-• Inscripción con los datos y autorizaciones de cada familia (lecciones L3.2, L6.2 y A3.1).
-• Póliza que cubra a los niños de la escuela (lección L5.2) y botiquín (lección I4).
+• Inscripción con los datos necesarios y las autorizaciones de cada familia (lecciones L6.1, L6.2 y A3.1); la ficha de salud es voluntaria (lección L5.1).
+• Si se afilian: los requisitos de la lección L3.2 y el aviso al municipio en cinco días.
+• Póliza que cubra expresamente a los niños de la escuela (lección L5.2) y botiquín (lección I4).
 • Lista de quién recoge a cada niño (lección A2.3).
 Responsable: ${v(d.responsable, '[quién coordina la escuela]')}${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
-export const listo = d => Boolean(d && d.objetivo && d.edades && d.horario && num(d.cupo) && num(d.adultos) >= 2 && d.metodo && d.inclusion && d.paso && d.responsable);
+export const listo = d => Boolean(d && d.objetivo && d.edades && d.horario && num(d.cupo) && d.vinculo && d.metodo && d.inclusion && d.paso && d.responsable
+  && num(d.adultos) >= Math.max(2, Math.ceil(num(d.cupo) / (d.pequenos === 'si' ? 8 : 12))));
 
 export function montar(el, ctx) {
   const d = Object.assign({ club: ctx.usuario.club || '' }, ctx.datos);
@@ -76,7 +82,11 @@ export function montar(el, ctx) {
         ${campo('lugar', 'Lugar', d.lugar, { max: 80 })}
         ${campo('cupo', 'Cupo de niños', d.cupo, { tipo: 'number', max: 3 })}
       </div>
-      ${campo('adultos', 'Adultos verificados en cada sesión', d.adultos, { tipo: 'number', max: 2 })}
+      <div class="pair">
+        ${campo('adultos', 'Adultos verificados en cada sesión', d.adultos, { tipo: 'number', max: 2 })}
+        ${campo('vinculo', 'Los niños se afilian o participan en un programa', d.vinculo, { max: 120 })}
+      </div>
+      <label class="confirma"><input type="checkbox" id="pequenos" ${d.pequenos === 'si' ? 'checked' : ''}><span>Hay niños de 5 o 6 años.</span></label>
       ${campo('metodo', 'Cómo se trabaja', d.metodo, { area: true, max: 400 })}
       <div class="pair">
         ${campo('costo', 'Costo', d.costo, { max: 120 })}
@@ -91,7 +101,7 @@ export function montar(el, ctx) {
   const pintar = () => { el.querySelector('#hSalida').textContent = texto(d, ctx.usuario); };
   const cambio = () => {
     Object.assign(d, leerCampos(form));
-    DIFUSION.forEach(x => { d[x.id] = form.querySelector('#' + x.id).checked ? 'si' : ''; });
+    DIFUSION.map(x => x.id).concat('pequenos').forEach(id => { d[id] = form.querySelector('#' + id).checked ? 'si' : ''; });
     pintar();
     ctx.guardar(Object.assign({}, d));
   };
