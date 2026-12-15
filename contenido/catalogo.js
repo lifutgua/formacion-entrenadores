@@ -88,7 +88,9 @@ export const BLOQUES = [
       { id: 'A6.3', cap: 6, titulo: 'Abrir o fortalecer la rama femenina', minutos: 13, producto: 'Plan para la rama femenina' },
       { id: 'A7.1', cap: 7, titulo: 'Por qué se van los jugadores', minutos: 13, producto: 'Diagnóstico de permanencia' },
       { id: 'A7.2', cap: 7, titulo: 'Informe de progreso y reunión de padres', minutos: 13, producto: 'Formato de informe para las familias' },
-      { id: 'A7.3', cap: 7, titulo: 'El padre conflictivo: guion', minutos: 13, producto: 'Guion de conversación' }
+      { id: 'A7.3', cap: 7, titulo: 'El padre conflictivo: guion', minutos: 13, producto: 'Guion de conversación' },
+      { id: 'A8.1', cap: 8, titulo: 'Redes sociales desde el celular', minutos: 12, producto: 'Manual de redes del club' },
+      { id: 'A8.2', cap: 8, titulo: 'Plan de contenido mensual', minutos: 13, producto: 'Plan de contenido del mes' }
     ]
   },
   {
