@@ -76,7 +76,7 @@ Fechas: ${fechas.length ? fechas.join(' · ') : '[elige el mes y los días de en
 
 ${Array.from({ length: filas }, (_, i) => `${String(i + 1).padStart(2, '0')}. ${linea}  ${cajas}`).join('\n')}
 
-Marca ✓ asistió · E excusa · F faltó. Si un jugador falta tres veces seguidas sin aviso, llama a la familia: puede ser el primer paso para dejar el club (capítulo A7).`;
+Marca ✓ asistió · E excusa · F faltó. Si un jugador falta dos veces seguidas sin aviso, llama a la familia: puede ser el primer paso para dejar el club (capítulo A7).`;
 }
 
 function recibo(club, d) {

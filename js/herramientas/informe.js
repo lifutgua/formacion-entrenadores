@@ -27,6 +27,7 @@ export function texto(d, usuario) {
   if (/sub-?(7|8|9|10)\b|años? (5|6|7|8|9)/i.test(d.categoria || '') && !pequenos) a.push('Para los más pequeños, mejor una escala en palabras que con números: los números invitan a comparar.');
   if (/ranking|mejor del|peor|puesto|compar/i.test((d.temas || '') + (d.nota || ''))) a.push('Nada de rankings ni comparaciones entre jugadores, ni en el informe ni en la reunión.');
   if (!d.fechaReunion) a.push('Pon la fecha de la reunión de padres.');
+  if (d.wayuu === 'si' && !d.apoyo) a.push('Escribe quién ayuda a explicar los temas en wayuunaiki.');
   return `INFORME DE PROGRESO · ${v(d.club || (usuario && usuario.club))}
 Categoría: ${v(d.categoria, '[categoría]')} · Periodo: ${v(d.periodo, '[periodo]')}
 Jugador o jugadora: ____________________  Entrenador: ${v(d.entrenador, '[nombre]')}
@@ -55,17 +56,19 @@ Duración: no más de una hora.
 1. Bienvenida y para qué es la reunión (5 min).
 2. Cómo va el grupo: lo que se ha trabajado y lo que viene, sin hablar de ningún jugador en particular (15 min).
 3. Calendario: partidos, viajes, vacaciones (lección A2.1) (10 min).
-${temas.length ? temas.map((t, i) => `${4 + i}. ${t}`).join('\n') : '4. [Tema del club: cuotas, uniformes, un evento]'}
+${temas.length ? temas.map((t, i) => `${4 + i}. ${t}`).join('\n') : '4. [Temas del club. Al inicio de temporada: identidad (A1.1), pagos (A4.2), salida y comunicación (A2.3, L4.1), protección (L4.3), autorización de datos e imagen (L6.2)]'}
 ${4 + Math.max(temas.length, 1)}. Preguntas generales. Los casos de cada jugador se hablan aparte, con cita (lección A7.3).
 ${5 + Math.max(temas.length, 1)}. Acuerdos y fecha de la próxima reunión.
 
-Se lleva lista de asistencia y un acta corta con los acuerdos (lección A3.1). Los informes se entregan uno por uno, al final o en cita, nunca en voz alta.${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
+Se lleva lista de asistencia (se guarda en la carpeta del club, no se publica) y un acta corta con los acuerdos (lección A3.1).
+A quien no pudo ir: resumen corto ${d.audio === 'si' ? 'en audio y por escrito' : 'por escrito'} por el grupo de familias.${d.wayuu === 'si' ? '\nApoyo en wayuunaiki: ' + v(d.apoyo, '[quién ayuda a explicar]') + '.' : ''} Los informes se entregan uno por uno, al final o en cita, nunca en voz alta; si una familia no lee con facilidad, se explican en persona o con nota de voz.${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
 export const listo = d => Boolean(d && d.categoria && d.periodo && d.entrenador && d.fechaReunion && ASPECTOS.filter(x => d[x.id] === 'si').length >= 3);
 
 export function montar(el, ctx) {
   const d = Object.assign({ club: ctx.usuario.club || '', escala: 'numeros' }, ctx.datos);
+  d._cat = d.categoria;
   const caja = x => `<label class="confirma"><input type="checkbox" id="${x.id}" ${d[x.id] === 'si' ? 'checked' : ''}><span>${esc(x.t)}</span></label>`;
   el.innerHTML = `<div class="herr">
     <form class="form" autocomplete="off" onsubmit="return false">
@@ -89,6 +92,9 @@ export function montar(el, ctx) {
       </div>
       ${campo('lugarReunion', 'Lugar', d.lugarReunion, { max: 80 })}
       ${campo('temas', 'Temas del club para la reunión (uno por línea)', d.temas, { area: true, max: 400 })}
+      <label class="confirma"><input type="checkbox" id="audio" ${d.audio === 'si' ? 'checked' : ''}><span>Enviar también un resumen en audio a quien no pudo ir.</span></label>
+      <label class="confirma"><input type="checkbox" id="wayuu" ${d.wayuu === 'si' ? 'checked' : ''}><span>Varias familias hablan wayuunaiki.</span></label>
+      ${campo('apoyo', 'Quién ayuda a explicar en wayuunaiki', d.apoyo, { max: 80 })}
     </form>
     ${salida()}
   </div>`;
@@ -96,7 +102,8 @@ export function montar(el, ctx) {
   const pintar = () => { el.querySelector('#hSalida').textContent = texto(d, ctx.usuario); };
   const cambio = () => {
     Object.assign(d, leerCampos(form));
-    ASPECTOS.forEach(x => { d[x.id] = form.querySelector('#' + x.id).checked ? 'si' : ''; });
+    ASPECTOS.map(x => x.id).concat('audio', 'wayuu').forEach(id => { d[id] = form.querySelector('#' + id).checked ? 'si' : ''; });
+    if (d._cat !== d.categoria) { d._cat = d.categoria; const m = String(d.categoria || '').match(/sub-?(\d+)/i); if (m) { const r = form.querySelector(`input[name="escala"][value="${Number(m[1]) < 11 ? 'palabras' : 'numeros'}"]`); if (r) r.checked = true; } }
     d.escala = form.querySelector('input[name="escala"]:checked').value;
     pintar();
     ctx.guardar(Object.assign({}, d));

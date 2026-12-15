@@ -27,27 +27,29 @@ export default {
           <div><h4>Se pueden conversar</h4><p>Horarios que chocan con el colegio, distancia o transporte, presión de las tareas y los exámenes.</p></div>
           <div><h4>No dependen del club</h4><p>Una mudanza, un cambio de interés que es normal con la edad. Ahí lo importante es despedirse bien.</p></div>
         </div>
-        <p class="tip">En la adolescencia, sobre todo de los 13 a los 15 años, muchos jugadores dejan el deporte. Que el jugador sienta que aprende, que juega y que tiene amigos en el equipo pesa más que ganar.</p>`
+        <p class="tip">En la adolescencia, sobre todo de los 13 a los 15 años, muchos jugadores dejan el deporte. Que el jugador sienta que aprende, que juega y que tiene amigos en el equipo pesa más que ganar. Las niñas dejan el deporte en mayor proporción que los niños: lo que las hace quedarse se ve en la lección A6.3.</p>`
     },
     {
       titulo: 'Medir y preguntar',
       html: `<ol class="ladder">
-          <li><div><h4>Cuenta</h4><p>Cuántos jugadores tenía cada categoría al inicio y cuántos siguen. Con la lista de asistencia (lección A3.1) basta. Si una categoría pierde muchos más que las otras, el problema está ahí.</p></div></li>
-          <li><div><h4>Pregunta</h4><p>Llama a las familias que se fueron. No para convencerlas, sino para aprender: “¿qué fue lo que más pesó?”. Que llame alguien distinto al entrenador, para que puedan hablar con libertad.</p></div></li>
+          <li><div><h4>Cuenta</h4><p>Cuántos jugadores tenía cada categoría al inicio y cuántos siguen. Con la lista de asistencia (lección A3.1) basta. Los que pasaron a otra categoría del club no son salidas, y las mudanzas se cuentan aparte, porque no dependen del club. Si una categoría pierde muchos más que las otras, el problema está ahí.</p></div></li>
+          <li><div><h4>Pregunta</h4><p>Llama a las familias que se fueron poco después de la salida, antes de suprimir sus datos de contacto (lección L6.1). Pregunta si tienen unos minutos y, si no quieren hablar, agradece y no insistas. No es para convencerlas, sino para aprender: “¿qué fue lo que más pesó?”. Que llame alguien distinto al entrenador, para que puedan hablar con libertad.</p></div></li>
           <li><div><h4>Cuenta los motivos, no los nombres</h4><p>Para el diagnóstico solo importa cuántos se fueron por cada motivo. Los comentarios de una familia sobre un entrenador se tratan con reserva.</p></div></li>
-          <li><div><h4>Actúa sobre lo que depende del club</h4><p>Empieza por el motivo más frecuente que el club puede cambiar.</p></div></li>
-        </ol>`
+          <li><div><h4>Actúa sobre lo que depende del club</h4><p>Empieza por el motivo más frecuente que el club puede cambiar. Por ejemplo, si son los pocos minutos, el club puede escribir un criterio de minutos para las categorías formativas: cuánto juega como mínimo cada jugador convocado, según su edad, y qué se tiene en cuenta (asistencia, actitud). Se explica a las familias al inicio de la temporada. El método para repartir los minutos se ve en el bloque Deportivo.</p></div></li>
+        </ol>
+        <p>Cuando un jugador se va, actualiza el listado de afiliados del club (lección L3.2) y suprime los datos que ya no se necesitan (lección L6.1).</p>
+        <p class="tip">No esperes a que se vayan para preguntar: una vez al año, una encuesta corta y anónima a las familias (tres o cuatro preguntas: qué les gusta, qué cambiarían, si recomendarían el club) muestra los problemas a tiempo.</p>`
     },
     {
       titulo: 'Las señales antes de que se vaya',
       html: `<ul>
-          <li>Dos o más faltas seguidas sin aviso.</li>
+          <li>Dos faltas seguidas sin aviso (lección A3.1).</li>
           <li>Llega tarde, no quiere jugar, se aísla del grupo.</li>
           <li>La familia deja de responder o se atrasa en la cuota sin decir nada (lección A4.2).</li>
           <li>Frases como “ya no me gusta” o “el profe no me tiene en cuenta”.</li>
         </ul>
         <p>Ante una señal, el entrenador habla con el jugador y alguien del club llama a la familia esa misma semana. Muchas salidas se evitan con una conversación a tiempo.</p>
-        <p class="tip">Si el jugador cuenta que lo tratan mal un adulto o sus compañeros, ya no es solo un tema de permanencia: aplica el reglamento del club (lección L10.3) y, si hay maltrato, la ruta de protección (lección I3).</p>`
+        <p class="tip">Si el jugador cuenta que lo tratan mal un adulto o sus compañeros, ya no es solo un tema de permanencia: aplica el reglamento del club (lección L10.3) y, si hay maltrato, la ruta de protección (lecciones I3 y L4.3).</p>`
     }
   ],
 
@@ -62,14 +64,14 @@ export default {
       q: 'En el caso de la lección, la junta pensaba bajar la cuota para que no se fueran más jugadores. ¿Qué le faltaba antes de decidir?',
       o: [
         ['Nada: la cuota siempre es el motivo principal.', 0, 'En el caso, ninguna de las familias que respondieron mencionó la plata. Bajar la cuota no habría resuelto nada.'],
-        ['Preguntar a las familias que se fueron y contar los motivos.', 1, 'Correcto: sin preguntar, el club actúa sobre lo que cree, no sobre lo que pasa.'],
+        ['Preguntar a las familias que se fueron y contar los motivos.', 1, 'Correcto: sin preguntar, el club actúa sobre lo que cree, no sobre lo que pasa. Aquí, la acción era un criterio de minutos escrito y explicado a las familias.'],
         ['Comparar con otros clubes del municipio.', 0, 'Puede servir, pero no reemplaza preguntarle a sus propias familias.']
       ]
     },
     {
-      q: 'Un jugador de la sub-15 faltó a los últimos tres entrenamientos sin avisar. ¿Qué haces?',
+      q: 'Un jugador de la sub-15 faltó a los dos últimos entrenamientos sin avisar. ¿Qué haces?',
       o: [
-        ['Esperar: si quiere volver, vuelve.', 0, 'Tres faltas seguidas son una señal clara. Esperar suele ser perderlo.'],
+        ['Esperar a la tercera falta para estar seguro.', 0, 'Dos faltas seguidas sin aviso ya son la señal. Si el equipo entrena dos veces por semana, a la tercera lleva casi dos semanas sin venir.'],
         ['Escribirle en el grupo del equipo para que todos vean que se le extraña.', 0, 'Exponerlo frente al grupo puede empeorar las cosas, y la comunicación del club es con la familia.'],
         ['Llamar a la familia esa semana para saber qué pasa, y hablar con el jugador cuando vuelva.', 1, 'Así es: una conversación a tiempo evita muchas salidas.']
       ]
