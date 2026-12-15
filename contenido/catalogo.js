@@ -73,7 +73,9 @@ export const BLOQUES = [
       { id: 'A1.2', cap: 1, titulo: 'Quién hace qué: roles en un club pequeño', minutos: 13, producto: 'Mapa de quién hace qué' },
       { id: 'A2.1', cap: 2, titulo: 'Planea tu temporada en un calendario', minutos: 13, producto: 'Calendario de la temporada' },
       { id: 'A2.2', cap: 2, titulo: 'Cómo conseguir y negociar canchas', minutos: 13, producto: 'Carta de solicitud de cancha' },
-      { id: 'A2.3', cap: 2, titulo: 'Logística de un día de partido sin caos', minutos: 13, producto: 'Lista del día de partido' }
+      { id: 'A2.3', cap: 2, titulo: 'Logística de un día de partido sin caos', minutos: 13, producto: 'Lista del día de partido' },
+      { id: 'A3.1', cap: 3, titulo: 'Los 5 formatos que todo club necesita', minutos: 13, producto: 'Kit de formatos del club' },
+      { id: 'A3.2', cap: 3, titulo: 'Organiza tu club desde el celular', minutos: 13, producto: 'Plan digital del club' }
     ]
   },
   {
