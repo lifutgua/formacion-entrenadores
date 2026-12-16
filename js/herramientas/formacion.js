@@ -1,5 +1,5 @@
 /**
- * Herramienta L9.1: calculadora de la indemnización por formación nacional (Estatuto del Jugador FCF,
+ * Herramienta L5.3: calculadora de la indemnización por formación nacional (Estatuto del Jugador FCF,
  * arts. 34 y 35, modificados por la Resolución 3600 de 2017). Cuenta solo las temporadas en que el jugador
  * estuvo inscrito con el club en una competición oficial y estima el valor en salarios mínimos.
  */
@@ -36,7 +36,7 @@ export function texto(d, usuario) {
   }).join('\n');
   return `CÁLCULO DE LA INDEMNIZACIÓN POR FORMACIÓN (estimado)
 Club formador: ${v(d.club || (usuario && usuario.club))}
-Jugador: ${v(d.jugador)}
+Jugador (código): ${v(d.jugador)}
 Año de nacimiento: ${v(d.nacimiento)}
 
 TEMPORADAS INSCRITO CON EL CLUB EN UNA COMPETICIÓN OFICIAL
@@ -46,7 +46,7 @@ CÁLCULO
 • De 12 a 15 años: ${r.menores} temporada(s) × 6 salarios mínimos = ${r.menores * 6}
 • De 16 a 21 años: ${r.mayores} temporada(s) × 12 salarios mínimos = ${r.mayores * 12}${d.seleccion === 'si' ? '\n• Jugó con una selección Colombia en competición oficial de la CONMEBOL o la FIFA: el valor se duplica.' : ''}
 • Total: ${r.salarios} salarios mínimos × ${pesos(r.smmlv)} = ${pesos(r.pesos)}
-(Se usa el salario mínimo del momento en que firme y se inscriba como profesional; aquí, ${pesos(r.smmlv)}.)${d.reconocimiento === 'si' ? '' : '\n\nOJO: no marcaste que el club tuvo reconocimiento deportivo vigente en todas esas temporadas. Las temporadas sin reconocimiento vigente pueden no contar (art. 34, num. 1.3): quítalas del cálculo o verifica con la liga.'}${d.pruebas === 'si' ? '' : '\nOJO: no marcaste que tienes las constancias de inscripción de cada temporada. Sin ellas, la temporada no se puede probar (lección L9.2).'}
+(Se usa el salario mínimo del momento en que firme y se inscriba como profesional; aquí, ${pesos(r.smmlv)}.)${d.reconocimiento === 'si' ? '' : '\n\nOJO: no marcaste que el club tuvo reconocimiento deportivo vigente en todas esas temporadas. Las temporadas sin reconocimiento vigente pueden no contar (art. 34, num. 1.3): quítalas del cálculo o verifica con la liga.'}${d.pruebas === 'si' ? '' : '\nOJO: no marcaste que tienes las constancias de inscripción de cada temporada. Sin ellas, la temporada no se puede probar (lección L5.3).'}
 
 CUÁNDO SE COBRA
 • Solo si el jugador firma su primer contrato como profesional y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador FCF, versión con modificaciones hasta 2021, art. 34).
@@ -56,7 +56,7 @@ CUÁNDO SE COBRA
 
 REQUISITOS DEL CLUB
 • Afiliado a la liga, inscrito en el Sistema Comet y con reconocimiento deportivo vigente durante esas temporadas y al reclamar (art. 34, num. 1.3).
-• Las temporadas sin inscripción en una competición oficial no cuentan (art. 34, num. 1.4). Guarda las pruebas (lección L9.2).
+• Las temporadas sin inscripción en una competición oficial no cuentan (art. 34, num. 1.4). Guarda las pruebas (lección L5.3).
 • No aplica al fútbol femenino ni al fútbol sala (art. 34, parágrafo). Si el primer contrato es en otro país, aplican las reglas de la FIFA.
 
 Este cálculo es una estimación para planear; no reemplaza la asesoría de un abogado deportivo.`;
@@ -71,7 +71,7 @@ export function montar(el, ctx) {
     <form class="form" autocomplete="off" onsubmit="return false">
       <div class="pair">
         ${campo('club', 'Club', d.club, { max: 80 })}
-        ${campo('jugador', 'Jugador', d.jugador, { max: 80, placeholder: 'Nombre o iniciales' })}
+        ${campo('jugador', 'Código del jugador (dorsal o iniciales, no el nombre)', d.jugador, { max: 20, placeholder: 'Ej.: Dorsal 9' })}
       </div>
       <div class="pair">
         ${campo('nacimiento', 'Año de nacimiento', d.nacimiento, { tipo: 'number', max: 4, placeholder: 'Ej.: 2011' })}

@@ -1,129 +1,130 @@
-/** Bloque Legal · L5. Salud y seguros · Lección 3: Después de una lesión: informe, reclamación y regreso. */
+/** Bloque Legal · L5. Derechos deportivos · Lección 3: Derechos de formación y expediente de cada jugador. */
 export default {
   id: 'L5.3',
-  lead: 'Cuando la ambulancia se va, el trabajo del club no termina. Hay que dejar registro, acompañar a la familia, reclamar lo que cubre la póliza y decidir cuándo vuelve el jugador. Al final te llevas el protocolo de tu club para después de una lesión, con un formato de informe listo para imprimir.',
-  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 1 },
+  lead: 'Cuando un jugador que se formó en tu club firma su primer contrato profesional, el club que lo contrata le debe al club formador una indemnización por formación. Pero solo si el club cumplió unas condiciones durante años. Aquí ves qué son los derechos de formación, cuánto valen, cuándo se cobran y qué papeles hay que guardar cada temporada para poder cobrarlos. Al final te llevas el cálculo para un jugador de tu club.',
+  momentos: { situacion: 1, clave: 9, herramienta: 3, comprueba: 2 },
 
   situacion: {
-    titulo: 'Tres semanas después',
+    titulo: 'El contrato de Deiner',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'En un partido en San Juan del Cesar, Kevin, de 15 años, se torció el tobillo y lo llevaron a urgencias. Tres semanas después, su mamá llamó al club: quería saber cómo reclamar la póliza para que le devolvieran lo que pagó en la ortesis y los taxis.',
-      'Nadie había anotado la hora ni cómo pasó la lesión, el papel de la póliza estaba en la casa de un directivo y la aseguradora decía que la reclamación se debía avisar antes. Mientras tanto, Kevin volvió a entrenar porque “ya no le dolía”, sin que nadie le pidiera la autorización del médico.'
+      'Deiner entrenó en un club de Uribia desde los 12 hasta los 16 años. A los 17 firmó su primer contrato profesional con un club de la DIMAYOR.',
+      'El presidente del club de Uribia revisó sus papeles: solo lo había inscrito en el torneo oficial de la liga en las temporadas de sus 13, 14 y 16 años. Las otras temporadas Deiner jugó amistosos y festivales. “Nos deben cinco años de formación”, dijo.'
     ],
     pregunta: {
-      titulo: '¿Qué faltó?',
-      texto: 'Piensa en lo que el club debió hacer el mismo día de la lesión y en lo que debió pedir antes de que Kevin volviera a entrenar.'
+      titulo: '¿Cuántas temporadas puede cobrar el club?',
+      texto: 'Piensa en qué temporadas cuentan para la indemnización por formación.'
     }
   },
 
-  tituloClave: 'Registrar, reclamar y volver con seguridad',
+  tituloClave: 'La formación se cobra con pruebas',
   ideas: [
     {
-      titulo: 'El informe de lesión, el mismo día',
-      html: `<p>Un informe escrito protege al jugador, porque ayuda al médico y a la reclamación, y protege al club, porque muestra que actuó con diligencia (lección L5.2).</p>
-        <ol class="ladder">
-          <li><div><h4>Qué anotar</h4><p>Fecha, hora y lugar; qué estaba haciendo el jugador; cómo pasó; qué primeros auxilios se dieron; a dónde lo llevaron y a qué hora se avisó a la familia; testigos.</p></div></li>
-          <li><div><h4>Qué no anotar</h4><p>Diagnósticos que no te ha dado un médico ni opiniones sobre culpables. Escribe hechos.</p></div></li>
-          <li><div><h4>Quién lo guarda</h4><p>Es información de salud de un menor: un dato sensible (Ley 1581 de 2012, art. 5). Lo guarda el responsable del club con reserva, y se le entrega copia a la familia.</p></div></li>
-          <li><div><h4>Cuánto se guarda</h4><p>El informe <b>no se destruye</b> cuando el jugador se va: es la prueba de cómo actuó el club. Una reclamación civil puede presentarse hasta diez años después (Código Civil, art. 2536), y la prescripción se suspende a favor de los incapaces (art. 2530). Guárdalo por lo menos varios años después de que el jugador cumpla la mayoría de edad.</p></div></li>
-        </ol>
-        <p class="tip">La herramienta de esta lección te deja un formato de informe de lesión para imprimir y llevar en el botiquín.</p>`
-    },
-    {
-      titulo: 'Reclamar a tiempo',
-      html: `<div class="cards">
-          <div><h4>La póliza de accidentes</h4><p>Cada póliza fija cómo y en qué plazo se avisa un accidente. Ten una copia de la póliza y el teléfono de la aseguradora en el botiquín, no en la casa de un directivo.</p></div>
-          <div><h4>Los documentos</h4><p>Normalmente piden el informe del club, la historia clínica o epicrisis, las facturas originales y el documento del jugador. Pide a la familia que guarde todas las facturas.</p></div>
-          <div><h4>Accidentes de tránsito</h4><p>Si el jugador se lesionó en un vehículo, la atención se cobra primero al SOAT de ese vehículo (Decreto 663 de 1993, art. 192). Anota la placa.</p></div>
-        </div>
-        <p class="tip">Si el club no tiene póliza y el torneo la exigía, el club asume los gastos médicos (lección L5.2). Hablar con la familia desde el principio evita que el problema crezca.</p>`
-    },
-    {
-      titulo: 'El regreso al entrenamiento',
+      titulo: 'Qué es y cuándo se causa',
       html: `<ul>
-          <li>Que ya no le duela no significa que esté recuperado. Después de una lesión que necesitó atención médica, el jugador vuelve con la <b>autorización escrita del médico</b>.</li>
-          <li>Ante un golpe en la cabeza con síntomas, el jugador no vuelve ese día y no regresa sin valoración médica (lección I4).</li>
-          <li>El regreso es gradual: primero trabajo suave y sin contacto, y luego el resto. Si el dolor vuelve, se para.</li>
-          <li>Presionar a un jugador para que juegue lesionado es una de las prácticas que hay que cambiar (lección L4.2).</li>
-        </ul>`
+          <li>La indemnización por formación se causa cuando un jugador <b>firma su primer contrato como profesional</b> y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador de la Federación Colombiana de Fútbol (versión con las modificaciones hasta la Resolución 4251 de 2021), art. 34). Si el jugador tiene entre 15 y 17 años, su contrato necesita además la autorización del inspector de trabajo y tiene límites de jornada (Ley 1098 de 2006, arts. 113 y 114; lección L5.4).</li>
+          <li>La paga el club que lo contrata a los clubes que lo formaron. Se cuentan las temporadas desde la de sus 12 años hasta la de sus 21.</li>
+          <li>Solo cobran los clubes afiliados a una liga, inscritos en el Sistema Comet y con <b>reconocimiento deportivo vigente</b> durante esas temporadas y al momento de reclamar (art. 34, num. 1.3).</li>
+          <li><b>No se cuentan las temporadas en que el jugador no estuvo inscrito en una competición oficial</b> (art. 34, num. 1.4). Los amistosos y los festivales no cuentan.</li>
+        </ul>
+        <p class="tip">Según el Estatuto, la indemnización nacional no aplica al fútbol femenino ni al fútbol sala (art. 34, parágrafo). Aun así, conviene documentar la formación de todas las jugadoras y jugadores: las reglas pueden cambiar.</p>`
+    },
+    {
+      titulo: 'Cuánto vale',
+      html: `<div class="cards">
+          <div><h4>De 12 a 15 años</h4><p>6 salarios mínimos por cada temporada de formación.</p></div>
+          <div><h4>De 16 a 21 años</h4><p>12 salarios mínimos por cada temporada.</p></div>
+          <div><h4>Selección Colombia</h4><p>Si el jugador jugó con una selección Colombia en una competición oficial de la CONMEBOL o la FIFA, el valor se duplica.</p></div>
+        </div>
+        <p>Se usa el salario mínimo del momento en que el jugador firma y se inscribe como profesional. Se paga dentro de los 30 días siguientes y <b>solo en una cuenta a nombre del club formador</b>, nunca a una persona (art. 35). Los clubes pueden pactar otra cosa por escrito, pero el acuerdo debe registrarse ante la Federación (art. 34, num. 2). Hay dos años para reclamar (art. 36).</p>
+        <p class="tip">Ejemplo: cuatro temporadas inscrito entre los 12 y los 15 años y dos entre los 16 y los 17 suman 4 × 6 + 2 × 12 = 48 salarios mínimos. Con el mínimo de 2026 ($1.750.905), son unos $84 millones.</p>
+        <p>Aparte, cuando un aficionado se inscribe como profesional, el club profesional paga derechos de inscripción a la liga (1,5 salarios mínimos) y a Difútbol (uno), salvo que el jugador venga de sus propias divisiones menores (Estatuto del Jugador, anexo A, parágrafos I y II). Ese pago es para la liga y Difútbol, no para el club formador.</p>`
+    },
+    {
+      titulo: 'Lo que hay que poder probar',
+      html: `<ol class="ladder">
+          <li><div><h4>Que el club existía y estaba al día</h4><p>Afiliación a la liga, inscripción en el Sistema Comet y reconocimiento deportivo vigente en cada temporada y al reclamar (Estatuto del Jugador, art. 34, num. 1.3).</p></div></li>
+          <li><div><h4>Que el jugador estaba inscrito</h4><p>La inscripción del jugador con el club en una competición oficial, temporada por temporada (art. 34, num. 1.4). Las fotos, las listas de asistencia y los testimonios no la reemplazan.</p></div></li>
+          <li><div><h4>Que el club puede recibir el pago</h4><p>Una cuenta bancaria a nombre del club (art. 35). Para eso el club necesita personería jurídica y NIT: el reconocimiento deportivo solo no basta para abrir una cuenta a su nombre (lección L2.3).</p></div></li>
+        </ol>
+        <p class="tip">La Cámara Nacional de Resolución de Disputas de la Federación ha negado indemnizaciones a clubes aficionados por no probar la inscripción en una competición oficial (por ejemplo, el laudo CNRD 012 de 2021, del 13 de agosto de 2021).</p>
+        <p><b>Qué guardar de cada jugador:</b></p>
+        <div class="cards">
+          <div><h4>Inscripciones</h4><p>La constancia de inscripción en el Sistema Comet y las planillas oficiales de cada torneo de la liga.</p></div>
+          <div><h4>Historial</h4><p>El pasaporte deportivo que expide la Federación, con los clubes en que ha estado el jugador (Estatuto del Jugador, art. 10).</p></div>
+          <div><h4>Transferencias</h4><p>Las autorizaciones de transferencia y los acuerdos entre clubes, con la aceptación escrita del jugador (art. 11; lección L5.2).</p></div>
+          <div><h4>El club</h4><p>La resolución de reconocimiento deportivo de cada periodo y el certificado de afiliación a la liga.</p></div>
+        </div>`
+    },
+    {
+      titulo: 'Cuánto tiempo y con qué cuidado',
+      html: `<ul>
+          <li>Hay dos años para reclamar (art. 36), y la indemnización se puede causar hasta la temporada en que el jugador cumple 23. Como ejemplo, guarda el expediente por lo menos hasta dos años después de esa temporada.</li>
+          <li>Son datos personales de un menor. Guárdalos con acceso restringido e incluye esta finalidad y este plazo en la política de datos y en la autorización, que también debe mencionar los servicios en la nube que usa el club (lección L4.2).</li>
+          <li>Si un club profesional quiere pactar otro valor, el acuerdo debe ser escrito y registrarse ante la Federación (art. 34, num. 2). Revísalo con un abogado deportivo antes de firmar.</li>
+        </ul>
+        <p class="tip">Si tu club no tiene dónde guardar los papeles, empieza con una carpeta por jugador y una copia escaneada en la nube del club, nunca en el celular personal del entrenador.</p>`
+    },
+    {
+      titulo: 'Cuando el jugador sale del país',
+      html: `<ul>
+          <li>Si el jugador firma su primer contrato profesional en otro país, aplican las reglas de la FIFA: la indemnización por formación (Reglamento sobre el Estatuto y la Transferencia de Jugadores, edición de julio de 2025, art. 20 y anexo 4).</li>
+          <li>Cuando un profesional cambia de club antes de que venza su contrato, el 5% de lo que se paga por él se reparte entre los clubes que lo formaron: es el <b>mecanismo de solidaridad</b> (art. 21 y anexo 5). Aplica en transferencias entre países, o dentro de un país si el club formador es de otro.</li>
+          <li>El reglamento habla de todos los clubes en que estuvo inscrito el jugador, sin excluir a los aficionados. Estos pagos se tramitan por la Cámara de Compensación de la FIFA, a partir del historial oficial que reporta la Federación: el club solo cobra si aparece en ese historial, y para eso el jugador tiene que haber estado inscrito. Si llega el caso, busca un abogado deportivo.</li>
+        </ul>
+        <p class="tip">Ningún derecho de formación se le cobra a la familia o al jugador, ni se cobra en la autorización de transferencia (lección L5.2). Lo paga el club que contrata como profesional.</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'checklist',
-    titulo: 'Arma el protocolo de tu club después de una lesión',
-    intro: 'Define quién hace qué después de una lesión. No escribas aquí datos de ningún jugador: el formato de informe del final es para imprimir y llenar a mano.',
-    tituloSalida: 'PROTOCOLO DEL CLUB DESPUÉS DE UNA LESIÓN',
-    campos: [
-      { id: 'responsable', etiqueta: 'Responsable del informe y del seguimiento', placeholder: 'Nombre y cargo' },
-      { id: 'aseguradora', etiqueta: 'Aseguradora y teléfono para avisar un accidente', placeholder: 'Escribe “sin póliza” si el club no tiene' }
-    ],
-    requeridos: ['responsable', 'aseguradora'],
-    grupos: [
-      { nombre: 'El mismo día', items: [
-        { t: 'Se llena el informe de lesión con hechos, no con diagnósticos ni culpables.', nota: 'Usa el formato que aparece al final.' },
-        { t: 'Se avisa a la familia y se le entrega copia del informe.', nota: 'El mismo día, por el canal acordado.' },
-        { t: 'El informe se guarda con reserva y no se destruye cuando el jugador se va.', nota: 'Es un dato sensible y, a la vez, la prueba de la diligencia del club.' }
-      ] },
-      { nombre: 'La reclamación', items: [
-        { t: 'Tenemos copia de la póliza y el teléfono de la aseguradora en el botiquín.', nota: 'Pide la copia a la junta.' },
-        { t: 'Conocemos el plazo y los documentos para avisar un accidente.', nota: 'Pídelos por escrito a la aseguradora.' },
-        { t: 'Le explicamos a la familia qué cubre la póliza y qué facturas guardar.', nota: 'Así la reclamación no se pierde por falta de papeles.' }
-      ] },
-      { nombre: 'El regreso', items: [
-        { t: 'Ningún jugador vuelve después de una lesión atendida sin autorización escrita del médico.', nota: 'Pídela a la familia antes del primer entrenamiento.' },
-        { t: 'Ante un golpe en la cabeza con síntomas, el jugador no vuelve ese día.', nota: 'Lección I4.' },
-        { t: 'El regreso es gradual y se para si el dolor vuelve.', nota: 'Planifica las primeras sesiones con menos carga.' }
-      ] }
-    ],
-    veredicto: r => r.si === r.total ? 'Tu club tiene un protocolo completo. Imprime el formato y ponlo en el botiquín.' : 'Completa lo pendiente antes del próximo partido.',
-    anexo: `FORMATO DE INFORME DE LESIÓN (imprimir y llenar a mano)
-Jugador: ______________________  Categoría: ________
-Fecha: ___/___/______  Hora: ______  Lugar: ______________________
-Actividad: [ ] entrenamiento  [ ] partido  [ ] viaje  [ ] otra: ________
-Cómo pasó (solo hechos): ______________________________________
-_______________________________________________________________
-Parte del cuerpo afectada: ____________________________________
-Primeros auxilios dados y por quién: ___________________________
-Se llamó al 123: [ ] sí  [ ] no   Trasladado a: ________________
-Hora de aviso a la familia: ______  Quién avisó: ________________
-Testigos: _____________________________________________________
-¿Volvía de una lesión anterior?  [ ] no  [ ] sí, con autorización médica  [ ] sí, sin autorización
-Si fue en un vehículo, placa: __________
-Responsable que llena el informe: ____________  Firma: __________
-Copia entregada a la familia: [ ] sí   Fecha: ___/___/______
-Firma del acudiente que recibe la copia: ____________________
-Conservar después de que el jugador se vaya del club.
-Documento reservado: contiene datos de salud de un menor (Ley 1581 de 2012).`
+    tipo: 'formacion',
+    titulo: 'Calcula la indemnización de un jugador',
+    intro: 'Hazlo con uno de los jugadores de tu club, identificado con un código (dorsal o iniciales), no con su nombre. Marca solo las temporadas en que estuvo inscrito con tu club en una competición oficial.'
   },
 
   quiz: [
     {
-      q: 'Un jugador se lesiona en un partido. ¿Qué debe decir el informe del club?',
+      q: 'Deiner estuvo en el club de los 12 a los 16 años, pero solo fue inscrito en el torneo oficial en las temporadas de sus 13, 14 y 16 años. Firmó su primer contrato profesional a los 17. ¿Cuánto puede cobrar el club?',
       o: [
-        ['Fecha, hora, cómo pasó, qué primeros auxilios se dieron, a dónde lo llevaron y cuándo se avisó a la familia.', 1, 'Correcto: hechos que sirven al médico, a la reclamación y al club.'],
-        ['El diagnóstico probable y quién tuvo la culpa, para adelantar la reclamación.', 0, 'El diagnóstico lo da el médico, y señalar culpables sin pruebas puede generar conflictos.'],
-        ['Nada: basta con la historia clínica de urgencias.', 0, 'La historia clínica no dice cómo pasó la lesión ni qué hizo el club.']
+        ['5 temporadas: 4 × 6 + 1 × 12 = 36 salarios mínimos.', 0, 'Las temporadas sin inscripción en una competición oficial no cuentan (Estatuto del Jugador, art. 34, num. 1.4).'],
+        ['3 temporadas: 2 × 6 + 1 × 12 = 24 salarios mínimos, si el club tenía reconocimiento deportivo vigente.', 1, 'Correcto. Y siempre que pueda probar esas inscripciones.'],
+        ['Nada, porque Deiner firmó su contrato antes de cumplir 18 años.', 0, 'La indemnización se causa con el primer contrato profesional antes de la temporada de sus 23 años, sin importar si es menor.']
       ]
     },
     {
-      q: 'Dos semanas después de un esguince, el jugador dice que ya no le duele y quiere jugar la final. No tiene autorización médica. ¿Qué haces?',
+      q: 'El club profesional ofrece pagar la indemnización en la cuenta personal del presidente del club formador, “para agilizar”. ¿Qué es correcto?',
       o: [
-        ['Lo dejas jugar, porque él conoce mejor su cuerpo.', 0, 'Que no duela no significa que esté recuperado.'],
-        ['Le pides la autorización escrita del médico antes de que vuelva, y luego haces un regreso gradual.', 1, 'Así es. Protege al jugador y deja constancia de la diligencia del club.'],
-        ['Lo dejas jugar si la familia firma que asume la responsabilidad.', 0, 'Esa firma no reemplaza la valoración médica ni libera al club de su deber de cuidado.']
+        ['Aceptar, si la junta lo autoriza por escrito.', 0, 'El Estatuto prohíbe consignarla en cuentas de personas distintas al club formador (art. 35).'],
+        ['Exigir que se consigne en una cuenta a nombre del club formador.', 1, 'Así es (art. 35). Por eso el club necesita su propia cuenta bancaria.'],
+        ['Aceptar, porque lo importante es que el dinero llegue.', 0, 'Además del riesgo de pérdida, el Estatuto del Jugador prohíbe consignarla a alguien distinto del club formador (art. 35). Y en la cuenta de una persona puede convertirse en un problema tributario para ella (lección L2.3).']
+      ]
+    },
+    {
+      q: 'Una familia retira a su hijo de 14 años para llevarlo a otro club aficionado. El presidente quiere cobrarle a la familia “los derechos de formación”. ¿Qué es correcto?',
+      o: [
+        ['Cobrarle, porque el club invirtió en el jugador.', 0, 'La indemnización la paga el club que contrata al jugador como profesional, no la familia.'],
+        ['No cobrar nada: la indemnización solo se causa si el jugador firma su primer contrato profesional, y la paga el club que lo contrata.', 1, 'Correcto (Estatuto del Jugador, arts. 34 y 35). Mientras tanto, guarda las pruebas de su formación.'],
+        ['Negarle la autorización de transferencia hasta que el nuevo club pague.', 0, 'Un aficionado solo debe las cuotas que aprobó la asamblea, y ni siquiera esas deudas impiden la transferencia (Estatuto del Jugador, anexo D; lección L5.2).']
+      ]
+    },
+    {
+      q: 'Un club tiene fotos, listas de asistencia y testimonios de cinco años de formación de un jugador, pero no las inscripciones en competiciones oficiales. ¿Qué es lo más probable?',
+      o: [
+        ['Que cobre los cinco años, porque los testimonios prueban la formación.', 0, 'La norma cuenta solo las temporadas inscrito en una competición oficial (art. 34, num. 1.4).'],
+        ['Que no pueda cobrar esas temporadas, porque no prueba la inscripción en una competición oficial.', 1, 'Correcto. Así se han negado reclamaciones ante la Cámara Nacional de Resolución de Disputas.'],
+        ['Que cobre la mitad, por equidad.', 0, 'La norma no prevé ese reparto.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Prepara el botiquín de papeles',
-    texto: 'Lo que no está en la cancha el día de la lesión no sirve.',
+    titulo: 'Haz las cuentas de tu club',
+    texto: 'La formación que no se prueba no se cobra.',
     tareas: [
-      'Imprime varias copias del formato de informe de lesión y guárdalas en el botiquín.',
-      'Pon en el botiquín una copia de la póliza y el teléfono de la aseguradora.',
-      'Explica a los jugadores y a las familias que nadie vuelve de una lesión atendida sin autorización médica.'
+      'Haz el cálculo para los jugadores de tu club con más proyección.',
+      'Revisa si el club ha tenido reconocimiento deportivo vigente todos los años.',
+      'Verifica que el club tiene una cuenta bancaria a su nombre.',
+      'Arma el expediente de tus jugadores con más proyección y pide a la liga las constancias de inscripción que te falten.'
     ]
   }
 };

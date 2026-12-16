@@ -102,8 +102,8 @@ Antes de citar una lección del bloque Legal, revisa esta tabla. La versión ant
 | L4.1 | Afiliar el club a la liga |
 | L4.2 | Afiliar jugadores al club (incluye la autorización de datos de las familias) |
 | L4.3 | Inscribir jugadores en los torneos |
-| L5.1 | Qué son los derechos deportivos y quién es su dueño |
-| L5.2 | Carta de libertad y transferencia de jugadores aficionados |
+| L5.1 | Qué son los derechos deportivos (y por qué nadie es dueño de un jugador) |
+| L5.2 | La transferencia de un jugador aficionado (carta de libertad) |
 | L5.3 | Derechos de formación y el expediente de cada jugador |
 | L5.4 | Ojeadores, empresarios y ofertas |
 

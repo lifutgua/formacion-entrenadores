@@ -40,7 +40,11 @@ export const BLOQUES = [
       { id: 'L3.3', cap: 3, titulo: 'Asambleas, actas y cambio de junta', minutos: 13, producto: 'Convocatoria y tareas de la próxima asamblea' },
       { id: 'L4.1', cap: 4, titulo: 'Afiliar el club a la liga', minutos: 13, producto: 'Carpeta de afiliación a la liga' },
       { id: 'L4.2', cap: 4, titulo: 'Afiliar jugadores y cuidar sus datos', minutos: 13, producto: 'Formato de autorización de datos e imagen' },
-      { id: 'L4.3', cap: 4, titulo: 'Inscribir jugadores en los torneos', minutos: 15, producto: 'Planilla de la categoría revisada' }
+      { id: 'L4.3', cap: 4, titulo: 'Inscribir jugadores en los torneos', minutos: 15, producto: 'Planilla de la categoría revisada' },
+      { id: 'L5.1', cap: 5, titulo: 'Qué son los derechos deportivos', minutos: 13, producto: 'Diagnóstico de las prácticas del club' },
+      { id: 'L5.2', cap: 5, titulo: 'La transferencia de un jugador aficionado', minutos: 13, producto: 'Autorización o solicitud de transferencia' },
+      { id: 'L5.3', cap: 5, titulo: 'Derechos de formación y expediente', minutos: 15, producto: 'Cálculo de la indemnización de un jugador' },
+      { id: 'L5.4', cap: 5, titulo: 'Ojeadores, empresarios y ofertas', minutos: 13, producto: 'Protocolo del club ante ofertas' }
     ]
   },
   {
