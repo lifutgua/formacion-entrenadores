@@ -13,7 +13,7 @@ const PREPARA = [
   { id: 'pDatos', t: 'Tenemos el formato de autorización de datos para las familias (Ley 1581 de 2012).' }
 ];
 
-const num = x => { const n = parseInt(x, 10); return Number.isFinite(n) && n > 0 ? n : 0; };
+const num = x => { const n = parseInt(x, 10); return Number.isFinite(n) && n > 0 ? Math.min(n, 999) : 0; };
 
 function fechaLarga(f) {
   if (!f) return '[fecha]';
@@ -52,7 +52,7 @@ export function texto(d, usuario) {
     ? 'el fomento, la protección, el apoyo y el patrocinio del fútbol, la recreación y el aprovechamiento del tiempo libre en el municipio, e impulsar programas de interés público y social'
     : 'fomentar y patrocinar varias disciplinas deportivas [escribir cuáles], la recreación y el aprovechamiento del tiempo libre, e impulsar programas de interés público y social';
   const adm = d.adm === 'colegiado'
-    ? `Se elige un órgano de administración colegiado de ${num(d.miembros) || '[número, mínimo 3]'} miembros, por votación uninominal:\n   ${Array.from({ length: Math.max(num(d.miembros), 3) }, (_, i) => `${i + 1}. [nombre y documento]`).join('\n   ')}\n   En su primera reunión se asignarán los cargos, uno de ellos el de presidente, y se nombrará el tercer miembro de la comisión disciplinaria.`
+    ? `Se elige un órgano de administración colegiado de ${num(d.miembros) || '[número, mínimo 3]'} miembros, por votación uninominal:\n   ${Array.from({ length: Math.min(Math.max(num(d.miembros), 3), 15) }, (_, i) => `${i + 1}. [nombre y documento]`).join('\n   ')}\n   En su primera reunión se asignarán los cargos, uno de ellos el de presidente, y se nombrará el tercer miembro de la comisión disciplinaria.`
     : 'Se elige como presidente (órgano de administración unipersonal) a [nombre y documento]. El presidente nombrará el tercer miembro de la comisión disciplinaria.';
   const control = d.control === 'si'
     ? 'Los estatutos aprobados contemplan revisor fiscal. Se elige a [nombre, documento y tarjeta profesional de contador público].'
