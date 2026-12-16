@@ -32,10 +32,10 @@ export default {
     {
       titulo: 'Lo que hace la diferencia',
       html: `<div class="cards">
-          <div><h4>Mujeres adultas</h4><p>Una entrenadora, una asistente o una madre voluntaria verificada (lección L4.1) en cada sesión y en cada viaje. Mientras se consigue, siempre dos adultos verificados y nunca un adulto a solas con una jugadora.</p></div>
-          <div><h4>Un lugar para cambiarse</h4><p>Un espacio privado y seguro, y baños en buen estado. Sin celulares ni fotos en el vestuario, y ningún adulto entra mientras las niñas se cambian (lecciones L4.1 y L6.3).</p></div>
+          <div><h4>Mujeres adultas</h4><p>Una entrenadora, una asistente o una madre voluntaria verificada (lección L3.2) en cada sesión y en cada viaje. Mientras se consigue, siempre dos adultos verificados y nunca un adulto a solas con una jugadora.</p></div>
+          <div><h4>Un lugar para cambiarse</h4><p>Un espacio privado y seguro, y baños en buen estado. Sin celulares ni fotos en el vestuario, y ningún adulto entra mientras las niñas se cambian (lecciones L3.2 y L4.2).</p></div>
           <div><h4>Uniformes que les queden</h4><p>Tallas para niñas, pantalonetas de color oscuro, y la opción de usar licra o pantaloneta larga si lo prefieren.</p></div>
-          <div><h4>Respeto</h4><p>Cero burlas, ni de compañeros ni de adultos. Se corrige igual que cualquier falta al reglamento del club (lección L10.3).</p></div>
+          <div><h4>Respeto</h4><p>Cero burlas, ni de compañeros ni de adultos. Se corrige igual que cualquier falta al reglamento del club (lección L3.2).</p></div>
           <div><h4>Igualdad</h4><p>Mismos horarios buenos, misma cancha, mismo material y misma atención que los niños. También en la plata: uniformes, material e inscripciones de la rama, en el presupuesto como los de los niños (lección A4.1).</p></div>
           <div><h4>Salud</h4><p>Hablar con naturalidad de la menstruación y tener productos de higiene en el botiquín. Que ninguna niña deje de entrenar por vergüenza.</p></div>
         </div>`
@@ -43,14 +43,14 @@ export default {
     {
       titulo: 'Protección y visibilidad',
       html: `<ul>
-          <li>Las reglas de protección aplican igual (lecciones I3 y L4.1): nunca un adulto a solas con una jugadora, comunicación con las familias y no con las jugadoras, y en los viajes, alojamiento separado con una mujer adulta responsable.</li>
-          <li>El acoso, también en redes, se atiende con la ruta del club (lección L4.3).</li>
-          <li>Las fotos de las jugadoras solo se publican con autorización de sus familias (lecciones L6.2 y L6.3), y solo fotos deportivas: en juego, en grupo, celebrando. Nunca poses o ángulos que las sexualicen, y nunca en el vestuario.</li>
-          <li>Hoy la indemnización nacional por formación no aplica al fútbol femenino, pero documenta igual la formación de cada jugadora: las reglas pueden cambiar (lección L9.1).</li>
+          <li>Las reglas de protección aplican igual (lecciones I3 y L3.2): nunca un adulto a solas con una jugadora, comunicación con las familias y no con las jugadoras, y en los viajes, alojamiento separado con una mujer adulta responsable.</li>
+          <li>El acoso, también en redes, se atiende con la ruta del club (lección I3).</li>
+          <li>Las fotos de las jugadoras solo se publican con autorización de sus familias (lección L4.2), y solo fotos deportivas: en juego, en grupo, celebrando. Nunca poses o ángulos que las sexualicen, y nunca en el vestuario.</li>
+          <li>Hoy la indemnización nacional por formación no aplica al fútbol femenino, pero documenta igual la formación de cada jugadora: las reglas pueden cambiar (lección L5.3).</li>
           <li>Muestra la rama en las redes y en los eventos del club: las niñas que no juegan necesitan ver que pueden.</li>
           <li>Muchas convocatorias y patrocinadores valoran la inclusión de niñas (capítulo A5): la rama femenina también abre puertas.</li>
         </ul>
-        <p class="tip">Si tu club no tiene ninguna entrenadora, busca una madre, una exjugadora o una profesora del colegio que quiera acompañar a la rama, verificada como voluntaria (lección L4.1). Si quiere entrenar, necesita inscribirse en el Colegio Colombiano de Entrenamiento Deportivo (COCED; el plazo para ejercer sin inscripción ya terminó, lección L4.1): apóyala en el trámite. Este curso también es para ella.</p>`
+        <p class="tip">Si tu club no tiene ninguna entrenadora, busca una madre, una exjugadora o una profesora del colegio que quiera acompañar a la rama, verificada como voluntaria (lección L3.2). Si quiere entrenar, necesita inscribirse en el Colegio Colombiano de Entrenamiento Deportivo (COCED; el plazo para ejercer sin inscripción ya terminó, lección L3.2): apóyala en el trámite. Este curso también es para ella.</p>`
     }
   ],
 
@@ -72,16 +72,16 @@ export default {
         { t: 'Las niñas tienen partidos o festivales al menos una vez al mes.', nota: 'Si no hay torneo, festivales con clubes vecinos.' }
       ] },
       { nombre: 'Condiciones', items: [
-        { t: 'En cada sesión y en cada viaje hay al menos una mujer adulta verificada.', nota: 'Mientras tanto, siempre dos adultos verificados (lección L4.1).' },
-        { t: 'Quienes entrenan a la rama están inscritos en el COCED.', nota: 'Las acompañantes, verificadas como voluntarias (lección L4.1).' },
+        { t: 'En cada sesión y en cada viaje hay al menos una mujer adulta verificada.', nota: 'Mientras tanto, siempre dos adultos verificados (lección L3.2).' },
+        { t: 'Quienes entrenan a la rama están inscritos en el COCED.', nota: 'Las acompañantes, verificadas como voluntarias (lección L3.2).' },
         { t: 'Hay un lugar privado para cambiarse y baños en buen estado.', nota: 'Pídelo a quien presta la cancha (lección A2.2).' },
         { t: 'Los uniformes vienen en tallas para niñas.', nota: 'Con opción de licra o pantaloneta larga.' },
         { t: 'Las niñas tienen los mismos horarios, cancha y material que los niños.', nota: 'Revisa el calendario (lección A2.1).' },
         { t: 'El botiquín tiene productos de higiene femenina.', nota: 'Lección I4.' }
       ] },
       { nombre: 'Trato y protección', items: [
-        { t: 'Las burlas y el acoso se corrigen con el reglamento del club y, si es grave, con la ruta de protección.', nota: 'Lecciones L10.3 y L4.3.' },
-        { t: 'Las fotos de las jugadoras solo se publican con autorización, y solo fotos deportivas.', nota: 'Nunca en el vestuario (lecciones L6.2 y L6.3).' }
+        { t: 'Las burlas y el acoso se corrigen con el reglamento del club y, si es grave, con la ruta de protección.', nota: 'Lecciones L3.2 y I3.' },
+        { t: 'Las fotos de las jugadoras solo se publican con autorización, y solo fotos deportivas.', nota: 'Nunca en el vestuario (lección L4.2).' }
       ] }
     ],
     veredicto: r => r.si === r.total ? 'El club tiene las condiciones para que las niñas quieran quedarse.' : 'Empieza por una mujer adulta verificada en cada sesión y un lugar para cambiarse.'
@@ -91,7 +91,7 @@ export default {
     {
       q: 'Una niña de 12 años es la única en la sub-13 del club, y en el último viaje tuvo que dormir en el mismo cuarto que el entrenador porque no había otra opción. ¿Qué debió hacer el club?',
       o: [
-        ['Nada: el entrenador es de confianza.', 0, 'Un adulto nunca duerme a solas con una jugadora o un jugador, por más confianza que haya (lección L4.1).'],
+        ['Nada: el entrenador es de confianza.', 0, 'Un adulto nunca duerme a solas con una jugadora o un jugador, por más confianza que haya (lección L3.2).'],
         ['Prever desde antes una mujer adulta verificada en el viaje y alojamiento separado; si no era posible, que la niña viajara con su familia.', 1, 'Correcto: la protección se planea antes del viaje, no se improvisa.'],
         ['Dejarla en casa la próxima vez.', 0, 'Dejarla por fuera por ser niña es discriminación. El club debe organizarse para que pueda ir.']
       ]
@@ -119,7 +119,7 @@ export default {
     texto: 'Las niñas que hoy no tienen dónde jugar son las jugadoras que el club puede tener mañana.',
     tareas: [
       'Completa la lista y escoge las dos primeras cosas que vas a mejorar.',
-      'Busca a una mujer adulta que acompañe a la rama y verifícala (lección L4.1); si va a entrenar, apóyala con la inscripción en el COCED.',
+      'Busca a una mujer adulta que acompañe a la rama y verifícala (lección L3.2); si va a entrenar, apóyala con la inscripción en el COCED.',
       'Organiza una sesión o un festival abierto solo para niñas.'
     ]
   }

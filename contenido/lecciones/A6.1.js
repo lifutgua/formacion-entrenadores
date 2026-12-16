@@ -31,17 +31,17 @@ export default {
       titulo: 'Cómo se organiza',
       html: `<ol class="ladder">
           <li><div><h4>Edades y horario</h4><p>Como ejemplo, de 5 a 8 años, una o dos veces por semana, en un horario que no choque con el colegio ni con el calor: en La Guajira, temprano en la mañana o al final de la tarde (lección A2.3). Niñas y niños juntos: una escuela mixta desde los 5 años es la mejor puerta de entrada a la rama femenina (lección A6.3).</p></div></li>
-          <li><div><h4>Adultos suficientes</h4><p>Siempre al menos dos adultos verificados (lección L4.1). Como referencia, no más de 10 a 12 niños por adulto, y menos con los de 5 y 6 años (por ejemplo, 8 por adulto): los pequeños necesitan atención. El bloque Deportivo profundiza en cómo organizar los grupos.</p></div></li>
+          <li><div><h4>Adultos suficientes</h4><p>Siempre al menos dos adultos verificados (lección L3.2). Como referencia, no más de 10 a 12 niños por adulto, y menos con los de 5 y 6 años (por ejemplo, 8 por adulto): los pequeños necesitan atención. El bloque Deportivo profundiza en cómo organizar los grupos.</p></div></li>
           <li><div><h4>Juego, no competencia</h4><p>Juegos con balón y partidos reducidos donde todos juegan el mismo tiempo. Sin tablas de posiciones ni gritos desde la tribuna. El método de entrenamiento se ve en el bloque Deportivo.</p></div></li>
           <li><div><h4>Costo e inclusión</h4><p>Una cuota baja o una cuota social, y siempre una forma de entrar para quien no puede pagar (lección A4.2).</p></div></li>
-          <li><div><h4>Afiliados o participantes</h4><p>Decide si los niños de la escuela se afilian al club, con los requisitos de la lección L3.2 (solicitud del acudiente, documento, certificado de EPS y certificado médico, y aviso a la entidad de deportes del municipio en cinco días), o si participan en un programa del club. En los dos casos, pide la inscripción con las autorizaciones de la familia y confirma que la póliza los cubre expresamente (lección L5.2).</p></div></li>
-          <li><div><h4>Antes de empezar</h4><p>Inscripción solo con los datos necesarios (lección L6.1); la ficha de salud sigue siendo voluntaria (lección L5.1). Póliza, botiquín y lista de quién recoge a cada niño (lección A2.3).</p></div></li>
+          <li><div><h4>Afiliados o participantes</h4><p>Decide si los niños de la escuela se afilian al club, con los requisitos de la lección L4.2 (solicitud del acudiente, documento, certificado de EPS y certificado médico), o si participan en un programa del club. En los dos casos, pide la inscripción con las autorizaciones de la familia y confirma que la póliza los cubre expresamente.</p></div></li>
+          <li><div><h4>Antes de empezar</h4><p>Inscripción solo con los datos necesarios (lección L4.2); la ficha de salud sigue siendo voluntaria (lección L4.2). Póliza, botiquín y lista de quién recoge a cada niño (lección A2.3).</p></div></li>
         </ol>`
     },
     {
       titulo: 'De la escuela a las categorías',
       html: `<ul>
-          <li>Define desde el inicio cuándo pasa un niño a la primera categoría del club: por año de nacimiento, que es como se definen las categorías (lección L3.3), no por talento.</li>
+          <li>Define desde el inicio cuándo pasa un niño a la primera categoría del club: por año de nacimiento, que es como se definen las categorías (lección L4.3), no por talento.</li>
           <li>Que el entrenador de la categoría conozca a los niños antes del paso, por ejemplo en una sesión conjunta.</li>
           <li>Habla con la familia: qué cambia (horarios, cuota, partidos) y qué se mantiene.</li>
           <li>Da a conocer la escuela en colegios, jardines, juntas de acción comunal y entre las familias del club. Un festival abierto de iniciación es la mejor vitrina.</li>
@@ -61,7 +61,7 @@ export default {
       q: 'La escuela tiene 30 niños de 5 a 8 años y un solo entrenador. ¿Qué es lo primero que cambias?',
       o: [
         ['Nada: si los niños se divierten, está bien.', 0, 'Un solo adulto no puede atender una lesión sin dejar al grupo solo, y queda expuesto a estar a solas con un niño.'],
-        ['Sumar adultos verificados hasta tener uno por cada 10 a 12 niños (aquí, al menos tres), o bajar el cupo.', 1, 'Correcto: al menos dos adultos siempre, y grupos que cada adulto pueda atender (lección L4.1).'],
+        ['Sumar adultos verificados hasta tener uno por cada 10 a 12 niños (aquí, al menos tres), o bajar el cupo.', 1, 'Correcto: al menos dos adultos siempre, y grupos que cada adulto pueda atender (lección L3.2).'],
         ['Sumar un segundo adulto: con eso ya se cumple la regla de los dos adultos.', 0, 'Se cumple la regla de no estar a solas, pero quedan 15 niños por adulto, más de lo que la lección recomienda.']
       ]
     },

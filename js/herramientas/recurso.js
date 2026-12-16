@@ -1,5 +1,5 @@
 /**
- * Herramienta L10.2: escrito de recurso contra una decisión del Comité Disciplinario de un campeonato
+ * Herramienta: escrito de recurso contra una decisión del Comité Disciplinario de un campeonato
  * (Código Disciplinario Único de la FCF, arts. 171 a 175). Calcula el plazo de dos días hábiles
  * desde la notificación, sin contar sábados, domingos ni festivos nacionales de Colombia.
  */

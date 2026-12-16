@@ -17,7 +17,7 @@ export const CONTRA = [
 ];
 
 export const NO_OFRECE = [
-  'Fotos o videos de jugadores sin la autorización de su familia (lección L6.2).',
+  'Fotos o videos de jugadores sin la autorización de su familia (lección L4.2).',
   'Datos de las familias o de los jugadores para publicidad.',
   'Por ley, las empresas de cigarrillo, vapeadores y demás productos de tabaco no pueden patrocinar eventos deportivos (Ley 1335 de 2009, art. 17; Ley 2354 de 2024, art. 4).',
   'Publicidad de licor o de apuestas en uniformes o actividades de jugadores menores de edad (criterio del club).',
@@ -36,7 +36,7 @@ export function texto(d, usuario) {
   const a = [];
   if (!d.cifras) a.push('Faltan las cifras del club. Al patrocinador le interesa a cuántas familias llega.');
   if (!d.para) a.push('Di para qué se necesita el apoyo, con un ejemplo concreto: “con 500.000 pesos se compran 10 balones”.');
-  if (d.cCertificado === 'si' && d.rte !== 'si') a.push('Ofreces certificado de donación, pero no marcaste que el club está en el régimen especial: sin eso no se puede dar (lección L7.2).');
+  if (d.cCertificado === 'si' && d.rte !== 'si') a.push('Ofreces certificado de donación, pero no marcaste que el club está en el régimen especial: sin eso no se puede dar (lección L2.3).');
   if (!paquetes) a.push('Arma al menos un paquete con aporte y contraprestaciones.');
   if (d.cUniforme === 'si') a.push('Antes de prometer el logo en la camiseta de juego, revisa cuánta publicidad permite el reglamento del torneo.');
   if (/tabac|cigarr|vape|vapead/i.test(JSON.stringify(d))) a.push('Mencionas cigarrillo o vapeadores: esas empresas no pueden patrocinar eventos deportivos (Ley 1335 de 2009, art. 17).');
@@ -60,7 +60,7 @@ ${contra.length ? contra.map(x => '• ' + x).join('\n') : '[Elige las contrapre
 LO QUE NO OFRECEMOS
 ${NO_OFRECE.map(x => '• ' + x).join('\n')}
 
-Cada patrocinio se hace por escrito (lección L7.2). Un patrocinio es un pago por publicidad: si el club tiene personería, se factura según indique el contador. Las donaciones llevan recibo.
+Cada patrocinio se hace por escrito (lección L2.3). Un patrocinio es un pago por publicidad: si el club tiene personería, se factura según indique el contador. Las donaciones llevan recibo.
 Contacto: ${v(d.contacto, '[nombre, cargo y teléfono del club]')}${a.length ? '\n\nANTES DE ENTREGARLO\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 

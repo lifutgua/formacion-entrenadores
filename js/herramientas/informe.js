@@ -56,7 +56,7 @@ Duración: no más de una hora.
 1. Bienvenida y para qué es la reunión (5 min).
 2. Cómo va el grupo: lo que se ha trabajado y lo que viene, sin hablar de ningún jugador en particular (15 min).
 3. Calendario: partidos, viajes, vacaciones (lección A2.1) (10 min).
-${temas.length ? temas.map((t, i) => `${4 + i}. ${t}`).join('\n') : '4. [Temas del club. Al inicio de temporada: identidad (A1.1), pagos (A4.2), salida y comunicación (A2.3, L4.1), protección (L4.3), autorización de datos e imagen (L6.2)]'}
+${temas.length ? temas.map((t, i) => `${4 + i}. ${t}`).join('\n') : '4. [Temas del club. Al inicio de temporada: identidad (A1.1), pagos (A4.2), salida y comunicación (A2.3 y L3.2), protección (I3), autorización de datos e imagen (L4.2)]'}
 ${4 + Math.max(temas.length, 1)}. Preguntas generales. Los casos de cada jugador se hablan aparte, con cita (lección A7.3).
 ${5 + Math.max(temas.length, 1)}. Acuerdos y fecha de la próxima reunión.
 

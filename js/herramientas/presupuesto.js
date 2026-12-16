@@ -27,7 +27,7 @@ export function leerLineas(t, conMes = true) {
 }
 
 export const RUBROS = [
-  { id: 'gEntrenadores', t: 'Pago a entrenadores, con su seguridad social o ARL según el vínculo (capítulo L8)' },
+  { id: 'gEntrenadores', t: 'Pago a entrenadores, con su seguridad social o ARL según el vínculo (consúltalo con un contador)' },
   { id: 'gTorneos', t: 'Inscripciones a torneos y arbitrajes' },
   { id: 'gTransporte', t: 'Transporte a partidos' },
   { id: 'gMaterial', t: 'Balones, conos, petos y material' },

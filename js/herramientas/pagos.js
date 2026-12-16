@@ -16,11 +16,11 @@ export const APOYOS = [
 ];
 
 export const NUNCA = [
-  'Dejar a un jugador sin entrenar o sin jugar por una deuda de su familia (lecciones L3.2 y L7.2).',
-  'Publicar listas de morosos o hablar de deudas en el grupo de familias (lección L6.1).',
+  'Dejar a un jugador sin entrenar o sin jugar por una deuda de su familia (lecciones L4.2 y L2.3).',
+  'Publicar listas de morosos o hablar de deudas en el grupo de familias (lección L4.2).',
   'Cobrarle al jugador o hablarle a él de la deuda: se habla con el acudiente.',
   'Que el entrenador cobre en efectivo (lección A1.2).',
-  'Cobrar cuotas distintas a las aprobadas por la asamblea (lección L2.3).'
+  'Cobrar cuotas distintas a las aprobadas por la asamblea (lección L3.1).'
 ];
 
 export function alertas(d) {
@@ -29,11 +29,11 @@ export function alertas(d) {
   if (d.aBeca === 'si' && !d.criterios) a.push('Hay becas, pero no están escritos los criterios para darlas. Sin criterios, parecen favores.');
   if (!d.acta) a.push('Anota el acta de la asamblea que aprobó las cuotas.');
   if (d.canal && /entrenador|profe/i.test(d.canal)) a.push('El canal de pago menciona al entrenador. Los pagos los recibe la tesorería o van a la cuenta del club.');
-  if (d.canal && /personal|mi cuenta|mi nequi|mi daviplata/i.test(d.canal)) a.push('El canal de pago parece una cuenta personal. La plata va a una cuenta a nombre del club (lección L7.1).');
+  if (d.canal && /personal|mi cuenta|mi nequi|mi daviplata/i.test(d.canal)) a.push('El canal de pago parece una cuenta personal. La plata va a una cuenta a nombre del club (lección L2.3).');
   if (/inter[eé]s|recargo|multa/i.test((d.cuotas || '') + (d.paso2 || '') + (d.otras || ''))) a.push('La política menciona intereses, recargos o multas. Solo se cobran si los aprobó la asamblea, y no deben dejar a un jugador por fuera.');
-  if (/suspend|no (puede|podr[aá]) (jugar|entrenar)|desafili|retir/i.test((d.otras || '') + (d.paso2 || ''))) a.push('La política suspende o retira jugadores por mora. Con menores, la deuda no se usa para impedir que jueguen (lección L3.2).');
+  if (/suspend|no (puede|podr[aá]) (jugar|entrenar)|desafili|retir/i.test((d.otras || '') + (d.paso2 || ''))) a.push('La política suspende o retira jugadores por mora. Con menores, la deuda no se usa para impedir que jueguen (lección L4.2).');
   if (d.aBeca === 'si' && /rendimiento|mejor|talento|goleador/i.test(d.criterios || '')) a.push('Los criterios de beca mencionan el rendimiento deportivo. Las becas de inclusión se dan por la situación de la familia, no por el talento.');
-  if (d.aTrabajo === 'si') a.push('Recuerda: el trabajo de la familia es ocasional y, si implica estar con los jugadores, se registra como voluntario con consulta de inhabilidades (lecciones L4.1 y L8.1).');
+  if (d.aTrabajo === 'si') a.push('Recuerda: el trabajo de la familia es ocasional y, si implica estar con los jugadores, se registra como voluntario con consulta de inhabilidades (lección L3.2).');
   return a;
 }
 

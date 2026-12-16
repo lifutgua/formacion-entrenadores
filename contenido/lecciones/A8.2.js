@@ -36,9 +36,9 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>Primero, las fechas clave</h4><p>Partidos, reuniones, inscripciones, vacaciones: salen del calendario de la temporada (lección A2.1). Lo importante se anuncia con tiempo y se repite, por ejemplo una semana antes y el día antes. Las estadísticas de la página muestran a qué horas se conectan tus seguidores: publica lo importante en esas horas.</p></div></li>
           <li><div><h4>Después, los días fijos</h4><p>Elige cuántas veces a la semana puede publicar el club sin agotar a nadie. Para un voluntario, tres por semana es una buena referencia. Mejor poco y constante que mucho y a golpes.</p></div></li>
-          <li><div><h4>Reparte el trabajo</h4><p>Una persona toma fotos en los partidos, otra publica y otra revisa lo que tiene jugadores. Todos conocen las reglas de la lección L6.3.</p></div></li>
+          <li><div><h4>Reparte el trabajo</h4><p>Una persona toma fotos en los partidos, otra publica y otra revisa lo que tiene jugadores. Todos conocen las reglas de la lección L4.2.</p></div></li>
           <li><div><h4>Una sesión por semana</h4><p>Una hora, por ejemplo el domingo en la noche, para elegir las fotos y escribir los textos de la semana. Facebook e Instagram permiten programar publicaciones, así no hay que estar pendiente cada día.</p></div></li>
-          <li><div><h4>Un banco de fotos</h4><p>En la carpeta del club, solo con jugadores que tienen autorización de imagen (lección L6.2). Sirve para los días en que no hay foto nueva. Cuando una familia retira la autorización o un jugador se va, sus fotos salen del banco (lección L6.1). Revísalo al inicio de cada temporada.</p></div></li>
+          <li><div><h4>Un banco de fotos</h4><p>En la carpeta del club, solo con jugadores que tienen autorización de imagen (lección L4.2). Sirve para los días en que no hay foto nueva. Cuando una familia retira la autorización o un jugador se va, sus fotos salen del banco (lección L4.2). Revísalo al inicio de cada temporada.</p></div></li>
         </ol>`
     },
     {
@@ -46,7 +46,7 @@ export default {
       html: `<div class="cards">
           <div><h4>Inicio de temporada</h4><p>Inscripciones, reunión de padres y presentación de los entrenadores.</p></div>
           <div><h4>Vacaciones</h4><p>Escuela de vacaciones o actividades del club (lecciones A5.1 y A6.1), anunciadas con varias semanas de anticipación.</p></div>
-          <div><h4>Torneos</h4><p>Calendario antes, resultados después. Nada en vivo desde viajes ni alojamientos (lección L6.3).</p></div>
+          <div><h4>Torneos</h4><p>Calendario antes, resultados después. Nada en vivo desde viajes ni alojamientos (lección L4.2).</p></div>
           <div><h4>Fin de año</h4><p>Logros, agradecimientos y rendición de cuentas a las familias (lección A4.3).</p></div>
           <div><h4>Fechas de la comunidad</h4><p>El Día de la Niñez, el último sábado de abril, las fiestas de tu municipio o de tu comunidad, y las fechas propias, como el aniversario del club o de su rama femenina (lección A6.3).</p></div>
         </div>
@@ -75,7 +75,7 @@ export default {
       q: 'El club tiene una sola voluntaria para las redes y la junta quiere que publique todos los días. ¿Qué propones?',
       o: [
         ['Publicar todos los días durante los torneos y descansar el resto del año.', 0, 'Es justo lo que pasó en el caso: la página se queda quieta cuando más se necesita.'],
-        ['Que cada entrenador publique desde su celular las fotos de su categoría.', 0, 'Las fotos de los jugadores se publican desde las cuentas del club, no desde las redes personales de los entrenadores (lección L6.3).'],
+        ['Que cada entrenador publique desde su celular las fotos de su categoría.', 0, 'Las fotos de los jugadores se publican desde las cuentas del club, no desde las redes personales de los entrenadores (lección L4.2).'],
         ['Un ritmo que ella pueda sostener, por ejemplo tres veces por semana, con alguien que tome las fotos en los partidos y una sesión semanal para preparar.', 1, 'Así es: poco y constante, con el trabajo repartido.']
       ]
     },
@@ -84,7 +84,7 @@ export default {
       o: [
         ['Aceptas: si paga, tiene derecho.', 0, 'Las redes del club son primero para sus familias. Si se llenan de publicidad, dejan de servir.'],
         ['Acuerdas por escrito una cantidad razonable de publicaciones, que no ocupe las redes del club.', 1, 'Correcto: las contraprestaciones se acuerdan por escrito (lección A5.3) y se cumplen.'],
-        ['Le ofreces poner su logo en todas las fotos de los jugadores.', 0, 'Usar la imagen de los jugadores para publicidad necesita una autorización expresa para ese fin, y si hay pago, otras autorizaciones (lección L6.3).']
+        ['Le ofreces poner su logo en todas las fotos de los jugadores.', 0, 'Usar la imagen de los jugadores para publicidad necesita una autorización expresa para ese fin, y si hay pago, otras autorizaciones (lección L4.2).']
       ]
     },
     {

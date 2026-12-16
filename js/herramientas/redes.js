@@ -1,6 +1,6 @@
 /**
  * Herramienta A8.1: manual de redes del club (cuentas, responsables, revisión antes de publicar, comentarios y
- * crisis) y revisión de una publicación concreta. Se apoya en las reglas de publicación de la lección L6.3.
+ * crisis) y revisión de una publicación concreta. Se apoya en las reglas de publicación de la lección L4.2.
  */
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { esc } from '../ui.js';
@@ -20,7 +20,7 @@ export const SEGURIDAD = [
 ];
 
 export const CHEQUEO = [
-  { id: 'pAutoriz', t: 'Todos los jugadores que se reconocen tienen autorización de imagen (L6.2).' },
+  { id: 'pAutoriz', t: 'Todos los jugadores que se reconocen tienen autorización de imagen (L4.2).' },
   { id: 'pDeportivo', t: 'Es una foto deportiva: nada de vestuarios ni alojamientos.' },
   { id: 'pDespues', t: 'Se publica después y sin etiqueta de lugar: no muestra dónde están los jugadores.' },
   { id: 'pMusica', t: 'Si lleva música, es de la biblioteca de la red social.' },
@@ -29,10 +29,10 @@ export const CHEQUEO = [
 
 function revisarPie(pie) {
   const r = [];
-  if (/hotel|hospedad|estamos en|ahora en|en vivo|en directo|rumbo a|saliendo hacia/i.test(pie)) r.push('El texto dice dónde están los jugadores. Publica cuando ya se fueron (lección L6.3).');
+  if (/hotel|hospedad|estamos en|ahora en|en vivo|en directo|rumbo a|saliendo hacia/i.test(pie)) r.push('El texto dice dónde están los jugadores. Publica cuando ya se fueron (lección L4.2).');
   if (/colegio|escuela [A-ZÁÉÍÓÚ]|barrio|vive en|calle \d|carrera \d|direcci/i.test(pie)) r.push('El texto da datos para ubicar a un jugador (colegio, barrio, dirección). Basta el nombre de pila o el número.');
-  if (/árbitr|arbitr|robo|robaron|ladr|vendid|amañ|corrupt|tramp/i.test(pie)) r.push('El texto ataca al árbitro o a los organizadores. Eso no se publica: el club responde por lo que dice (lección L10.1) y los reclamos van por escrito y a tiempo (L10.2).');
-  if (/llor|lesi[oó]n|lesionad|se equivoc|error de|expulsad|tarjeta roja|por culpa de/i.test(pie)) r.push('El texto expone a un jugador en un mal momento (llanto, lesión, error, expulsión). Eso no se publica (L6.3).');
+  if (/árbitr|arbitr|robo|robaron|ladr|vendid|amañ|corrupt|tramp/i.test(pie)) r.push('El texto ataca al árbitro o a los organizadores. Eso no se publica: el club responde por lo que dice y los reclamos van por escrito y a tiempo.');
+  if (/llor|lesi[oó]n|lesionad|se equivoc|error de|expulsad|tarjeta roja|por culpa de/i.test(pie)) r.push('El texto expone a un jugador en un mal momento (llanto, lesión, error, expulsión). Eso no se publica (L4.2).');
   if (/paliza|humill|aplast|baile|goleada hist|les dimos/i.test(pie)) r.push('El texto se burla del rival. Los rivales también son menores: celebra lo propio sin humillar a nadie.');
   if (/\b3\d{2}[\s.-]?\d{3}[\s.-]?\d{4}\b/.test(pie)) r.push('El texto tiene un número de celular. Si no es el número del club, quítalo.');
   if (/sorteo|giveaway|concurso|rifa|participa por|gánate|ganate/i.test(pie)) r.push('El texto habla de un sorteo o concurso. Un sorteo en redes es un juego de suerte y azar aunque sea gratis: necesita autorización y no se ofrece a menores (lección A8.2).');
@@ -65,7 +65,7 @@ En Facebook, administradores con control total o un portafolio comercial del clu
 ${obj.length ? obj.map(x => `- ${x.t}: ${x.idea}.`).join('\n') : '[Elige los objetivos]'}
 Lo que publicamos muestra a los jugadores aprendiendo y jugando, no solo los resultados.
 
-3. ANTES DE PUBLICAR (reglas de la lección L6.3)
+3. ANTES DE PUBLICAR (reglas de la lección L4.2)
 - ¿Todos los que se reconocen tienen autorización de imagen? Si no, se recorta o no se publica.
 - ¿Nada de vestuarios, alojamientos ni ubicación en tiempo real? ¿Sin etiqueta de lugar ni ubicación guardada en la foto?
 - ¿Solo nombre de pila o número, sin apellido junto con colegio o barrio?
@@ -78,7 +78,7 @@ Lo que publicamos muestra a los jugadores aprendiendo y jugando, no solo los res
 
 4. COMENTARIOS Y MENSAJES
 - Se responden desde la cuenta del club, ${v(d.horario, 'en el horario que fije el club')}.
-- La cuenta del club no sigue ni escribe por privado a los jugadores. Con los menores se habla por medio de su familia (lección L4.1).
+- La cuenta del club no sigue ni escribe por privado a los jugadores. Con los menores se habla por medio de su familia (lección L3.2).
 - Una crítica respetuosa se responde una vez, con calma, y se invita a hablar por el número del club.
 - Insultos, burlas a un jugador o datos de menores: se ocultan o se borran, y se bloquea a quien los escribió.
 - Nunca se discute en público con árbitros, rivales u otras familias.
@@ -87,7 +87,7 @@ Lo que publicamos muestra a los jugadores aprendiendo y jugando, no solo los res
 5. SI ALGO SALE MAL
 - Se baja la publicación de inmediato si expone a un jugador o si la familia lo pide (Ley 1581, art. 8).
 - Se avisa a la familia y se le explica qué se hizo.
-- Si involucra acoso o riesgo para un jugador, se informa al responsable de protección (lección L4.3).
+- Si involucra acoso o riesgo para un jugador, se informa al responsable de protección (lección I3).
 - Si se pierde el acceso a una cuenta, se sigue el plan de la lección A3.2.${revisar ? `
 
 6. REVISIÓN DE LA PUBLICACIÓN

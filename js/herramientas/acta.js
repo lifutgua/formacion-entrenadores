@@ -6,7 +6,7 @@ import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { esc } from '../ui.js';
 
 const PREPARA = [
-  { id: 'pEstatutos', t: 'Tenemos el borrador de estatutos impreso para leerlo y votarlo (capítulo L3).' },
+  { id: 'pEstatutos', t: 'Tenemos el borrador de estatutos impreso para leerlo y votarlo (lección L3.1).' },
   { id: 'pCapacitacion', t: 'Quienes se postulan a la administración ya tienen el certificado de capacitación en administración deportiva.' },
   { id: 'pDoble', t: 'Ningún candidato tiene ya un cargo de elección en la liga o en otro club.' },
   { id: 'pDisciplina', t: 'Tenemos dos personas para la comisión disciplinaria que no son afiliadas al club ni se postulan a la administración.' },

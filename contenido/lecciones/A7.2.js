@@ -36,10 +36,10 @@ export default {
           <li>En privado, a cada familia. Nunca se leen informes en voz alta ni se publican.</li>
           <li>Sin comparaciones ni rankings entre jugadores.</li>
           <li>Si el informe trae algo difícil (muchas faltas, una actitud que preocupa), mejor en una cita, no en una hoja (lección A7.3).</li>
-          <li>Los informes son datos de menores: se guardan en la carpeta del jugador con acceso restringido (lecciones L6.1 y A3.2).</li>
+          <li>Los informes son datos de menores: se guardan en la carpeta del jugador con acceso restringido (lecciones L4.2 y A3.2).</li>
           <li>En sub-15 y sub-17, el jugador también lo recibe y lo conversa: es su proceso.</li>
           <li>Si una familia no lee con facilidad, explica el informe en persona o con una nota de voz. Lo importante es que entienda qué mejoró su hijo y en qué lo puede ayudar.</li>
-          <li>Los informes se guardan mientras el jugador esté en el club; cuando se va, se le entregan a la familia o se destruyen (lección L6.1).</li>
+          <li>Los informes se guardan mientras el jugador esté en el club; cuando se va, se le entregan a la familia o se destruyen (lección L4.2).</li>
         </ul>
         <p class="tip">Que los llene el entrenador, por semestre, y que la coordinación deportiva los lea antes de entregarlos, para que no haya comparaciones ni frases que humillen.</p>`
     },
@@ -48,7 +48,7 @@ export default {
       html: `<div class="cards">
           <div><h4>Cuándo</h4><p>Al inicio de la temporada y una o dos veces más en el año, en un horario en que las familias puedan ir.</p></div>
           <div><h4>Cuánto</h4><p>No más de una hora, con agenda que se envía antes.</p></div>
-          <div><h4>De qué se habla</h4><p>Cómo va el grupo, el calendario (lección A2.1), los temas del club. No se habla de ningún jugador en particular. En la reunión de inicio de temporada va lo que se cuenta una vez al año: identidad del club (A1.1), política de pagos (A4.2), reglas de salida y de comunicación (A2.3 y L4.1), ruta de protección y su responsable (L4.3), autorización de datos e imagen (L6.2). En otra, la rendición de cuentas (A4.3).</p></div>
+          <div><h4>De qué se habla</h4><p>Cómo va el grupo, el calendario (lección A2.1), los temas del club. No se habla de ningún jugador en particular. En la reunión de inicio de temporada va lo que se cuenta una vez al año: identidad del club (A1.1), política de pagos (A4.2), reglas de salida y de comunicación (A2.3 y L3.2), ruta de protección y su responsable (I3), autorización de datos e imagen (L4.2). En otra, la rendición de cuentas (A4.3).</p></div>
           <div><h4>Lo individual, aparte</h4><p>Quien tenga una inquietud sobre su hijo, pide una cita. Así nadie queda expuesto.</p></div>
           <div><h4>Lo que queda</h4><p>Lista de asistencia, que se guarda en la carpeta del club y no se publica, y un acta corta con los acuerdos (lección A3.1), que se envía a todas las familias.</p></div>
           <div><h4>Para todas las familias</h4><p>Quien no pudo ir recibe un resumen corto, por escrito o en audio. Si muchas familias hablan wayuunaiki, pide a una madre, un padre o un líder de la comunidad que ayude a explicar los temas principales.</p></div>
@@ -68,7 +68,7 @@ export default {
       o: [
         ['Está bien si solo lee lo positivo.', 0, 'Aun así compara a unos con otros frente a todos, y deja expuestos a los que tienen menos que decir.'],
         ['Los informes se entregan en privado a cada familia; en la reunión se habla del grupo.', 1, 'Correcto: lo individual va aparte, al final o en cita.'],
-        ['Mejor publicarlos en el grupo de WhatsApp para que todos los tengan.', 0, 'Es publicar datos de menores frente a todas las familias (lección L6.1).']
+        ['Mejor publicarlos en el grupo de WhatsApp para que todos los tengan.', 0, 'Es publicar datos de menores frente a todas las familias (lección L4.2).']
       ]
     },
     {

@@ -7,11 +7,11 @@ import { esc } from '../ui.js';
 
 export const CONDICIONES = [
   { id: 'cQuiere', t: 'El jugador quiere intentarlo, y se le escuchó a él, no solo a su familia.', falta: 'Pregúntale al jugador si quiere. Mostrarlo sin que lo desee es presionarlo.' },
-  { id: 'cAutoriz', t: 'La familia autoriza por escrito compartir su perfil y sus videos con clubes concretos.', falta: 'Sin autorización escrita de la familia, el perfil y los videos no salen del club (lecciones L6.2 y L6.3).' },
+  { id: 'cAutoriz', t: 'La familia autoriza por escrito compartir su perfil y sus videos con clubes concretos.', falta: 'Sin autorización escrita de la familia, el perfil y los videos no salen del club (lección L4.2).' },
   { id: 'cEstudio', t: 'El jugador sigue estudiando, y el plan no le quita el colegio.', falta: 'El estudio no se negocia: muy pocos jugadores llegan a vivir del fútbol.' },
-  { id: 'cSinCobro', t: 'El club no cobra, no pide porcentajes y no firma exclusividades.', falta: 'El club no cobra ni pide porcentajes: lo que le corresponde es la indemnización por formación (lecciones L9.1 y L9.3).' },
-  { id: 'cExpediente', t: 'El expediente de formación del jugador está al día.', falta: 'Pon al día el expediente de formación antes de mostrarlo: es lo que respalda la indemnización (lección L9.2).' },
-  { id: 'cAcompana', t: 'Un adulto de la familia, o del club con permiso de la familia, lo acompaña a cada prueba.', falta: 'El jugador nunca va solo a una prueba ni queda a solas con un ojeador (lección L4.1).' }
+  { id: 'cSinCobro', t: 'El club no cobra, no pide porcentajes y no firma exclusividades.', falta: 'El club no cobra ni pide porcentajes: lo que le corresponde es la indemnización por formación (lecciones L5.3 y L5.4).' },
+  { id: 'cExpediente', t: 'El expediente de formación del jugador está al día.', falta: 'Pon al día el expediente de formación antes de mostrarlo: es lo que respalda la indemnización (lección L5.3).' },
+  { id: 'cAcompana', t: 'Un adulto de la familia, o del club con permiso de la familia, lo acompaña a cada prueba.', falta: 'El jugador nunca va solo a una prueba ni queda a solas con un ojeador (lección L3.2).' }
 ];
 
 export const PERFIL = [
@@ -23,11 +23,11 @@ export const PERFIL = [
 ];
 
 const ALERTAS = [
-  [/empresari|agente|representante/i, 'Aparece un empresario o agente. Solo es legítimo con licencia de la FIFA, en el momento que permite el reglamento y con autorización escrita de los padres. Verifícalo con la liga y sigue el protocolo ante ofertas (lección L9.3).'],
-  [/sin licencia/i, 'Aparece un intermediario sin licencia. Con él no se trabaja (lección L9.3).'],
+  [/empresari|agente|representante/i, 'Aparece un empresario o agente. Solo es legítimo con licencia de la FIFA, en el momento que permite el reglamento y con autorización escrita de los padres. Verifícalo con la liga y sigue el protocolo ante ofertas (lección L5.4).'],
+  [/sin licencia/i, 'Aparece un intermediario sin licencia. Con él no se trabaja (lección L5.4).'],
   [/(n[uú]mero|celular|whatsapp|tel[eé]fono) (personal )?del jugador/i, 'El contacto debe ser el del club y el del acudiente, nunca el del jugador.'],
   [/pag[ao]|cobr|cuesta|\$/i, 'Aparece un pago. Un club profesional serio no cobra por probar a un jugador: desconfía y averigua con la liga.'],
-  [/europa|exterior|extranjer|españa|argentina|brasil|estados unidos/i, 'Aparece una opción en el exterior. Un menor no puede ir a prueba al exterior antes de la temporada en que cumple 16, ni ser transferido antes de los 18, salvo excepciones (lección L9.3).']
+  [/europa|exterior|extranjer|españa|argentina|brasil|estados unidos/i, 'Aparece una opción en el exterior. Un menor no puede ir a prueba al exterior antes de la temporada en que cumple 16, ni ser transferido antes de los 18, salvo excepciones (lección L5.4).']
 ];
 
 export function texto(d, usuario) {
@@ -37,7 +37,7 @@ export function texto(d, usuario) {
   const a = [];
   CONDICIONES.forEach(x => { if (d[x.id] !== 'si') a.push(x.falta); });
   const edad = Number(String(d.desde || '').match(/\d+/)?.[0] || 0);
-  if (edad && edad < 15) a.push(`Mostrar jugadores desde los ${edad} años (o la sub-${edad}) es temprano. Antes de la sub-15 lo que más importa es formarse; un agente ni siquiera puede acercarse todavía (lección L9.3).`);
+  if (edad && edad < 15) a.push(`Mostrar jugadores desde los ${edad} años (o la sub-${edad}) es temprano. Antes de la sub-15 lo que más importa es formarse; un agente ni siquiera puede acercarse todavía (lección L5.4).`);
   if (!canales.length) a.push('Escribe los canales que usa el club: torneos de la liga, selección departamental, convocatorias de clubes profesionales.');
   const txt = canales.join(' ') + ' ' + (d.nota || '');
   ALERTAS.forEach(([re, m]) => { if (re.test(txt)) a.push(m); });
@@ -62,9 +62,9 @@ Contacto: el número del club y el acudiente. Nunca el número personal del juga
 
 DESPUÉS DE CADA PRUEBA
 - Se pide al club profesional una respuesta, aunque sea un “no”, y se le cuenta al jugador con cuidado.
-- Si lo seleccionan, se revisan con la familia las condiciones: colegio, alojamiento, transporte, quién lo cuida y qué costos asume cada uno. Un abogado revisa cualquier documento antes de firmar; el contrato profesional de un menor necesita autorización del inspector de trabajo (lección L9.3).
-- Cualquier acuerdo con el club profesional, por escrito y registrado ante la Federación, sin porcentajes de transferencias futuras (lecciones L9.2 y L9.3). El club conserva el expediente de formación.
-- Si firma como profesional, el club pide la indemnización por formación (lección L9.1).
+- Si lo seleccionan, se revisan con la familia las condiciones: colegio, alojamiento, transporte, quién lo cuida y qué costos asume cada uno. Un abogado revisa cualquier documento antes de firmar; el contrato profesional de un menor necesita autorización del inspector de trabajo (lección L5.4).
+- Cualquier acuerdo con el club profesional, por escrito y registrado ante la Federación, sin porcentajes de transferencias futuras (lecciones L5.3 y L5.4). El club conserva el expediente de formación.
+- Si firma como profesional, el club pide la indemnización por formación (lección L5.3).
 - El video se comparte por enlace privado, solo con ese club y para ese fin.
 - Si no queda, sigue en el club con el mismo trato. Un “no” en una prueba no define a un jugador.${d.nota ? '\n\nNota del club: ' + d.nota : ''}${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }

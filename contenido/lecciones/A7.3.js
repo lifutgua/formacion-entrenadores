@@ -32,8 +32,8 @@ export default {
           <div><h4>El que reclama minutos</h4><p>Explica cómo se reparten los minutos y qué debe mejorar para jugar más. Si el club no tiene un criterio escrito, propónlo a la directiva.</p></div>
           <div><h4>El que compara</h4><p>“¿Por qué juega el hijo de fulano?” Nunca hables de otro jugador. Habla solo de su hijo.</p></div>
           <div><h4>El entrenador de tribuna</h4><p>Dos voces confunden al jugador. Dale un rol: aplaudir el esfuerzo.</p></div>
-          <div><h4>El que pelea con todos</h4><p>Insulta al árbitro, a los rivales, a otros papás. El club responde por la conducta de sus seguidores, incluidos los padres (lección L10.1). Las normas para las familias se firman en la inscripción, y sus consecuencias las define la directiva, no tú solo: una reunión, pedirle que no asista por un tiempo o que otro familiar acompañe al jugador. Al jugador nunca se le sanciona por lo que hace su papá.</p></div>
-          <div><h4>El que ya ve un profesional</h4><p>“Mi hijo va para Europa.” Habla de etapas y procesos, con información real sobre las rutas al profesionalismo (capítulo A9). Si menciona un “empresario” que le pidió plata o prometió llevarlo al exterior, es una señal de alerta: aplica el protocolo del club ante ofertas (lección L9.3).</p></div>
+          <div><h4>El que pelea con todos</h4><p>Insulta al árbitro, a los rivales, a otros papás. El club responde por la conducta de sus seguidores, incluidos los padres. Las normas para las familias se firman en la inscripción, y sus consecuencias las define la directiva, no tú solo: una reunión, pedirle que no asista por un tiempo o que otro familiar acompañe al jugador. Al jugador nunca se le sanciona por lo que hace su papá.</p></div>
+          <div><h4>El que ya ve un profesional</h4><p>“Mi hijo va para Europa.” Habla de etapas y procesos, con información real sobre las rutas al profesionalismo (capítulo A9). Si menciona un “empresario” que le pidió plata o prometió llevarlo al exterior, es una señal de alerta: aplica el protocolo del club ante ofertas (lección L5.4).</p></div>
         </div>`
     },
     {
@@ -50,7 +50,7 @@ export default {
     {
       titulo: 'Las vueltas que da la conversación',
       html: `<div class="cards">
-          <div><h4>“Me lo llevo para otro club”</h4><p>No ruegues ni amenaces. “Es su decisión y la respeto. Antes, déjeme contarle lo que le proponemos.” Si se va, se despide bien y sin trabas (lección L3.2).</p></div>
+          <div><h4>“Me lo llevo para otro club”</h4><p>No ruegues ni amenaces. “Es su decisión y la respeto. Antes, déjeme contarle lo que le proponemos.” Si se va, se despide bien y sin trabas (lección L5.2).</p></div>
           <div><h4>Cuando el papá tiene razón</h4><p>Una promesa que no cumpliste, un trato desigual. Reconocerlo te da más autoridad, no menos.</p></div>
           <div><h4>Y el jugador, ¿qué?</h4><p>Sepáralo del conflicto de los adultos: “Lo que pasó lo resolvemos los adultos. Tú sigues contando conmigo.” Háblale a la vista de todos, no a solas.</p></div>
           <div><h4>Si no cumple el acuerdo</h4><p>Recuérdale lo escrito. Si vuelve a pasar, segunda reunión con un directivo; si sigue, se aplican las normas para las familias que firmó en la inscripción. El jugador sigue igual.</p></div>
@@ -59,8 +59,8 @@ export default {
     {
       titulo: 'Cuándo no se negocia',
       html: `<ul>
-          <li><b>Insultos, amenazas o agresión.</b> La conversación termina ahí y el caso pasa a la directiva. Si el club no tiene normas para las familias, este caso es la razón para escribirlas y pedir que se firmen en la inscripción. El reglamento disciplinario (lección L10.3) es para los jugadores y los adultos del club, no para las familias.</li>
-          <li><b>El padre maltrata o humilla a su hijo</b> (gritos, castigos por perder, presión excesiva). Ya no es un conflicto deportivo. No confrontes al papá ni le digas lo que vas a hacer: puede aumentar el riesgo para el niño en la casa. Informa a la directiva y al responsable de protección, que activa la ruta (lecciones I3 y L4.3). El castigo físico y el trato humillante están prohibidos también para los padres (Ley 2089 de 2021, lección L4.2). Si el jugador está en riesgo, ICBF (línea 141) o Policía (123).</li>
+          <li><b>Insultos, amenazas o agresión.</b> La conversación termina ahí y el caso pasa a la directiva. Si el club no tiene normas para las familias, este caso es la razón para escribirlas y pedir que se firmen en la inscripción. El reglamento disciplinario (lección L3.2) es para los jugadores y los adultos del club, no para las familias.</li>
+          <li><b>El padre maltrata o humilla a su hijo</b> (gritos, castigos por perder, presión excesiva). Ya no es un conflicto deportivo. No confrontes al papá ni le digas lo que vas a hacer: puede aumentar el riesgo para el niño en la casa. Informa a la directiva y al responsable de protección, que activa la ruta (lección I3). El castigo físico y el trato humillante están prohibidos también para los padres (Ley 2089 de 2021, lección I3). Si el jugador está en riesgo, ICBF (línea 141) o Policía (123).</li>
           <li><b>Si hay tensión, nunca a solas.</b> Invita al coordinador o a un directivo. Si trabajas solo, reúnete en un lugar visible y avisa antes a alguien de la directiva.</li>
         </ul>
         <div class="cards">
@@ -97,7 +97,7 @@ export default {
       q: 'Durante la reunión, el papá cuenta que a su hijo “le da correa” cada vez que el equipo pierde. ¿Qué haces?',
       o: [
         ['Le adviertes que vas a denunciarlo si lo vuelve a hacer, y sigues con el acuerdo de los minutos.', 0, 'Ya no es un conflicto deportivo, y advertirle puede aumentar el riesgo para el niño en la casa.'],
-        ['Sin confrontarlo, terminas el tema deportivo, informas a la directiva y al responsable de protección, y se activa la ruta; si el jugador está en riesgo, ICBF o Policía.', 1, 'Así es: el maltrato se atiende con la ruta, no con un acuerdo entre adultos, y sin alertar al papá (lecciones I3 y L4.3).'],
+        ['Sin confrontarlo, terminas el tema deportivo, informas a la directiva y al responsable de protección, y se activa la ruta; si el jugador está en riesgo, ICBF o Policía.', 1, 'Así es: el maltrato se atiende con la ruta, no con un acuerdo entre adultos, y sin alertar al papá (lección I3).'],
         ['No es asunto del club lo que pasa en la casa.', 0, 'Lo que afecta a un jugador sí es asunto del club, que tiene el deber de activar la ruta.']
       ]
     }

@@ -23,19 +23,19 @@ export default {
       titulo: 'A dónde va cada conflicto',
       html: `<div class="cards">
           <div><h4>Entre adultos del club</h4><p>Entrenadores, directivos, voluntarios: se conversa y, si hace falta, se media, como en esta lección.</p></div>
-          <div><h4>Dentro de la junta</h4><p>Lo que no se resuelva conversando se decide como dicen los estatutos: en la junta o en la asamblea (lección L2.3).</p></div>
-          <div><h4>Entre jugadores</h4><p>Peleas y faltas van por el reglamento disciplinario interno (lección L10.3). Si hay acoso o violencia, además la ruta de protección. Si comparten colegio, se informa a la familia para que el colegio active su ruta de convivencia escolar (Ley 1620 de 2013).</p></div>
+          <div><h4>Dentro de la junta</h4><p>Lo que no se resuelva conversando se decide como dicen los estatutos: en la junta o en la asamblea (lección L3.2).</p></div>
+          <div><h4>Entre jugadores</h4><p>Peleas y faltas van por el reglamento disciplinario interno (lección L3.2). Si hay acoso o violencia, además la ruta de protección. Si comparten colegio, se informa a la familia para que el colegio active su ruta de convivencia escolar (Ley 1620 de 2013).</p></div>
           <div><h4>Con una familia</h4><p>Con el guion de conversación y las normas para las familias (lección A7.3).</p></div>
-          <div><h4>Con otro club o con el torneo</h4><p>Por la vía de la justicia deportiva y en sus plazos (lecciones L10.1 y L10.2).</p></div>
-          <div><h4>Sospecha sobre la plata</h4><p>Si falta plata o hay gastos sin soporte, no se media: lo revisa el órgano de control del club, si lo tiene (lección L2.3), se informa a la asamblea y, si hay indicios de un delito, se denuncia (lecciones L7.2 y A4.3).</p></div>
-          <div><h4>Riesgo para un jugador</h4><p>No se media ni se “arregla internamente”: se activa la ruta de protección (lecciones L2.3 y L4.3).</p></div>
+          <div><h4>Con otro club o con el torneo</h4><p>Por la vía de la justicia deportiva y en sus plazos.</p></div>
+          <div><h4>Sospecha sobre la plata</h4><p>Si falta plata o hay gastos sin soporte, no se media: lo revisa el órgano de control del club, si lo tiene (lección L3.2), se informa a la asamblea y, si hay indicios de un delito, se denuncia (lección A4.3).</p></div>
+          <div><h4>Riesgo para un jugador</h4><p>No se media ni se “arregla internamente”: se activa la ruta de protección (lecciones L3.2 y I3).</p></div>
         </div>`
     },
     {
       titulo: 'Mediar paso a paso',
       html: `<ol class="ladder">
           <li><div><h4>Preparar</h4><p>Hablar con cada parte por separado. Un lugar neutral y una hora sin prisa, nunca en la cancha ni delante de jugadores.</p></div></li>
-          <li><div><h4>Reglas al empezar</h4><p>Uno habla a la vez, sin interrumpir y con respeto. Lo que se diga ahí queda ahí, con una excepción que se dice desde el principio: si aparece un riesgo para un jugador o un posible delito, la mediación se para y se sigue la ruta de protección (lección L4.3). El objetivo es una salida que sirva al club.</p></div></li>
+          <li><div><h4>Reglas al empezar</h4><p>Uno habla a la vez, sin interrumpir y con respeto. Lo que se diga ahí queda ahí, con una excepción que se dice desde el principio: si aparece un riesgo para un jugador o un posible delito, la mediación se para y se sigue la ruta de protección (lección I3). El objetivo es una salida que sirva al club.</p></div></li>
           <li><div><h4>Cada uno cuenta</h4><p>Quien media escucha y resume: “Lo que te molesta es… ¿es así?”. Sentirse escuchado baja la tensión.</p></div></li>
           <li><div><h4>De lo que piden a lo que necesitan</h4><p>Detrás de cada posición hay una necesidad. La tesorera necesita que la compra sea transparente; el coordinador, que los uniformes lleguen a tiempo. Las dos cosas caben.</p></div></li>
           <li><div><h4>Opciones</h4><p>Se buscan entre todos, sin descartar ninguna al principio: por ejemplo, dos cotizaciones rápidas esta misma semana.</p></div></li>
@@ -47,9 +47,9 @@ export default {
       titulo: 'Quién media',
       html: `<ul>
           <li>Alguien que no esté involucrado y a quien las dos partes respeten. No un directivo que tenga interés en el resultado.</li>
-          <li>Puede ser alguien de fuera del club, como un profesor o un líder comunal, igual que en la comisión disciplinaria (lección L2.3).</li>
+          <li>Puede ser alguien de fuera del club, como un profesor o un líder comunal, igual que en la comisión disciplinaria (lección L3.2).</li>
           <li>Quien media no decide quién tiene la razón: ayuda a que las partes lleguen a un acuerdo.</li>
-          <li>Si es un desacuerdo sobre la plata, lo que más calma son las cuentas claras: soportes, dos firmas y rendición de cuentas (lecciones L7.2, A1.2 y A4.3). Y para que no se repita, una regla de compras aprobada por la junta: cuántas cotizaciones se piden según el monto y quién aprueba una compra urgente.</li>
+          <li>Si es un desacuerdo sobre la plata, lo que más calma son las cuentas claras: soportes, dos firmas y rendición de cuentas (lecciones L2.3, A1.2 y A4.3). Y para que no se repita, una regla de compras aprobada por la junta: cuántas cotizaciones se piden según el monto y quién aprueba una compra urgente.</li>
           <li>Si el conflicto involucra a una familia wayuu, pregúntale si prefiere que participe una autoridad tradicional o un palabrero (pütchipü’ü), la figura propia de su sistema para resolver conflictos.</li>
           <li>El acuerdo de una mediación interna es un acuerdo del club. Si la mediación interna no funciona, en muchos municipios hay conciliadores en equidad y casas de justicia; el acta de una conciliación tiene efectos legales (Ley 2220 de 2022), útil sobre todo en conflictos de plata con terceros.</li>
         </ul>`
@@ -92,8 +92,8 @@ export default {
       q: 'En una mediación entre dos entrenadores, uno cuenta que el otro agarró a un jugador del cuello y lo sacudió. ¿Qué haces?',
       o: [
         ['Sigues con la mediación: es parte del conflicto entre ellos.', 0, 'Un posible maltrato a un jugador no se media.'],
-        ['Paras la mediación, informas al responsable de protección y el entrenador se aparta del contacto con los jugadores como medida preventiva.', 1, 'Correcto: es una señal de maltrato y se sigue la ruta de protección (lección L4.3).'],
-        ['Le pides que se disculpe con el jugador y cierras el tema.', 0, 'Una disculpa no reemplaza la ruta de protección. Nada de esto se arregla internamente (lección L2.3).']
+        ['Paras la mediación, informas al responsable de protección y el entrenador se aparta del contacto con los jugadores como medida preventiva.', 1, 'Correcto: es una señal de maltrato y se sigue la ruta de protección (lección I3).'],
+        ['Le pides que se disculpe con el jugador y cierras el tema.', 0, 'Una disculpa no reemplaza la ruta de protección. Nada de esto se arregla internamente (lección L3.2).']
       ]
     }
   ],

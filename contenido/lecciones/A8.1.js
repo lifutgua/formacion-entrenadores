@@ -37,8 +37,8 @@ export default {
           <li><div><h4>Acércate caminando</h4><p>El zoom del celular pierde calidad. Mejor acercarse, sin meterse en la cancha ni distraer el juego.</p></div></li>
           <li><div><h4>Horizontal o vertical</h4><p>Horizontal para las fotos del equipo y las publicaciones de Facebook; vertical para las historias y los videos cortos.</p></div></li>
           <li><div><h4>Videos cortos y quietos</h4><p>Por ejemplo, de 15 a 30 segundos, con el celular firme y las dos manos. Si alguien habla, acércate para que se oiga.</p></div></li>
-          <li><div><h4>Edición sencilla</h4><p>El editor del celular basta: recortar, enderezar y subir la luz. Sin filtros fuertes ni primeros planos innecesarios de los jugadores (lección L6.3).</p></div></li>
-          <li><div><h4>Sin ubicación</h4><p>Desactiva en la cámara del celular la opción de guardar la ubicación en las fotos, y no etiquetes el lugar al publicar desde un viaje o un alojamiento (lección L6.3).</p></div></li>
+          <li><div><h4>Edición sencilla</h4><p>El editor del celular basta: recortar, enderezar y subir la luz. Sin filtros fuertes ni primeros planos innecesarios de los jugadores (lección L4.2).</p></div></li>
+          <li><div><h4>Sin ubicación</h4><p>Desactiva en la cámara del celular la opción de guardar la ubicación en las fotos, y no etiquetes el lugar al publicar desde un viaje o un alojamiento (lección L4.2).</p></div></li>
         </ol>
         <p class="tip">Sube las fotos con wifi para ahorrar datos, guarda las que sirven en la carpeta del club y bórralas del celular personal (lección A3.2). Las fotos de jugadores sin autorización de imagen no se guardan para publicar. Las de las jugadoras, como las de todos, solo deportivas: nunca poses o ángulos que las sexualicen (lección A6.3).</p>`
     },
@@ -46,9 +46,9 @@ export default {
       titulo: 'Un texto que sirve',
       html: `<ul>
           <li>Corto, y lo importante primero: qué pasó, cuándo o qué tiene que hacer la familia.</li>
-          <li>Solo nombre de pila o número de camiseta, nunca con el colegio o el barrio (lección L6.3).</li>
+          <li>Solo nombre de pila o número de camiseta, nunca con el colegio o el barrio (lección L4.2).</li>
           <li>Muestra el proceso, no solo el marcador: lo que el equipo está aprendiendo, el esfuerzo, el compañerismo.</li>
-          <li>Respeta al rival y al árbitro, aunque se haya perdido. Los rivales también son menores, y el club responde por lo que publica (lección L10.1). Los reclamos van por escrito y a tiempo, no en redes (lección L10.2).</li>
+          <li>Respeta al rival y al árbitro, aunque se haya perdido. Los rivales también son menores, y el club responde por lo que publica. Los reclamos van por escrito y a tiempo, no en redes.</li>
           <li>Termina con una invitación clara: “Inscripciones por el número del club”, no con el número personal de un entrenador.</li>
           <li>Para la música de los videos, usa la biblioteca de la red social. Con canciones ajenas, la red puede silenciar o bajar el video.</li>
           <li>Nada de sorteos ni concursos de azar en las redes del club, aunque sean gratis (lección A8.2), ni contenido de campañas o candidatos (lección A5.2).</li>
@@ -58,11 +58,11 @@ export default {
     {
       titulo: 'Comentarios, mensajes y errores',
       html: `<div class="cards">
-          <div><h4>Mensajes de jugadores</h4><p>La cuenta del club no sigue ni escribe por privado a los jugadores. Nada de chats privados entre adultos y jugadores (lección L4.1). Si un jugador escribe, se le da la información general y se le pide que su familia escriba al número del club.</p></div>
+          <div><h4>Mensajes de jugadores</h4><p>La cuenta del club no sigue ni escribe por privado a los jugadores. Nada de chats privados entre adultos y jugadores (lección L3.2). Si un jugador escribe, se le da la información general y se le pide que su familia escriba al número del club.</p></div>
           <div><h4>Cuentas de los jugadores</h4><p>Las redes sociales piden una edad mínima, por lo general 13 años, en sus condiciones. No etiquetes las cuentas personales de los jugadores, y no les pidas participar en dinámicas de las redes.</p></div>
           <div><h4>Críticas</h4><p>Una crítica respetuosa se responde una vez, con calma, y se invita a hablar en privado con el número del club. Nunca se discute en público.</p></div>
-          <div><h4>Insultos y burlas</h4><p>Se ocultan o se borran, y se bloquea a quien los escribió. Facebook e Instagram permiten ocultar automáticamente los comentarios con ciertas palabras: configúralo con las más comunes. Si hay acoso a un jugador, se informa al responsable de protección (lección L4.3).</p></div>
-          <div><h4>Si el club se equivoca</h4><p>Se baja la publicación de inmediato, se avisa a la familia y se corrige lo que falló. Si la familia o el jugador piden bajar una foto, se baja (lección L6.3).</p></div>
+          <div><h4>Insultos y burlas</h4><p>Se ocultan o se borran, y se bloquea a quien los escribió. Facebook e Instagram permiten ocultar automáticamente los comentarios con ciertas palabras: configúralo con las más comunes. Si hay acoso a un jugador, se informa al responsable de protección (lección I3).</p></div>
+          <div><h4>Si el club se equivoca</h4><p>Se baja la publicación de inmediato, se avisa a la familia y se corrige lo que falló. Si la familia o el jugador piden bajar una foto, se baja (lección L4.2).</p></div>
         </div>`
     }
   ],
@@ -77,9 +77,9 @@ export default {
     {
       q: 'El equipo perdió 1 a 0 con un penal dudoso en el último minuto. ¿Qué publica el club?',
       o: [
-        ['“Perdimos 1 a 0 con un penal que nadie vio. Así no se puede competir.”', 0, 'Es una crítica pública al árbitro: el club responde por lo que publica (lección L10.1). Si hay algo que reclamar, va por escrito y a tiempo (L10.2).'],
+        ['“Perdimos 1 a 0 con un penal que nadie vio. Así no se puede competir.”', 0, 'Es una crítica pública al árbitro: el club responde por lo que publica. Si hay algo que reclamar, va por escrito y a tiempo.'],
         ['Una foto del equipo saludando al rival: “Hoy no se dio. El martes volvemos a entrenar”.', 1, 'Correcto: muestra al equipo con dignidad y sin atacar a nadie.'],
-        ['El video del arquero llorando: “Así se siente dejarlo todo en la cancha”.', 0, 'Aunque sea emotivo, expone a un menor en un mal momento. Eso no se publica (lección L6.3).']
+        ['El video del arquero llorando: “Así se siente dejarlo todo en la cancha”.', 0, 'Aunque sea emotivo, expone a un menor en un mal momento. Eso no se publica (lección L4.2).']
       ]
     },
     {
@@ -93,7 +93,7 @@ export default {
     {
       q: 'Un jugador de 12 años escribe por mensaje privado a la cuenta del club para preguntar por la próxima convocatoria. ¿Qué haces?',
       o: [
-        ['Le respondes por privado con todos los detalles: es solo información.', 0, 'Aunque la intención sea buena, se abre un chat privado entre un adulto y un menor (lección L4.1).'],
+        ['Le respondes por privado con todos los detalles: es solo información.', 0, 'Aunque la intención sea buena, se abre un chat privado entre un adulto y un menor (lección L3.2).'],
         ['Le das la información general y le pides que su familia escriba al número del club.', 1, 'Correcto: el jugador recibe respuesta y la conversación sigue con su familia.'],
         ['Lo sigues desde la cuenta del club para tenerlo al tanto.', 0, 'La cuenta del club no sigue a los jugadores, y a esa edad muchas redes ni siquiera permiten tener cuenta.']
       ]

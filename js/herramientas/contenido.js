@@ -84,7 +84,7 @@ Sesión semanal para elegir fotos y escribir los textos: ${v(d.sesion, '[día y 
 CALENDARIO
 ${p && p.filas.length ? p.filas.map(f => `${f.nombre} ${f.dia}\n${f.items.map(x => '   - ' + x).join('\n')}`).join('\n') : '[Elige el mes, los días y los temas]'}
 ${p ? `\nPublicaciones planeadas: ${p.posts}${p.patro ? ` (${p.patro} de patrocinadores)` : ''}.` : ''}
-Cada publicación pasa por la revisión antes de publicar (lección A8.1) y por las reglas de la lección L6.3.
+Cada publicación pasa por la revisión antes de publicar (lección A8.1) y por las reglas de la lección L4.2.
 Si un día no hay foto buena, no se publica: es mejor saltar un día que publicar cualquier cosa.
 
 AL FINAL DEL MES

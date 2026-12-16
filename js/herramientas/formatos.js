@@ -50,9 +50,9 @@ Teléfono: ______________  Otro contacto de emergencia: ______________
 Personas autorizadas para recoger al jugador: ${linea}
 ☐ Autorizo que el jugador se vaya solo al terminar, según la política del club (firma del acudiente): ______
 
-SE ADJUNTA PARA AFILIAR (lección L3.2)
-☐ Copia del documento  ☐ Certificado de EPS  ☐ Certificado médico  ☐ Autorización de datos e imagen firmada (lección L6.2)
-La ficha de salud es voluntaria y va aparte, en sobre cerrado (lección L5.1).
+SE ADJUNTA PARA AFILIAR (lección L4.2)
+☐ Copia del documento  ☐ Certificado de EPS  ☐ Certificado médico  ☐ Autorización de datos e imagen firmada (lección L4.2)
+La ficha de salud es voluntaria y va aparte, en sobre cerrado (lección L4.2).
 
 SOLICITUD DE AFILIACIÓN
 Como representante legal del jugador, solicito su afiliación al club, me comprometo a cumplir la Ley 181 de 1995 y el Decreto Ley 1228 de 1995, y acepto las normas antidopaje.
@@ -93,12 +93,12 @@ Forma de pago: ☐ Efectivo  ☐ Transferencia a la cuenta del club
 Recibió (nombre y firma): ${linea}
 
 Original para quien paga · Copia para el club, con el mismo número.
-Los recibos van en orden y ninguno se arranca: si uno se daña, se anula y se guarda (lección L7.2).
+Los recibos van en orden y ninguno se arranca: si uno se daña, se anula y se guarda (lección L2.3).
 
 ────────────────────────
 
 COMPROBANTE INTERNO DE PAGO N.º ______ · ${club}
-(No reemplaza la factura ni el documento soporte; lección L7.3)
+(No reemplaza la factura ni el documento soporte)
 Fecha: ______
 Pagado a: ${linea}  Documento: ______________
 Concepto: ${linea}
@@ -135,7 +135,7 @@ Qué ______________  Quién ______________  Para cuándo ______
 
 Firma de quien preside: ${linea}   Firma de quien escribe el acta: ${linea}
 
-Las actas de la junta y de la asamblea siguen lo que dicen los estatutos (lección L2.3). Numéralas por órgano (junta, asamblea) y guárdalas en orden en la carpeta del club: las actas de elección se presentan para actualizar el reconocimiento (lección L2.2).`;
+Las actas de la junta y de la asamblea siguen lo que dicen los estatutos (lección L3.3). Numéralas por órgano (junta, asamblea) y guárdalas en orden en la carpeta del club: las actas de elección se presentan para actualizar el reconocimiento (lección L2.2).`;
 }
 
 function inventario(club) {

@@ -23,7 +23,7 @@ export function texto(d, usuario) {
   const difusion = DIFUSION.filter(x => d[x.id] === 'si').map(x => '• ' + x.t);
   const a = [];
   if (ninos && adultos && adultos < necesarios) a.push(`Para ${ninos} niños hacen falta al menos ${necesarios} adultos verificados (como referencia, uno por cada ${porAdulto} niños${d.pequenos === 'si' ? ', porque hay niños de 5 o 6 años' : ''}). Hoy hay ${adultos}: busca más adultos o baja el cupo.`);
-  if (adultos === 1) a.push('Con un solo adulto, nadie puede atender una lesión sin dejar al grupo solo, y se rompe la regla de no quedar a solas con un niño (lección L4.1). Busca un segundo adulto.');
+  if (adultos === 1) a.push('Con un solo adulto, nadie puede atender una lesión sin dejar al grupo solo, y se rompe la regla de no quedar a solas con un niño (lección L3.2). Busca un segundo adulto.');
   if (/campeon|ganar|torneo|competir|resultado|tabla|posicion/i.test((d.objetivo || '') + (d.metodo || ''))) a.push('El plan habla de torneos, tablas o ganar. En iniciación, el objetivo es que los niños disfruten, aprendan a moverse y quieran volver: mejor festivales donde todos juegan.');
   if (!d.vinculo) a.push('Decide si los niños se afilian al club o participan en un programa, y confirma que la póliza los cubre.');
   if (!d.inclusion) a.push('Falta cómo entra un niño cuya familia no puede pagar (lección A1.1).');
@@ -37,8 +37,8 @@ QUIÉNES Y CUÁNDO
 • Edades: ${v(d.edades, '[ej.: 5 a 8 años, niñas y niños juntos]')}
 • Días y horario: ${v(d.horario, '[ej.: sábados de 8 a 9:30 a. m.]')}
 • Lugar: ${v(d.lugar, '[cancha]')}
-• Cupo: ${ninos || '[número]'} niños con ${adultos || '[número]'} adultos verificados (lección L4.1)${ninos ? ` · referencia: al menos ${necesarios}` : ''}
-• Los niños: ${v(d.vinculo, '[se afilian al club (lección L3.2) o participan en un programa del club]')}
+• Cupo: ${ninos || '[número]'} niños con ${adultos || '[número]'} adultos verificados (lección L3.2)${ninos ? ` · referencia: al menos ${necesarios}` : ''}
+• Los niños: ${v(d.vinculo, '[se afilian al club (lección L4.2) o participan en un programa del club]')}
 
 CÓMO SE TRABAJA
 ${v(d.metodo, '[Juegos con balón, partidos reducidos, todos juegan el mismo tiempo, sin tablas de posiciones]')}
@@ -54,9 +54,9 @@ CÓMO LA DAMOS A CONOCER
 ${difusion.length ? difusion.join('\n') : '[Elige]'}
 
 ANTES DE EMPEZAR
-• Inscripción con los datos necesarios y las autorizaciones de cada familia (lecciones L6.1, L6.2 y A3.1); la ficha de salud es voluntaria (lección L5.1).
-• Si se afilian: los requisitos de la lección L3.2 y el aviso al municipio en cinco días.
-• Póliza que cubra expresamente a los niños de la escuela (lección L5.2) y botiquín (lección I4).
+• Inscripción con los datos necesarios y las autorizaciones de cada familia (lecciones L4.2 y A3.1); la ficha de salud es voluntaria (lección L4.2).
+• Si se afilian: los requisitos y el documento de afiliación de la lección L4.2.
+• Póliza que cubra expresamente a los niños de la escuela y botiquín (lección I4).
 • Lista de quién recoge a cada niño (lección A2.3).
 Responsable: ${v(d.responsable, '[quién coordina la escuela]')}${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }

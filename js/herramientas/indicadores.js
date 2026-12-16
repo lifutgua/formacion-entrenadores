@@ -8,10 +8,10 @@ import { esc } from '../ui.js';
 export const INDICADORES = [
   { id: 'i1', t: 'Permanencia: % de jugadores que siguen desde el inicio de la temporada', tipo: 'pct', ref: 80, leccion: 'A7.1', mejora: 'Diagnóstico de permanencia y criterio de minutos' },
   { id: 'i2', t: 'Asistencia promedio a los entrenamientos (%)', tipo: 'pct', ref: 75, leccion: 'A3.1', mejora: 'Formato de asistencia y llamada tras dos faltas seguidas' },
-  { id: 'i3', t: 'Reconocimiento deportivo, afiliación a la liga y obligaciones tributarias al día', tipo: 'sino', leccion: 'L2.2, L3.1 y L7.1', mejora: 'Calendario de vencimientos y calendario tributario del club' },
-  { id: 'i4', t: 'Adultos con contacto con jugadores verificados en los últimos cuatro meses (%)', tipo: 'pct', ref: 100, leccion: 'L4.1', mejora: 'Registro de adultos verificados' },
-  { id: 'i5', t: 'Ruta de protección escrita, con responsable y suplente', tipo: 'sino', leccion: 'I3 y L4.3', mejora: 'Protocolo del club ante un caso' },
-  { id: 'i6', t: 'Jugadores con autorización de datos e imagen firmada (%)', tipo: 'pct', ref: 100, leccion: 'L6.2', mejora: 'Formato de autorización' },
+  { id: 'i3', t: 'Reconocimiento deportivo, afiliación a la liga y obligaciones tributarias al día', tipo: 'sino', leccion: 'L2.2, L4.1 y L2.3', mejora: 'Calendario de vencimientos y calendario tributario del club' },
+  { id: 'i4', t: 'Adultos con contacto con jugadores verificados en los últimos cuatro meses (%)', tipo: 'pct', ref: 100, leccion: 'L3.2', mejora: 'Registro de adultos verificados' },
+  { id: 'i5', t: 'Ruta de protección escrita, con responsable y suplente', tipo: 'sino', leccion: 'I3', mejora: 'Protocolo del club ante un caso' },
+  { id: 'i6', t: 'Jugadores con autorización de datos e imagen firmada (%)', tipo: 'pct', ref: 100, leccion: 'L4.2', mejora: 'Formato de autorización' },
   { id: 'i7', t: 'Familias al día con las mensualidades (%)', tipo: 'pct', ref: 80, leccion: 'A4.2', mejora: 'Política de pagos' },
   { id: 'i8', t: 'Ingresos que no vienen de mensualidades (% del presupuesto)', tipo: 'pct', ref: 30, leccion: 'A5.1', mejora: 'Plan de ingresos propios' },
   { id: 'i9', t: 'Rendición de cuentas a las familias en el último semestre', tipo: 'sino', leccion: 'A4.3', mejora: 'Rendición de cuentas en una página' },
@@ -52,7 +52,7 @@ Periodo: ${v(d.periodo, '[periodo]')} · Evaluó: ${v(d.quien, '[quiénes]')}
 ${filas.map((f, i) => `${String(i + 1).padStart(2, ' ')}. ${f.x.t}
     ${f.e === null ? '· Sin dato' : SIMBOLO[f.e]} · ${f.x.tipo === 'sino' ? (f.val === 'si' ? 'Sí' : f.val === 'no' ? 'No' : '—') : (f.val ? f.val + ' %' : '—') + ' (referencia: ' + f.x.ref + ' %)'}`).join('\n')}
 
-${medidos.length ? `Cumple ${medidos.filter(f => f.e === 2).length} de ${medidos.length} indicadores medidos (${pct} %).` : 'Todavía no hay indicadores medidos.'}${d.antes ? `\nEn la evaluación anterior cumplía ${d.antes}.` : ''}${d.becas ? `\nJugadores con beca o descuento del club: ${d.becas}. Nadie queda por fuera por una deuda (lecciones L3.2 y A4.2).` : ''}${extras.length ? '\n\nINDICADORES ADICIONALES\n' + extras.join('\n') : ''}
+${medidos.length ? `Cumple ${medidos.filter(f => f.e === 2).length} de ${medidos.length} indicadores medidos (${pct} %).` : 'Todavía no hay indicadores medidos.'}${d.antes ? `\nEn la evaluación anterior cumplía ${d.antes}.` : ''}${d.becas ? `\nJugadores con beca o descuento del club: ${d.becas}. Nadie queda por fuera por una deuda (lecciones L4.2 y A4.2).` : ''}${extras.length ? '\n\nINDICADORES ADICIONALES\n' + extras.join('\n') : ''}
 
 LO PRIMERO QUE VAMOS A MEJORAR
 ${prioridad.length ? prioridad.map((f, i) => `${i + 1}. ${f.x.t.split(':')[0].replace(/ \(.*\)$/, '')}: ${f.x.mejora} (${/ y |,/.test(f.x.leccion) ? 'lecciones' : 'lección'} ${f.x.leccion}).

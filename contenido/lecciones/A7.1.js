@@ -33,11 +33,11 @@ export default {
       titulo: 'Medir y preguntar',
       html: `<ol class="ladder">
           <li><div><h4>Cuenta</h4><p>Cuántos jugadores tenía cada categoría al inicio y cuántos siguen. Con la lista de asistencia (lección A3.1) basta. Los que pasaron a otra categoría del club no son salidas, y las mudanzas se cuentan aparte, porque no dependen del club. Si una categoría pierde muchos más que las otras, el problema está ahí.</p></div></li>
-          <li><div><h4>Pregunta</h4><p>Llama a las familias que se fueron poco después de la salida, antes de suprimir sus datos de contacto (lección L6.1). Pregunta si tienen unos minutos y, si no quieren hablar, agradece y no insistas. No es para convencerlas, sino para aprender: “¿qué fue lo que más pesó?”. Que llame alguien distinto al entrenador, para que puedan hablar con libertad.</p></div></li>
+          <li><div><h4>Pregunta</h4><p>Llama a las familias que se fueron poco después de la salida, antes de suprimir sus datos de contacto (lección L4.2). Pregunta si tienen unos minutos y, si no quieren hablar, agradece y no insistas. No es para convencerlas, sino para aprender: “¿qué fue lo que más pesó?”. Que llame alguien distinto al entrenador, para que puedan hablar con libertad.</p></div></li>
           <li><div><h4>Cuenta los motivos, no los nombres</h4><p>Para el diagnóstico solo importa cuántos se fueron por cada motivo. Los comentarios de una familia sobre un entrenador se tratan con reserva.</p></div></li>
           <li><div><h4>Actúa sobre lo que depende del club</h4><p>Empieza por el motivo más frecuente que el club puede cambiar. Por ejemplo, si son los pocos minutos, el club puede escribir un criterio de minutos para las categorías formativas: cuánto juega como mínimo cada jugador convocado, según su edad, y qué se tiene en cuenta (asistencia, actitud). Se explica a las familias al inicio de la temporada. El método para repartir los minutos se ve en el bloque Deportivo.</p></div></li>
         </ol>
-        <p>Cuando un jugador se va, actualiza el listado de afiliados del club (lección L3.2) y suprime los datos que ya no se necesitan (lección L6.1).</p>
+        <p>Cuando un jugador se va, actualiza el listado de afiliados del club (lección L4.2) y suprime los datos que ya no se necesitan (lección L4.2).</p>
         <p class="tip">No esperes a que se vayan para preguntar: una vez al año, una encuesta corta y anónima a las familias (tres o cuatro preguntas: qué les gusta, qué cambiarían, si recomendarían el club) muestra los problemas a tiempo.</p>`
     },
     {
@@ -49,7 +49,7 @@ export default {
           <li>Frases como “ya no me gusta” o “el profe no me tiene en cuenta”.</li>
         </ul>
         <p>Ante una señal, el entrenador habla con el jugador y alguien del club llama a la familia esa misma semana. Muchas salidas se evitan con una conversación a tiempo.</p>
-        <p class="tip">Si el jugador cuenta que lo tratan mal un adulto o sus compañeros, ya no es solo un tema de permanencia: aplica el reglamento del club (lección L10.3) y, si hay maltrato, la ruta de protección (lecciones I3 y L4.3).</p>`
+        <p class="tip">Si el jugador cuenta que lo tratan mal un adulto o sus compañeros, ya no es solo un tema de permanencia: aplica el reglamento del club (lección L3.2) y, si hay maltrato, la ruta de protección (lección I3).</p>`
     }
   ],
 

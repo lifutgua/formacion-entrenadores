@@ -23,10 +23,10 @@ export default {
       titulo: 'Diez formas de generar ingresos',
       html: `<div class="cards">
           <div><h4>1. Festival o torneo propio</h4><p>Inscripción por equipo, venta de comida y un patrocinador del evento. Pregunta en la alcaldía si necesitas permiso y plan de emergencias para el número de personas que esperas.</p></div>
-          <div><h4>2. Escuela de vacaciones</h4><p>Cupos en junio o diciembre para niños que no son del club. Como no los conoces, lo mínimo: inscripción y autorizaciones de cada familia (datos, imagen, quién recoge), adultos verificados y suficientes para el número de niños (lección L4.1), una póliza que los cubra (lección L5.2) y los protocolos de calor y de salida (lección A2.3).</p></div>
-          <div><h4>3. Artículos del club</h4><p>Camisetas, gorras o termos con el escudo. Antes, consulta con el contador el IVA y la factura (lección L7.2).</p></div>
+          <div><h4>2. Escuela de vacaciones</h4><p>Cupos en junio o diciembre para niños que no son del club. Como no los conoces, lo mínimo: inscripción y autorizaciones de cada familia (datos, imagen, quién recoge), adultos verificados y suficientes para el número de niños (lección L3.2), una póliza que los cubra y los protocolos de calor y de salida (lección A2.3).</p></div>
+          <div><h4>3. Artículos del club</h4><p>Camisetas, gorras o termos con el escudo. Antes, consulta con el contador el IVA y la factura.</p></div>
           <div><h4>4. Venta de comida</h4><p>En partidos y eventos, con los permisos de la alcaldía y personas con curso de manipulación de alimentos, que suele pedir la secretaría de salud.</p></div>
-          <div><h4>5. Rifas y bingos</h4><p>Solo con autorización previa: son juegos de suerte y azar. Los sorteos en redes también, aunque sean gratis (lección A8.2). El premio de una rifa paga impuesto de ganancia ocasional, y puede haber que hacer retención (lección L7.2).</p></div>
+          <div><h4>5. Rifas y bingos</h4><p>Solo con autorización previa: son juegos de suerte y azar. Los sorteos en redes también, aunque sean gratis (lección A8.2). El premio de una rifa paga impuesto de ganancia ocasional, y puede haber que hacer retención.</p></div>
           <div><h4>6. Evento social</h4><p>Un bazar, un compartir o una noche cultural con la comunidad. Si hay venta de licor para adultos, en un espacio y un horario sin jugadores menores, y con los permisos correspondientes.</p></div>
           <div><h4>7. Padrinos</h4><p>Una persona o un negocio cubre la cuota de un jugador, sin necesidad de saber quién es ni su situación familiar (lección A4.2).</p></div>
           <div><h4>8. Donaciones</h4><p>En dinero o en especie, siempre con recibo. Lo que llega en especie se anota en el inventario (lección A3.1) y, si es grande, en la rendición de cuentas (lección A4.3).</p></div>
@@ -50,7 +50,7 @@ export default {
           <li>No se le pone a una familia una “cuota” de boletas o de ventas como condición para que su hijo juegue.</li>
           <li>Sin licor en actividades donde estén los jugadores menores.</li>
         </ul>
-        <p class="tip">Si tu club no tiene personería, igual puede hacer muchas de estas actividades, pero no puede recibir recursos públicos (lección L1.2) ni dar certificados de donación (lección L7.2).</p>`
+        <p class="tip">Si tu club no tiene personería, igual puede hacer muchas de estas actividades, pero no puede recibir recursos públicos (lección L1.2) ni dar certificados de donación (lección L2.3).</p>`
     }
   ],
 
@@ -65,7 +65,7 @@ export default {
       q: 'Para el viaje a la final, el club quiere hacer una rifa de una moto en dos semanas. ¿Qué es lo primero?',
       o: [
         ['Imprimir las boletas y repartirlas entre los jugadores.', 0, 'Sin autorización, la rifa es ilegal, y los jugadores no deben ser los vendedores.'],
-        ['Pedir la autorización previa a la entidad que corresponda y ver si alcanza el tiempo; si no, buscar otra actividad.', 1, 'Correcto: las rifas solo se hacen con autorización previa (lección L7.2).'],
+        ['Pedir la autorización previa a la entidad que corresponda y ver si alcanza el tiempo; si no, buscar otra actividad.', 1, 'Correcto: las rifas solo se hacen con autorización previa.'],
         ['Hacerla “entre conocidos” para no necesitar permiso.', 0, 'Una rifa entre conocidos sigue siendo una rifa y necesita autorización.']
       ]
     },
@@ -73,7 +73,7 @@ export default {
       q: 'Un directivo propone que cada familia venda 20 boletas, y que el jugador cuya familia no las venda no viaje. ¿Qué respondes?',
       o: [
         ['Es justo: todos deben aportar.', 0, 'Condicionar el viaje a las ventas deja por fuera a los jugadores de las familias con menos recursos.'],
-        ['Que se invite a las familias a ayudar, pero ningún jugador queda por fuera por lo que su familia pueda vender.', 1, 'Así es: es la misma regla que con las cuotas (lecciones A4.2 y L7.2).'],
+        ['Que se invite a las familias a ayudar, pero ningún jugador queda por fuera por lo que su familia pueda vender.', 1, 'Así es: es la misma regla que con las cuotas (lecciones A4.2 y L3.1).'],
         ['Que vendan los jugadores en la calle, así no se carga a las familias.', 0, 'Los jugadores menores no deben salir a vender para el club.']
       ]
     },

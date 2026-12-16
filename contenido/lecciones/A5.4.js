@@ -32,7 +32,7 @@ export default {
       titulo: 'Lo que suelen pedir',
       html: `<ol class="ladder">
           <li><div><h4>Papeles del club</h4><p>Personería jurídica (sin ella no se pueden recibir recursos públicos, lección L1.2) con el certificado de existencia y representación reciente que expide la Gobernación, RUT, reconocimiento deportivo vigente (lección L2.2) y cuenta bancaria a nombre del club. Muchas convocatorias piden una cuenta exclusiva para los recursos del proyecto.</p></div></li>
-          <li><div><h4>Papeles del representante</h4><p>Documento de identidad y, casi siempre, los antecedentes de Procuraduría, Contraloría y Policía y el registro de medidas correctivas. Para proyectos con niños, cada vez más piden la consulta del registro de inhabilidades del equipo (lección L4.1). Revisa en cada convocatoria cuáles piden.</p></div></li>
+          <li><div><h4>Papeles del representante</h4><p>Documento de identidad y, casi siempre, los antecedentes de Procuraduría, Contraloría y Policía y el registro de medidas correctivas. Para proyectos con niños, cada vez más piden la consulta del registro de inhabilidades del equipo (lección L3.2). Revisa en cada convocatoria cuáles piden.</p></div></li>
           <li><div><h4>Pruebas de lo que hace el club</h4><p>Listado de categorías y número de jugadores (sin datos personales si no los piden), fotos autorizadas, informes y la rendición de cuentas o los estados financieros (lección A4.3).</p></div></li>
           <li><div><h4>El proyecto</h4><p>Qué problema se atiende, qué se va a hacer, con quiénes, cuánto cuesta, qué aporta el club (también en especie: cancha, voluntarios, material, lección A4.1) y cómo se va a mostrar el resultado.</p></div></li>
         </ol>`
@@ -71,17 +71,17 @@ export default {
     grupos: [
       { nombre: 'Papeles del club', items: [
         { t: 'Personería jurídica vigente y certificado de existencia y representación reciente.', nota: 'Lo expide la Gobernación; sin personería no se reciben recursos públicos (lección L1.2).' },
-        { t: 'RUT actualizado a nombre del club.', nota: 'Lección L7.1.' },
+        { t: 'RUT actualizado a nombre del club.', nota: 'Lección L2.3.' },
         { t: 'Reconocimiento deportivo vigente.', nota: 'Lección L2.2.' },
         { t: 'Cuenta bancaria a nombre del club, con certificación reciente.', nota: 'Algunas convocatorias piden una cuenta exclusiva para el proyecto.' }
       ] },
       { nombre: 'Papeles del representante', items: [
         { t: 'Copia del documento y antecedentes al día: Procuraduría, Contraloría, Policía y medidas correctivas.', nota: 'Revisa cuáles pide cada convocatoria.' },
-        { t: 'Consulta del registro de inhabilidades del equipo que trabajará con los niños.', nota: 'Lección L4.1.' }
+        { t: 'Consulta del registro de inhabilidades del equipo que trabajará con los niños.', nota: 'Lección L3.2.' }
       ] },
       { nombre: 'Pruebas de lo que hace el club', items: [
         { t: 'Listado de categorías y número de jugadores por categoría.', nota: 'Sin datos personales si no los piden.' },
-        { t: 'Fotos autorizadas de actividades y un informe de la última temporada.', nota: 'Lección L6.2.' },
+        { t: 'Fotos autorizadas de actividades y un informe de la última temporada.', nota: 'Lección L4.2.' },
         { t: 'Rendición de cuentas o estados financieros del último año.', nota: 'Lección A4.3; con el contador si hay personería.' },
         { t: 'Certificación de experiencia: informes de las temporadas anteriores.', nota: 'Sirve para demostrar idoneidad (Decreto 092 de 2017, art. 3).' }
       ] },

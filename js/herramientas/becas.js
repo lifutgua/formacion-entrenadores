@@ -52,11 +52,11 @@ Por cada una: qué cubre la beca (matrícula completa o un porcentaje), qué pro
 
 DOCUMENTOS
 ${docs.map(x => `${d[x.id] === 'si' ? '[x]' : '[ ]'} ${x.t}`).join('\n')}
-Listos: ${tiene.length} de ${docs.length}. Los documentos los guarda la familia; el club guarda solo copia de lo que expide (lección L6.1).
+Listos: ${tiene.length} de ${docs.length}. Los documentos los guarda la familia; el club guarda solo copia de lo que expide (lección L4.2).
 
 LO QUE HACE EL CLUB
 - Expide su constancia y la carta del entrenador, y ayuda a pedir el certificado de la liga.
-- Ayuda con el video, con autorización de la familia (lección L6.3).
+- Ayuda con el video, con autorización de la familia (lección L4.2).
 - No cobra, no promete becas y no decide por la familia.${d.nota ? '\n\nNota: ' + d.nota : ''}${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 

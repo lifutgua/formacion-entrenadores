@@ -31,10 +31,10 @@ export default {
     {
       titulo: 'Reglas de la rendición',
       html: `<div class="cards">
-          <div><h4>Con soportes</h4><p>Los recibos, comprobantes y extractos se pueden consultar con la tesorería, en persona y sin sacar copias de los datos de otras familias (lecciones L6.1 y L7.3). Las becas y las deudas de cada familia son reservadas.</p></div>
-          <div><h4>Revisada por otro</h4><p>Antes de presentar, dos personas cuentan el efectivo y firman el arqueo. La presenta la tesorería y la revisa otra persona de la junta o el órgano de control; si el club tiene personería, también el revisor fiscal (lecciones L1.2 y L2.3).</p></div>
-          <div><h4>Sin nombres de deudores</h4><p>Las cuotas pendientes se informan solo en total (lección L6.1).</p></div>
-          <div><h4>Con frecuencia</h4><p>Como ejemplo, cada semestre a las familias, cada mes a la junta y cada año a la asamblea (lección L7.2).</p></div>
+          <div><h4>Con soportes</h4><p>Los recibos, comprobantes y extractos se pueden consultar con la tesorería, en persona y sin sacar copias de los datos de otras familias (lección L4.2). Las becas y las deudas de cada familia son reservadas.</p></div>
+          <div><h4>Revisada por otro</h4><p>Antes de presentar, dos personas cuentan el efectivo y firman el arqueo. La presenta la tesorería y la revisa otra persona de la junta o el órgano de control; si el club tiene personería, también el revisor fiscal (lecciones L1.2 y L3.2).</p></div>
+          <div><h4>Sin nombres de deudores</h4><p>Las cuotas pendientes se informan solo en total (lección L4.2).</p></div>
+          <div><h4>Con frecuencia</h4><p>Como ejemplo, cada semestre a las familias, cada mes a la junta y cada año a la asamblea.</p></div>
         </div>`
     },
     {
@@ -45,7 +45,7 @@ export default {
           <li>Deja espacio para preguntas. Si no sabes una respuesta, comprométete a traerla con el soporte.</li>
           <li>Si hubo un error, dilo y explica cómo se corrigió. Ocultarlo hace más daño que el error.</li>
         </ul>
-        <p class="tip">La rendición a las familias es una buena práctica; la rendición formal es a la asamblea, donde los jugadores menores están representados según los estatutos (lección L2.3). Si el club tiene personería, tampoco reemplaza las obligaciones con la DIAN (lección L7.1). Los patrocinadores también esperan saber en qué se usó su aporte (capítulo A5).</p>`
+        <p class="tip">La rendición a las familias es una buena práctica; la rendición formal es a la asamblea, donde los jugadores menores están representados según los estatutos (lección L3.1). Si el club tiene personería, tampoco reemplaza las obligaciones con la DIAN (lección L2.3). Los patrocinadores también esperan saber en qué se usó su aporte (capítulo A5).</p>`
     }
   ],
 
@@ -68,7 +68,7 @@ export default {
       q: '¿Qué información NO debe ir en la rendición de cuentas que se comparte en el grupo de familias?',
       o: [
         ['El total de cuotas pendientes por cobrar.', 0, 'El total sin nombres es útil y no expone a nadie.'],
-        ['La lista de familias que deben, con sus valores.', 1, 'Así es: son datos personales y se manejan en privado (lección L6.1).'],
+        ['La lista de familias que deben, con sus valores.', 1, 'Así es: son datos personales y se manejan en privado (lección L4.2).'],
         ['En qué se gastó la plata del patrocinio.', 0, 'Es justo lo que las familias y el patrocinador quieren saber.']
       ]
     }

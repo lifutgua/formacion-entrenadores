@@ -48,9 +48,9 @@ Entre ${club}${d.nit ? `, NIT ${d.nit}` : ''}, representado por ${v(d.representa
 
 1. Aporte: el patrocinador entrega ${v(d.aporte, '[dinero o especie, valor y fechas de entrega]')}.
 2. Contraprestaciones: el club se compromete a ${v(d.cambio, '[contraprestaciones]')}, durante ${v(d.periodo, '[periodo]')}, y a entregar un informe de en qué se usó el aporte.
-3. Soporte: el club entrega factura o recibo, según corresponda (lección L7.2).
+3. Soporte: el club entrega factura o recibo, según corresponda (lección L2.3).
 4. Marcas: el club usa el logo del patrocinador solo en lo acordado, y el patrocinador usa el nombre y el escudo del club solo para informar de este apoyo.
-5. Imagen de los jugadores: solo con la autorización de sus familias. El patrocinador no usa fotos o videos de jugadores en su publicidad sin una autorización expresa para ese fin (lección L6.2).
+5. Imagen de los jugadores: solo con la autorización de sus familias. El patrocinador no usa fotos o videos de jugadores en su publicidad sin una autorización expresa para ese fin (lección L4.2).
 6. Límites: el patrocinador no recibe datos de jugadores ni de familias y no interviene en las decisiones deportivas.
 7. Incumplimiento y terminación: si una parte no cumple, la otra puede terminar el acuerdo. Cualquiera puede terminarlo avisando por escrito con ${v(d.aviso, '[un mes]')} de anticipación.${d.exclusividad ? `\n8. Exclusividad: ${d.exclusividad}.` : ''}
 

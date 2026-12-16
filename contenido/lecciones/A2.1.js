@@ -24,7 +24,7 @@ export default {
       html: `<ol class="ladder">
           <li><div><h4>Lo que no depende del club</h4><p>El calendario de la liga y de los torneos (inscripciones, fechas, finales), el calendario escolar (vacaciones, exámenes, semana de receso), los festivos, las temporadas de lluvias y las fiestas del municipio. Pide el calendario a la liga y al colegio en enero. Si la liga programa finales en noviembre, cuando muchos colegios cierran el año, avisa a las familias desde que se conozca la fecha.</p></div></li>
           <li><div><h4>Lo que el club debe cumplir</h4><p>El calendario de vencimientos que lleva la función de cumplimiento: consultas de inhabilidades cada 4 meses, póliza, reconocimiento, aviso de nuevos afiliados y, si el club tiene personería, las fechas de la DIAN (lección A1.2).</p></div></li>
-          <li><div><h4>Lo que el club decide</h4><p>Pretemporada, evaluaciones de los jugadores, reuniones con las familias, festivales internos, fechas de cobro y actividades para recoger fondos (capítulo A4), la asamblea y la rendición de cuentas según los estatutos, la elección de la junta cuando termine su periodo (lección L2.3) y el descanso.</p></div></li>
+          <li><div><h4>Lo que el club decide</h4><p>Pretemporada, evaluaciones de los jugadores, reuniones con las familias, festivales internos, fechas de cobro y actividades para recoger fondos (capítulo A4), la asamblea y la rendición de cuentas según los estatutos, la elección de la junta cuando termine su periodo (lección L3.3) y el descanso.</p></div></li>
         </ol>`
     },
     {
@@ -41,7 +41,7 @@ export default {
       titulo: 'Que el calendario se use',
       html: `<ul>
           <li>Revísalo con los entrenadores antes de publicarlo: cada uno sabe qué fechas le complican.</li>
-          <li>Compártelo con las familias en la primera reunión y en el grupo de familias, en una imagen o un PDF de una página, sin datos de los jugadores (lección L6.1).</li>
+          <li>Compártelo con las familias en la primera reunión y en el grupo de familias, en una imagen o un PDF de una página, sin datos de los jugadores (lección L4.2).</li>
           <li>Cuando cambie una fecha, avisa por el mismo canal y con la mayor anticipación posible.</li>
           <li>Ten a mano el plan para la lluvia y el calor: quién decide cancelar, hasta qué hora se avisa y por qué canal.</li>
         </ul>`

@@ -32,7 +32,7 @@ export default {
       titulo: 'La ruta empieza en 9.°',
       html: `<ol class="ladder">
           <li><div><h4>Las notas</h4><p>Las becas piden promedio, no solo fútbol. Un buen jugador con malas notas pierde la beca, o no la consigue.</p></div></li>
-          <li><div><h4>Torneos oficiales</h4><p>Los de la liga son los que se pueden certificar, y la liga solo certifica lo que está registrado. Inscribir a los jugadores cada temporada (lecciones L3.3 y L9.2) también es abrirles esta puerta.</p></div></li>
+          <li><div><h4>Torneos oficiales</h4><p>Los de la liga son los que se pueden certificar, y la liga solo certifica lo que está registrado. Inscribir a los jugadores cada temporada (lecciones L4.3 y L5.3) también es abrirles esta puerta.</p></div></li>
           <li><div><h4>El inglés, si piensa en el exterior</h4><p>Es lo que más tiempo toma. Mejor empezar años antes. Cada universidad define qué examen acepta; algunos comunes son TOEFL, IELTS o Duolingo English Test.</p></div></li>
           <li><div><h4>La lista de universidades</h4><p>En 10.°: qué universidades tienen programas para deportistas, qué cubren, qué piden y cuándo abren sus convocatorias, que suelen ser meses antes de empezar el semestre. Para Estados Unidos, también el registro en el centro de elegibilidad de la NCAA, si apunta a las divisiones I o II, y la traducción y evaluación de las notas del colegio, que suele tener costo.</p></div></li>
           <li><div><h4>El Saber 11</h4><p>Es requisito para entrar a la universidad en Colombia y pesa en muchas becas. Prepararlo es parte del plan deportivo.</p></div></li>
@@ -52,7 +52,7 @@ export default {
       titulo: 'El papel del club',
       html: `<ul>
           <li>Expide la constancia del club y la carta del entrenador, y ayuda a pedir el certificado de la liga.</li>
-          <li>Ayuda con el video, con autorización de la familia (lección L6.3).</li>
+          <li>Ayuda con el video, con autorización de la familia (lección L4.2).</li>
           <li>Averigua qué ofrecen las universidades de la región, como la Universidad de La Guajira, y comparte las convocatorias con las familias de las categorías mayores.</li>
           <li>Invita a exjugadores que estudian con apoyo deportivo a contar su experiencia a los jugadores y sus familias.</li>
           <li>No cobra, no promete becas y no decide por la familia.</li>

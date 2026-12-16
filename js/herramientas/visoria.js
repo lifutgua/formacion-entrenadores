@@ -25,7 +25,7 @@ export function texto(d, usuario) {
   if (crit.length < 3) a.push('Elige al menos tres criterios, para que la decisión no dependa solo de la impresión del momento.');
   if (!d.noSeleccionados) a.push('Escribe qué se les dice a los que no quedan. Es la parte que más cuida la imagen del club.');
   if (!d.botiquin) a.push('Anota quién lleva el botiquín ese día (lección I4).');
-  if (d.poliza !== 'si') a.push('No marcaste que la póliza cubre a los participantes. No son afiliados: confírmalo o toma una póliza temporal (lección L5.2).');
+  if (d.poliza !== 'si') a.push('No marcaste que la póliza cubre a los participantes. No son afiliados: confírmalo o toma una póliza temporal.');
   const cupo = Number(d.cupo) || 0;
   if (cupo && evaluadores.length && cupo / evaluadores.length > 20) a.push(`Son ${Math.ceil(cupo / evaluadores.length)} niños por evaluador. Como referencia, más de 20 por persona es difícil de ver bien: baja el cupo o suma evaluadores.`);
   if (/voz alta|redes|public|lista/i.test((d.seleccionados || '') + (d.noSeleccionados || ''))) a.push('Los resultados se avisan en privado a cada familia, no en voz alta, en listas ni en redes.');
@@ -33,16 +33,16 @@ export function texto(d, usuario) {
   return `CONVOCATORIA
 ${club} invita a ${v(d.quienes, '[edades, niñas y niños]')} a la visoría del ${v(d.fecha, '[fecha]')}, de ${v(d.hora, '[hora]')}, en ${v(d.lugar, '[lugar]')}.
 • ${v(d.costo, 'Sin costo')}.
-• Inscripción previa con ${v(d.inscripcion, '[quién y cómo]')}. El acudiente firma la autorización para participar y para el tratamiento de los datos (lección L6.2), y acompaña al jugador o autoriza por escrito a otro adulto.
-• En la inscripción: contacto de emergencia y, de forma voluntaria, si el niño tiene alguna condición de salud que debamos conocer (lección L5.1).
+• Inscripción previa con ${v(d.inscripcion, '[quién y cómo]')}. El acudiente firma la autorización para participar y para el tratamiento de los datos (lección L4.2), y acompaña al jugador o autoriza por escrito a otro adulto.
+• En la inscripción: contacto de emergencia y, de forma voluntaria, si el niño tiene alguna condición de salud que debamos conocer (lección L4.2).
 • Traer ropa deportiva, agua y gorra. ${d.extra || ''}
-• El club no cobra por probar a nadie y no promete llevar jugadores a clubes profesionales ni al exterior (lecciones A1.1 y L9.3).
+• El club no cobra por probar a nadie y no promete llevar jugadores a clubes profesionales ni al exterior (lecciones A1.1 y L5.4).
 
 PLAN DEL DÍA
 • Recepción y verificación de inscritos: ${v(d.recepcion, '[quién]')}
 • Calentamiento y juegos por edades, y partidos reducidos donde todos juegan
 • Evaluadores: ${evaluadores.length ? evaluadores.join(', ') : '[al menos dos]'}
-• Todos los adultos del día, verificados (lección L4.1)
+• Todos los adultos del día, verificados (lección L3.2)
 • Botiquín y emergencias: ${v(d.botiquin, '[quién]')}
 • Póliza: ${d.poliza === 'si' ? 'cubre a los participantes' : '[confirmar que cubre a los participantes o tomar una temporal]'}
 • Salida: cada jugador se va con su acudiente o el adulto autorizado (lección A2.3)
@@ -57,8 +57,8 @@ N.º · Edad · ${crit.length ? crit.map(c => c.split(':')[0]).join(' · ') : '[
 DESPUÉS DE LA VISORÍA
 • Seleccionados: ${v(d.seleccionados, '[cuándo y cómo se avisa a la familia, y cuándo empiezan]')}
 • No seleccionados: ${v(d.noSeleccionados, '[qué se les dice, con respeto y en privado, y qué opciones tienen]')}
-• Si un seleccionado está afiliado a otro club: carta de libertad, que pide el jugador por medio de su representante legal, sin costo y nunca en medio de un campeonato oficial (lecciones L3.2 y L3.3). Se habla con el otro club.
-• Las planillas no se publican. Las de los seleccionados pasan a su carpeta; las demás se destruyen al terminar, salvo que la familia autorice guardarlas (lección L6.1).${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
+• Si un seleccionado está afiliado a otro club: carta de libertad, que firma su representante legal, sin cobro y nunca en medio de un campeonato oficial (lección L5.2). Se habla con el otro club.
+• Las planillas no se publican. Las de los seleccionados pasan a su carpeta; las demás se destruyen al terminar, salvo que la familia autorice guardarlas (lección L4.2).${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
 export const listo = d => Boolean(d && d.poliza === 'si' && d.fecha && d.lugar && d.quienes && d.inscripcion && d.noSeleccionados && d.botiquin

@@ -12,10 +12,10 @@ Esto ya no es un conflicto deportivo: no uses el guion.
 
 • No confrontes al papá o la mamá ni le digas lo que vas a hacer: puede aumentar el riesgo para el jugador en la casa.
 • Escribe lo que viste u oíste, con fecha y palabras exactas, sin interpretar.
-• Informa hoy mismo al responsable de protección del club y a la directiva, que activan la ruta (lecciones I3 y L4.3).
+• Informa hoy mismo al responsable de protección del club y a la directiva, que activan la ruta (lección I3).
 • Si el jugador está en riesgo inmediato: ICBF, línea 141 (gratuita), o Policía, 123.
 • Con el jugador: escúchalo sin presionar y no le prometas guardar el secreto.
-• El castigo físico y el trato humillante están prohibidos también para los padres (Ley 2089 de 2021, lección L4.2).`;
+• El castigo físico y el trato humillante están prohibidos también para los padres (Ley 2089 de 2021, lección I3).`;
   const p = v(d.padre, '[nombre del padre o la madre]'), j = v(d.jugador, '[jugador]');
   const a = [];
   if (d.acompana !== 'si') a.push('No marcaste que te acompaña alguien del club. Si hay tensión, nunca a solas: invita al coordinador o a un directivo, o reúnete en un lugar visible y avisa antes.');
@@ -52,7 +52,7 @@ Ese mismo día le envío el acuerdo por mensaje desde el número del club (lecci
 
 SI DICE "ME LO LLEVO": "Es su decisión y la respeto. Antes, déjeme contarle lo que le proponemos. Si decide irse, lo despedimos bien."
 SI HAY INSULTOS O AMENAZAS: termino la reunión y paso el caso a la directiva, que aplica las normas para las familias firmadas en la inscripción. Al jugador no se le sanciona por lo que hace su familia.
-SI APARECEN SEÑALES DE MALTRATO: no confronto; informo al responsable de protección (lecciones I3 y L4.3).${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
+SI APARECEN SEÑALES DE MALTRATO: no confronto; informo al responsable de protección (lección I3).${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
 export const listo = d => Boolean(d && d.padre && d.jugador && d.cuando && d.motivo && d.datos && d.acuerdo && d.seguimiento && d.acompana === 'si');

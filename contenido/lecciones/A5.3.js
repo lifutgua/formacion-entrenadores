@@ -42,9 +42,9 @@ export default {
     {
       titulo: 'Después del sí',
       html: `<div class="cards">
-          <div><h4>Por escrito</h4><p>Un acuerdo con las partes (con el NIT del club si tiene personería), el aporte y su fecha, las contraprestaciones y su duración, el uso de las marcas, la imagen de los jugadores (solo con autorización de las familias, y el patrocinador no la usa en su publicidad sin una autorización expresa para eso, lección L6.2), qué pasa si alguien no cumple y las firmas. Si el club tiene personería, pregunta al contador si el patrocinio se factura; si es una donación, recibo (lección L7.2).</p></div>
+          <div><h4>Por escrito</h4><p>Un acuerdo con las partes (con el NIT del club si tiene personería), el aporte y su fecha, las contraprestaciones y su duración, el uso de las marcas, la imagen de los jugadores (solo con autorización de las familias, y el patrocinador no la usa en su publicidad sin una autorización expresa para eso, lección L4.2), qué pasa si alguien no cumple y las firmas. Si el club tiene personería, pregunta al contador si el patrocinio se factura; si es una donación, recibo (lección L2.3).</p></div>
           <div><h4>Cumplir</h4><p>Las contraprestaciones a tiempo: el pendón en la cancha, las publicaciones, la invitación.</p></div>
-          <div><h4>Rendir cuentas</h4><p>Un informe corto de en qué se usó el aporte, con fotos autorizadas (lecciones A4.3 y L6.2).</p></div>
+          <div><h4>Rendir cuentas</h4><p>Un informe corto de en qué se usó el aporte, con fotos autorizadas (lecciones A4.3 y L4.2).</p></div>
           <div><h4>Agradecer</h4><p>En público solo si el patrocinador está de acuerdo, y siempre en privado.</p></div>
         </div>
         <p class="tip">Después de la visita, envía un mensaje corto de agradecimiento desde el número del club (lección A3.2), con el portafolio en PDF. Lleva un registro de visitas: negocio, fecha, respuesta y próximo paso. Un “no” de hoy puede ser un “sí” el próximo semestre.</p>`

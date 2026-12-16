@@ -22,7 +22,7 @@ export const SEGURIDAD = [
   { id: 'sCorreo', t: 'Las cuentas del club están a nombre de un correo del club, no del correo personal de alguien.', p: 1 },
   { id: 'sBloqueo', t: 'Los celulares de quienes manejan datos tienen bloqueo de pantalla, borrado a distancia y sin descarga automática de fotos de WhatsApp.', p: 2 },
   { id: 'sVerif', t: 'El correo del club y el WhatsApp de quienes administran tienen la verificación en dos pasos activada.', p: 2 },
-  { id: 'sEnlaces', t: 'Ningún listado con datos de jugadores está en un enlace abierto ni en un grupo (lección L6.1).', p: 2 },
+  { id: 'sEnlaces', t: 'Ningún listado con datos de jugadores está en un enlace abierto ni en un grupo (lección L4.2).', p: 2 },
   { id: 'sNumero', t: 'El club tiene un número propio de WhatsApp, administrado por dos personas.', p: 3 },
   { id: 'sCopia', t: 'La copia de seguridad mensual tiene responsable y lugar fijo, y hay respaldo en papel de los contactos de emergencia.', p: 3 },
   { id: 'sClaves', t: 'Las claves se cambian cuando alguien deja su función, y se entregan con acta (lección A1.2).', p: 3 }
@@ -39,7 +39,7 @@ const PERDIDA = `SI SE PIERDE O ROBAN UN CELULAR CON INFORMACIÓN DEL CLUB
 1. Llamar al operador para bloquear la línea.
 2. Desde otro equipo, cambiar las claves del correo y la nube, y borrar el celular a distancia.
 3. El otro administrador saca ese número del grupo, la comunidad y las redes.
-4. Si había datos de jugadores, avisar a las familias y evaluar el aviso a la Superintendencia de Industria y Comercio (lección L6.1).`;
+4. Si había datos de jugadores, avisar a las familias y evaluar el aviso a la Superintendencia de Industria y Comercio (lección L4.2).`;
 
 export function alertas(d) {
   const a = SEGURIDAD.filter(s => d[s.id] !== 'si').sort((x, y) => x.p - y.p).map(s => (s.p === 1 ? '[Prioridad] ' : '') + s.t);
@@ -67,8 +67,8 @@ ${CARPETAS.replace('{club}', club)}
 ${PERDIDA}
 
 REGLAS DE LOS GRUPOS DE FAMILIAS
-• Los grupos son con las familias, no con los jugadores (lección L4.1).
-• Avisos, horarios y cambios: sin datos personales de los jugadores ni fotos sin autorización (lecciones L6.2 y L6.3).
+• Los grupos son con las familias, no con los jugadores (lección L3.2).
+• Avisos, horarios y cambios: sin datos personales de los jugadores ni fotos sin autorización (lección L4.2).
 • Los temas de un solo jugador se hablan en privado con su familia, no en el grupo.
 ${d.reglas ? '• ' + d.reglas + '\n' : ''}${a.length ? '\nPARA MEJORAR\n' + a.map(x => '! ' + x).join('\n') : '\nLas cuentas del club están protegidas.'}`;
 }

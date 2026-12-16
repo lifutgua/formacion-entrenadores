@@ -8,13 +8,13 @@ import { num } from './presupuesto.js';
 
 export const MOTIVOS = [
   { id: 'mMinutos', t: 'Pocos minutos o no ser tenido en cuenta', a: 'Escribir un criterio de minutos para las categorías formativas (mínimo por jugador convocado, según la edad, y qué se tiene en cuenta) y explicarlo a las familias al inicio de la temporada.' },
-  { id: 'mTrato', t: 'Trato del entrenador o de los compañeros', a: 'Revisar con el entrenador cómo corrige (lección L10.3) y atender las burlas. Si hubo maltrato, ruta de protección (lección I3).' },
+  { id: 'mTrato', t: 'Trato del entrenador o de los compañeros', a: 'Revisar con el entrenador cómo corrige (lección L3.2) y atender las burlas. Si hubo maltrato, ruta de protección (lección I3).' },
   { id: 'mCosto', t: 'Costo: cuota, uniformes, viajes', a: 'Apoyos y cuota social (lección A4.2); que nadie se vaya solo por plata.' },
-  { id: 'mHorario', t: 'Horario, distancia o transporte', a: 'Revisar horarios con las familias y organizar viajes compartidos (lección L5.2).' },
+  { id: 'mHorario', t: 'Horario, distancia o transporte', a: 'Revisar horarios con las familias y organizar viajes compartidos.' },
   { id: 'mEstudio', t: 'El colegio o las tareas', a: 'Calendario que respete los exámenes (lección A2.1) y conversación con la familia antes de que decida.' },
   { id: 'mOtroClub', t: 'Se fue a otro club', a: 'Preguntar qué encontró allá. Despedirlo bien: puede volver.' },
   { id: 'mInteres', t: 'Perdió el interés o se aburrió', a: 'Entrenamientos con más juego y menos filas; metas personales y reconocimiento.' },
-  { id: 'mMudanza', t: 'Mudanza u otra razón que el club no controla', a: 'Nada que corregir; que se vaya con su carta de libertad sin trabas (lección L3.2).', fuera: true }
+  { id: 'mMudanza', t: 'Mudanza u otra razón que el club no controla', a: 'Nada que corregir; que se vaya con su carta de libertad sin trabas (lección L5.2).', fuera: true }
 ];
 
 const leerCategorias = t => String(t || '').split('\n').map(l => l.trim()).filter(Boolean).map(l => {
@@ -52,7 +52,7 @@ ${motivos.length ? motivos.map(m => `• ${m.t}: ${m.n} (${pct(m.n, totalMotivos
 
 QUÉ VAMOS A HACER
 ${controlables.length ? controlables.slice(0, 3).map(m => `• ${m.t} → ${m.a}`).join('\n') : '[Se arma con los motivos que dependen del club]'}
-• Actualizar el listado de afiliados (lección L3.2) y suprimir los datos que ya no se necesitan (lección L6.1).
+• Actualizar el listado de afiliados (lección L4.2) y suprimir los datos que ya no se necesitan (lección L4.2).
 • Una vez al año, encuesta corta y anónima a las familias que se quedan.
 ${d.acciones ? '• ' + d.acciones : ''}
 Responsable: ${v(d.responsable, '[quién]')} · Revisión: ${v(d.revision, '[fecha]')}

@@ -22,10 +22,10 @@ export default {
     {
       titulo: 'El kit básico',
       html: `<ol class="ladder">
-          <li><div><h4>Ficha de inscripción</h4><p>Datos del jugador y de su familia, contactos de emergencia y quién puede recogerlo. Se adjuntan los requisitos para afiliar (copia del documento, certificado de EPS y certificado médico, lección L3.2) y la autorización de datos e imagen (lección L6.2). La ficha de salud va aparte y es voluntaria (lección L5.1). Si la ficha incluye los datos y compromisos de la lección L3.2 y la firma el acudiente, sirve también como solicitud de afiliación. Pide solo los datos que vas a usar (lección L6.1).</p></div></li>
-          <li><div><h4>Asistencia</h4><p>Una hoja por categoría y por mes. Muestra quién se está alejando antes de que se vaya: como regla práctica, dos faltas seguidas sin aviso son una señal para llamar a la familia (capítulo A7). También es un respaldo de los años de formación, aunque no reemplaza la inscripción oficial del jugador (lección L9.2).</p></div></li>
-          <li><div><h4>Recibo y comprobante de pago</h4><p>Cada peso que entra tiene recibo numerado, con copia para el club (lección L7.2): fecha, quién paga y por qué jugador, concepto, valor, forma de pago y quién recibe. Cada peso que sale tiene su comprobante firmado por quien recibe (lección L7.3). Protegen a la familia que pagó, a quien recibió y a la tesorería. Si el club tiene personería, pregúntale al contador si debe facturar las mensualidades: el recibo interno no reemplaza la factura electrónica.</p></div></li>
-          <li><div><h4>Acta de reunión</h4><p>Fecha, lugar, asistentes (y quórum, si es junta o asamblea), temas, decisiones con su votación, compromisos con responsable y fecha, y firmas. Las de la junta y la asamblea siguen los estatutos (lección L2.3), se numeran por órgano y se guardan en orden: las actas de elección se presentan para actualizar el reconocimiento (lección L2.2).</p></div></li>
+          <li><div><h4>Ficha de inscripción</h4><p>Datos del jugador y de su familia, contactos de emergencia y quién puede recogerlo. Se adjuntan los requisitos para afiliar (copia del documento, certificado de EPS y certificado médico, lección L4.2) y la autorización de datos e imagen (lección L4.2). La ficha de salud va aparte y es voluntaria (lección L4.2). Si la ficha incluye los datos y compromisos de la lección L4.2 y la firma el acudiente, sirve también como solicitud de afiliación. Pide solo los datos que vas a usar (lección L4.2).</p></div></li>
+          <li><div><h4>Asistencia</h4><p>Una hoja por categoría y por mes. Muestra quién se está alejando antes de que se vaya: como regla práctica, dos faltas seguidas sin aviso son una señal para llamar a la familia (capítulo A7). También es un respaldo de los años de formación, aunque no reemplaza la inscripción oficial del jugador (lección L5.3).</p></div></li>
+          <li><div><h4>Recibo y comprobante de pago</h4><p>Cada peso que entra tiene recibo numerado, con copia para el club (lección L2.3): fecha, quién paga y por qué jugador, concepto, valor, forma de pago y quién recibe. Cada peso que sale tiene su comprobante firmado por quien recibe. Protegen a la familia que pagó, a quien recibió y a la tesorería. Si el club tiene personería, pregúntale al contador si debe facturar las mensualidades: el recibo interno no reemplaza la factura electrónica.</p></div></li>
+          <li><div><h4>Acta de reunión</h4><p>Fecha, lugar, asistentes (y quórum, si es junta o asamblea), temas, decisiones con su votación, compromisos con responsable y fecha, y firmas. Las de la junta y la asamblea siguen los estatutos (lección L3.3), se numeran por órgano y se guardan en orden: las actas de elección se presentan para actualizar el reconocimiento (lección L2.2).</p></div></li>
           <li><div><h4>Inventario y préstamo</h4><p>Cuánto material tiene el club, en qué estado, cuál llegó de patrocinadores o donaciones (capítulo A5) y a quién se le prestó cada uniforme, con la firma del acudiente. Si un jugador pierde o daña el uniforme, el club busca una solución con la familia, pero no lo deja por fuera.</p></div></li>
         </ol>`
     },
@@ -35,7 +35,7 @@ export default {
           <div><h4>Siempre el mismo formato</h4><p>Nada de papelitos sueltos ni cuadernos distintos por entrenador.</p></div>
           <div><h4>Numerados y fechados</h4><p>Los recibos y las actas llevan número. Si un recibo se daña, se anula y se guarda, no se arranca.</p></div>
           <div><h4>Un lugar para cada cosa</h4><p>En la carpeta del club o en la nube del club, no en la casa de nadie (lección A1.2).</p></div>
-          <div><h4>Con cuidado de los datos</h4><p>Las fichas tienen datos de menores: bajo llave o con contraseña, y solo para quien las necesita (lección L6.1).</p></div>
+          <div><h4>Con cuidado de los datos</h4><p>Las fichas tienen datos de menores: bajo llave o con contraseña, y solo para quien las necesita (lección L4.2).</p></div>
         </div>`
     },
     {
@@ -51,9 +51,9 @@ export default {
       titulo: 'Otros formatos del curso',
       html: `<p>El club ya tiene otros formatos repartidos en el curso. Guárdalos junto con este kit:</p>
         <div class="cards">
-          <div><h4>Jugadores</h4><p>Expediente de afiliación (L3.2), ficha de salud voluntaria (L5.1), autorización de datos e imagen (L6.2), expediente de formación (L9.2).</p></div>
-          <div><h4>Adultos</h4><p>Registro de adultos verificados (L4.1) y ficha de vinculación (L8.1).</p></div>
-          <div><h4>Cuando algo pasa</h4><p>Protocolo de emergencia (I4), informe de lesión (L5.3), protocolo ante un caso de protección (L4.3).</p></div>
+          <div><h4>Jugadores</h4><p>Expediente de afiliación (L4.2), ficha de salud voluntaria (L4.2), autorización de datos e imagen (L4.2), expediente de formación (L5.3).</p></div>
+          <div><h4>Adultos</h4><p>Registro de adultos verificados (L3.2) y ficha de vinculación.</p></div>
+          <div><h4>Cuando algo pasa</h4><p>Protocolo de emergencia (I4), informe de lesión, protocolo ante un caso de protección (I3).</p></div>
           <div><h4>Gestión</h4><p>Mapa de quién hace qué y calendario de vencimientos (A1.2), calendario de la temporada (A2.1), lista del día de partido (A2.3).</p></div>
         </div>`
     }
@@ -78,8 +78,8 @@ export default {
       q: '¿Para qué le sirve al club la hoja de asistencia, además de saber quién vino?',
       o: [
         ['Para sancionar a los que faltan.', 0, 'La asistencia sirve para acompañar, no para castigar.'],
-        ['Para detectar a tiempo a un jugador que se está alejando y como respaldo de sus años de formación.', 1, 'Así es: dos faltas seguidas sin aviso son una señal para llamar a la familia (capítulo A7). Como respaldo de la formación ayuda, pero no reemplaza la inscripción oficial (lección L9.2).'],
-        ['Para probar por sí sola la formación del jugador ante la federación.', 0, 'No basta: la prueba principal es la inscripción oficial del jugador en cada temporada (lección L9.2).']
+        ['Para detectar a tiempo a un jugador que se está alejando y como respaldo de sus años de formación.', 1, 'Así es: dos faltas seguidas sin aviso son una señal para llamar a la familia (capítulo A7). Como respaldo de la formación ayuda, pero no reemplaza la inscripción oficial (lección L5.3).'],
+        ['Para probar por sí sola la formación del jugador ante la federación.', 0, 'No basta: la prueba principal es la inscripción oficial del jugador en cada temporada (lección L5.3).']
       ]
     },
     {

@@ -9,14 +9,14 @@ import { pesos, num } from './presupuesto.js';
 
 export const OPCIONES = [
   { id: 'festival', t: 'Festival o torneo propio', c: 'Inscripción por equipo, venta de comida y patrocinio del evento. Permiso del escenario y, según el público esperado, permiso de la alcaldía y plan de emergencias; botiquín y árbitros.' },
-  { id: 'vacaciones', t: 'Escuela de vacaciones', c: 'Cupos para niños que no son del club en junio o diciembre. Inscripción y autorizaciones de cada familia, adultos verificados y suficientes (L4.1), póliza que los cubra (L5.2), protocolos de calor y salida (A2.3).' },
-  { id: 'articulos', t: 'Venta de uniformes y artículos del club', c: 'Antes de vender, consulta con el contador el IVA, la factura y el impuesto municipal (lección L7.2).' },
+  { id: 'vacaciones', t: 'Escuela de vacaciones', c: 'Cupos para niños que no son del club en junio o diciembre. Inscripción y autorizaciones de cada familia, adultos verificados y suficientes (L3.2), póliza que los cubra, protocolos de calor y salida (A2.3).' },
+  { id: 'articulos', t: 'Venta de uniformes y artículos del club', c: 'Antes de vender, consulta con el contador el IVA, la factura y el impuesto municipal.' },
   { id: 'comida', t: 'Venta de comida en partidos y eventos', c: 'Permisos de la alcaldía y personas con curso de manipulación de alimentos. Lo vendido entra con recibo.' },
-  { id: 'rifas', t: 'Rifas y bingos', c: 'Son juegos de suerte y azar: necesitan autorización previa (lección L7.2). Pregunta en la alcaldía qué entidad la da. Las rifas permanentes están prohibidas.' },
+  { id: 'rifas', t: 'Rifas y bingos', c: 'Son juegos de suerte y azar: necesitan autorización previa (lección L2.3). Pregunta en la alcaldía qué entidad la da. Las rifas permanentes están prohibidas.' },
   { id: 'social', t: 'Evento social de la comunidad', c: 'Un compartir, un bazar o una noche cultural. Si hay licor para adultos, en un espacio y horario sin jugadores menores y con permiso.' },
   { id: 'padrinos', t: 'Padrinos de cupos', c: 'Una persona o negocio cubre la cuota de un jugador. El padrino no necesita saber quién es el jugador (lección A4.2).' },
-  { id: 'donaciones', t: 'Donaciones de personas y empresas', c: 'En dinero o en especie, con recibo; lo de especie va al inventario (A3.1). El certificado de donación solo es posible en el régimen especial (lección L7.2).' },
-  { id: 'patrocinio', t: 'Patrocinio de comercios y empresas', c: 'Por escrito, con contraprestaciones claras (lecciones A5.2 y A5.3). No es una donación: si el club tiene personería, pregunta al contador si se factura con IVA (lección L7.2).' },
+  { id: 'donaciones', t: 'Donaciones de personas y empresas', c: 'En dinero o en especie, con recibo; lo de especie va al inventario (A3.1). El certificado de donación solo es posible en el régimen especial (lección L2.3).' },
+  { id: 'patrocinio', t: 'Patrocinio de comercios y empresas', c: 'Por escrito, con contraprestaciones claras (lecciones A5.2 y A5.3). No es una donación: si el club tiene personería, pregunta al contador si se factura con IVA (lección L2.3).' },
   { id: 'convocatorias', t: 'Convocatorias públicas y de fundaciones', c: 'Casi siempre piden personería, RUT, reconocimiento vigente y cuenta del club (lección A5.4).' }
 ];
 

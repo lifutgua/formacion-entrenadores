@@ -17,7 +17,7 @@ const URGENTE = { id: 'uCuentaPersonal', t: 'Hoy las mensualidades o los patroci
 
 const LISTOS = [
   { id: 'lReconocimiento', t: 'El club tiene reconocimiento deportivo vigente (lección L2.2).' },
-  { id: 'lEstatutos', t: 'Los estatutos prevén un órgano de control con revisor fiscal (capítulo L3).' },
+  { id: 'lEstatutos', t: 'Los estatutos prevén un órgano de control con revisor fiscal (lección L3.2).' },
   { id: 'lRevisor', t: 'Tenemos un contador público dispuesto a ser revisor fiscal.' },
   { id: 'lContador', t: 'Tenemos quién lleve la contabilidad y las declaraciones (puede ser otro contador).' },
   { id: 'lRequisitos', t: 'Pedimos por escrito a la Gobernación la lista de requisitos para la personería.' }

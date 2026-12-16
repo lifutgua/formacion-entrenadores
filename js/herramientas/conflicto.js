@@ -7,10 +7,10 @@ import { esc } from '../ui.js';
 
 export const TIPOS = [
   { id: 'entrenadores', t: 'Entre entrenadores', nota: 'Los acuerdos del cuerpo técnico (lección A10.1) suelen resolver la mitad del problema: revisa cuál se incumplió.' },
-  { id: 'directiva', t: 'Dentro de la junta directiva', nota: 'Lo que no se resuelva conversando se decide como dicen los estatutos: en la junta, por votación, o en la asamblea (lección L2.3).' },
-  { id: 'mixto', t: 'Entre un entrenador y la directiva', nota: 'Separa lo personal de lo que dice el acuerdo de vinculación del entrenador (lecciones L8.1 y L8.2).' },
+  { id: 'directiva', t: 'Dentro de la junta directiva', nota: 'Lo que no se resuelva conversando se decide como dicen los estatutos: en la junta, por votación, o en la asamblea (lección L3.2).' },
+  { id: 'mixto', t: 'Entre un entrenador y la directiva', nota: 'Separa lo personal de lo que dice el acuerdo de vinculación del entrenador.' },
   { id: 'familias', t: 'Entre familias, o con una familia', nota: 'Las normas para las familias se firman en la inscripción, y nunca se sanciona al jugador por lo que hace su familia (lección A7.3). Si es una familia wayuu, pregúntale si prefiere que participe una autoridad tradicional o un palabrero.' },
-  { id: 'club', t: 'Con otro club o con el torneo', nota: 'Si es un asunto del torneo, va por la vía de la justicia deportiva y en sus plazos (lecciones L10.1 y L10.2).' }
+  { id: 'club', t: 'Con otro club o con el torneo', nota: 'Si es un asunto del torneo, va por la vía de la justicia deportiva y en sus plazos.' }
 ];
 
 export const MARCAS = [
@@ -27,20 +27,20 @@ export function texto(d, usuario) {
   if (d.riesgo === 'si') {
     return `CONFLICTO CON SEÑALES DE RIESGO PARA UN JUGADOR · ${club}
 
-Esto no se media ni se “arregla internamente” (lección L2.3).
+Esto no se media ni se “arregla internamente” (lección L3.2).
 1. Primero el jugador: que esté seguro y acompañado.
 2. Escribe los hechos tal como los viste o te los contaron, con fecha y hora, sin interpretar.
-3. Informa al responsable de protección del club o a su suplente (lecciones I3 y L4.3).
+3. Informa al responsable de protección del club o a su suplente (lección I3).
 4. No confrontes a la persona señalada ni investigues por tu cuenta.
 5. Si hay riesgo, línea 141 del ICBF o 123 de la Policía. No prometas guardar el secreto.
-6. Mientras actúan las autoridades, la persona señalada se aparta del contacto con los jugadores, como medida preventiva y no como sanción (lección L4.3).`;
+6. Mientras actúan las autoridades, la persona señalada se aparta del contacto con los jugadores, como medida preventiva y no como sanción (lección I3).`;
   }
   if (d.irregular === 'si') {
     return `SOSPECHA SOBRE LA PLATA DEL CLUB · ${club}
 
 Esto no se media: no es un desacuerdo, es algo que hay que revisar.
-1. Reúne los soportes: extractos, recibos, facturas, actas (lección L7.2).
-2. Lo revisa el órgano de control del club (fiscal o revisor fiscal), si lo tiene según los estatutos (lección L2.3).
+1. Reúne los soportes: extractos, recibos, facturas, actas (lección L2.3).
+2. Lo revisa el órgano de control del club (fiscal o revisor fiscal), si lo tiene según los estatutos (lección L3.2).
 3. Se informa a la junta y a la asamblea, con hechos y sin acusar antes de revisar.
 4. Si hay indicios de un delito, se denuncia ante la Fiscalía.
 5. A las familias se les rinde cuentas con cifras claras cuando termine la revisión (lección A4.3).
@@ -55,8 +55,8 @@ Esto no se media: no es un desacuerdo, es algo que hay que revisar.
   if (!d.seguimiento) a.push('Pon fecha para revisar el acuerdo: sin seguimiento, el conflicto vuelve.');
   const extra = [];
   if (tipo) extra.push(tipo.nota);
-  if (d.dinero === 'si') extra.push('Con la plata, las cuentas claras resuelven más que las palabras: soportes, dos firmas y rendición de cuentas (lecciones L7.2, A1.2 y A4.3). Para que no se repita, una regla de compras escrita: cuántas cotizaciones según el monto y quién aprueba una compra urgente.');
-  if (d.jugadores === 'si') extra.push('Las faltas de los jugadores van por el reglamento disciplinario interno y su procedimiento, no por esta mediación (lección L10.3). Si hay acoso o violencia, además la ruta de protección; si comparten colegio, la familia informa al colegio para que active su ruta de convivencia (Ley 1620 de 2013).');
+  if (d.dinero === 'si') extra.push('Con la plata, las cuentas claras resuelven más que las palabras: soportes, dos firmas y rendición de cuentas (lecciones L2.3, A1.2 y A4.3). Para que no se repita, una regla de compras escrita: cuántas cotizaciones según el monto y quién aprueba una compra urgente.');
+  if (d.jugadores === 'si') extra.push('Las faltas de los jugadores van por el reglamento disciplinario interno y su procedimiento, no por esta mediación (lección L3.2). Si hay acoso o violencia, además la ruta de protección; si comparten colegio, la familia informa al colegio para que active su ruta de convivencia (Ley 1620 de 2013).');
   if (d.publico === 'si') extra.push('No se responde en público. Se pide, con calma, llevar la conversación a privado, quien administra el grupo puede dejar por un tiempo que solo escriban los administradores, y la junta avisa en una línea que el tema se está tratando (lección A8.1).');
   return `GUION DE MEDIACIÓN · ${club}
 Tipo: ${tipo ? tipo.t : '[elige el tipo]'}
