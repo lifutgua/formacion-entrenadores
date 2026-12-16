@@ -30,6 +30,12 @@ function alertas(d) {
   if (d.inhabOk !== 'si') a.push('Consulten el registro de inhabilidades de cada adulto antes de que empiece y cada cuatro meses (Ley 1918 de 2018, art. 4).');
   if (d.personeria === 'si' && d.control !== 'revisor') a.push('Con personería jurídica, el club debe tener órgano de control: revisor fiscal, contador público con tarjeta vigente (arts. 20 y 23).');
   if (!d.fecha) a.push('Anota la fecha en que empezó el período de la administración para saber cuándo termina.');
+  else {
+    const fin = new Date(d.fecha); fin.setFullYear(fin.getFullYear() + 4);
+    const meses = (fin - Date.now()) / (30.44 * 86400000);
+    if (Number.isFinite(meses) && meses < 0) a.push('El período de la administración ya terminó: convoquen la asamblea electiva (lección L3.3).');
+    else if (Number.isFinite(meses) && meses < 6) a.push('Faltan menos de seis meses para que termine el período de la administración: preparen la asamblea electiva (lección L3.3).');
+  }
   return a;
 }
 

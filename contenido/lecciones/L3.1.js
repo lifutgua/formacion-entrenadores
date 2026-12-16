@@ -26,24 +26,27 @@ export default {
           <div><h4>El club</h4><p>1. Nombre (con “Club Deportivo” o “Club Promotor”, art. 4), objeto, domicilio, colores y actividades. 6. Cómo se fija o cambia el domicilio. 11. Causales de disolución y liquidación.</p></div>
           <div><h4>Los afiliados</h4><p>2. Derechos y deberes, y condiciones de admisión, retiro y suspensión.</p></div>
           <div><h4>El gobierno</h4><p>3. Estructura y funciones de la asamblea, la administración y la comisión disciplinaria (y del control, si lo hay). 4. Clases de asamblea, convocatoria y quórum. 5. Representación legal. 10. Cómo se eligen los órganos.</p></div>
-          <div><h4>Las reglas y la plata</h4><p>7. Cómo se reforman los estatutos y los reglamentos. 8. Cómo se conforma el patrimonio (Decreto 1085 de 2015, art. 2.3.4.1). 9. Cómo se administran y manejan los fondos.</p></div>
+          <div><h4>Las reglas y la plata</h4><p>7. Cómo se reforman los estatutos y los reglamentos. 8. Cómo se conforma el patrimonio: cuotas, donaciones, servicios, bienes y rendimientos (Decreto 1085 de 2015, art. 2.3.4.1). 9. Cómo se administran y manejan los fondos.</p></div>
         </div>
-        <p class="tip">No copies los estatutos de otro club sin leerlos. Pide en la oficina de deportes de tu municipio un modelo actualizado a la Resolución 410 de 2026 y ajústalo a tu club. Si el club tiene personería jurídica, cada reforma se inscribe ante la Gobernación (lección L2.3).</p>`
+        <p class="tip">No copies los estatutos de otro club sin leerlos. Pide en la oficina de deportes de tu municipio, o en la liga, un modelo actualizado a la Resolución 410 de 2026 y ajústalo a tu club. Si el club tiene personería jurídica, cada reforma se inscribe ante la Gobernación (lección L2.3).</p>`
     },
     {
       titulo: 'Reglas que funcionen en un club pequeño',
       html: `<ul>
-          <li><b>Quórum realista.</b> Pon un quórum que el club pueda reunir y prevé una <b>segunda convocatoria</b>: si no llega el quórum a la hora citada, la asamblea puede sesionar después con los presentes, en las condiciones que digan los estatutos.</li>
+          <li><b>Quórum realista, pero no cualquiera.</b> Pon un quórum que el club pueda reunir y prevé una <b>segunda convocatoria</b>: si no llega el quórum a la hora citada, la asamblea puede sesionar después en las condiciones que digan los estatutos. Pero para las decisiones grandes (reformar los estatutos, elegir la junta, disolver el club) pide un mínimo de asistentes también en segunda convocatoria, o una mayoría calificada de los presentes. Así ningún grupo pequeño decide por todos. Para disolver un organismo deportivo, el Decreto 1085 de 2015 ya exige la decisión de las dos terceras partes de los afiliados (art. 2.3.5.2).</li>
           <li><b>Convocatoria por los medios que usan las familias.</b> Si todos están en un grupo de WhatsApp, que los estatutos lo permitan, con un plazo mínimo de anticipación y la obligación de guardar la prueba del envío (lección L3.3).</li>
           <li><b>Una junta del tamaño del club.</b> La norma permite un presidente o una junta de mínimo 3 (arts. 11 a 13). Es mejor un presidente que trabaja que siete cargos vacíos.</li>
           <li><b>Reformas posibles.</b> Si para reformar se exige una mayoría muy alta, el club queda atrapado en sus propias reglas, como el de Wilmer.</li>
+          <li><b>Un voto por afiliado.</b> Si el afiliado es menor, vota uno solo de sus representantes; una familia con dos hijos afiliados tiene dos votos. Si se permite votar por <b>poder</b>, que sea por escrito y firmado, con un máximo de uno o dos poderes por persona.</li>
+          <li><b>La voz de los jugadores.</b> Considera que los jugadores de 14 años en adelante puedan asistir con voz a la asamblea, o elegir un representante: los adolescentes tienen derecho a participar en lo que los afecta (Ley 1098 de 2006, art. 31).</li>
+          <li><b>Reuniones a distancia.</b> Si hay familias en rancherías o corregimientos lejanos, que los estatutos digan si se permiten asambleas virtuales o mixtas y cómo se verifica la asistencia y el voto. Antes de usarlas, pide asesoría sobre las reglas vigentes.</li>
         </ul>`
     },
     {
       titulo: 'Lo que la norma ya no exige, pero conviene escribir',
       html: `<p>La Resolución 410 de 2026 reemplazó a la 1286 de 2024 y dejó por fuera algunas reglas. Tu club puede, y debería, ponerlas en sus estatutos:</p>
         <div class="cards">
-          <div><h4>Cuotas</h4><p>Que solo se cobren las cuotas que aprobó la asamblea, con su valor exacto. La norma ya liga las cuotas a la asamblea (arts. 8 y 29); los estatutos lo dejan claro. Incluye las becas y exoneraciones, y desde cuándo se considera que alguien no pagó, porque la desafiliación por no pago es automática (art. 7; lección L2.1).</p></div>
+          <div><h4>Plata y bienes</h4><p>Que solo se cobren las cuotas que aprobó la asamblea, con su valor exacto. La norma ya liga las cuotas a la asamblea (arts. 8 y 29); los estatutos lo dejan claro. Incluye las becas y exoneraciones, y desde cuándo se considera que alguien no pagó, porque la desafiliación por no pago es automática (art. 7; lección L2.1). Agrega una <b>regla de compras</b> (cuántas cotizaciones según el monto) y una de <b>conflictos de interés</b>: un directivo no aprueba compras a su familia o a su negocio (bloque Administrativo, A10.2). Y si el club se liquida, que sus bienes pasen a otra entidad sin ánimo de lucro con un objeto parecido: <b>nunca se reparten</b> entre afiliados o directivos.</p></div>
           <div><h4>Protección de los jugadores</h4><p>La norma anterior pedía reglas de buena gobernanza y de prevención de la violencia basada en género. Ya no es un tema obligatorio de los estatutos, pero sí lo es proteger a los menores. Escribe que el club tiene código de conducta (inducción I2), ruta de protección (inducción I3), que verifica a los adultos (lección L3.2) y que prohíbe las represalias contra quien denuncia.</p></div>
           <div><h4>Cambio de club</h4><p>Cómo se pide la autorización de transferencia (art. 8) y en qué plazo se responde. En el capítulo L5 vemos qué dicen las reglas del fútbol sobre su costo; mientras tanto, la recomendación de este curso es no cobrar por ella.</p></div>
           <div><h4>Datos personales</h4><p>Quién guarda los datos de los jugadores, con qué autorización y para qué se usan (Ley 1581 de 2012; lección L4.2).</p></div>
@@ -66,24 +69,25 @@ export default {
         { t: '1. Nombre con “Club Deportivo” o “Club Promotor”, objeto, domicilio, colores y actividades.', nota: 'El tipo de club debe estar en el nombre (art. 4).' },
         { t: '2. Derechos y deberes de los afiliados; admisión, retiro y suspensión.', nota: 'Incluye que si el afiliado es menor, actúa su representante legal.' },
         { t: '6. Cómo se fija o cambia el domicilio.', nota: 'Basta un artículo corto que diga quién lo decide.' },
-        { t: '11. Causales de disolución y liquidación.', nota: 'Di también a quién pasan los bienes si el club se liquida.' }
+        { t: '11. Causales de disolución y liquidación.', nota: 'Di a quién pasan los bienes si el club se liquida: a otra entidad sin ánimo de lucro con un objeto parecido (otro club, la liga, una fundación deportiva). Nunca se reparten entre afiliados o directivos.' }
       ] },
       { nombre: 'El gobierno del club (art. 30)', items: [
         { t: '3. Estructura y funciones de la asamblea, la administración y la comisión disciplinaria.', nota: 'Revisa la lección L3.2.' },
-        { t: '4. Clases de asamblea, convocatoria y quórum.', nota: 'Quórum realista y segunda convocatoria (lección L3.3).' },
+        { t: '4. Clases de asamblea, convocatoria y quórum.', nota: 'Quórum realista, segunda convocatoria y un mínimo para las decisiones grandes (lección L3.3).' },
         { t: '5. Representación legal, funciones y responsabilidades.', nota: 'Con personería, el presidente es el representante legal (arts. 12 y 13).' },
         { t: '10. Forma de elección de los órganos.', nota: 'Si hay junta, votación uninominal (art. 13).' },
         { t: '7. Procedimiento para reformar estatutos y reglamentos.', nota: 'Que la mayoría exigida sea alcanzable.' }
       ] },
       { nombre: 'La plata (art. 30)', items: [
         { t: '8. Conformación del patrimonio.', nota: 'Revísalo con el Decreto 1085 de 2015, art. 2.3.4.1.' },
-        { t: '9. Administración y manejo de fondos.', nota: 'Quién autoriza gastos, cómo se rinde cuentas y firmas conjuntas (lección L2.3).' }
+        { t: '9. Administración y manejo de fondos.', nota: 'Quién autoriza gastos, regla de compras, conflictos de interés, rendición de cuentas y firmas conjuntas (lección L2.3).' }
       ] },
       { nombre: 'Lo que conviene agregar', items: [
         { t: 'Solo se cobran las cuotas aprobadas por la asamblea; becas y desde cuándo hay mora.', nota: 'Evita cobros que nadie aprobó y desafiliaciones injustas (art. 7).' },
         { t: 'Protección de los jugadores: código de conducta, ruta, verificación de adultos y no represalias.', nota: 'Inducción I2 e I3, lección L3.2.' },
         { t: 'Cómo se pide y en qué plazo se responde la autorización de transferencia.', nota: 'Capítulo L5.' },
         { t: 'Convocatoria por los medios que usan las familias, con prueba del envío.', nota: 'Lección L3.3.' },
+        { t: 'Un voto por afiliado y, si se permite votar por poder, por escrito y con un máximo por persona.', nota: 'Evita que alguien llegue con diez poderes y decida la elección.' },
         { t: 'Los estatutos citan la Resolución 410 de 2026, no la 1286 de 2024.', nota: 'Si citan la norma anterior, planeen una reforma.' }
       ] }
     ],

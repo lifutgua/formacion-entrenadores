@@ -23,7 +23,7 @@ export default {
       titulo: 'Tres clases de asamblea, una sola regla: lo que digan los estatutos',
       html: `<p>La Resolución 410 de 2026 del Ministerio del Deporte deja a los estatutos las clases de asamblea, la convocatoria y el quórum (art. 30). Lo usual es:</p>
         <div class="cards">
-          <div><h4>Ordinaria</h4><p>Una vez al año, en la fecha que digan los estatutos: informe de gestión, cuentas del año y presupuesto.</p></div>
+          <div><h4>Ordinaria</h4><p>Una vez al año, en la fecha que digan los estatutos: informe de gestión, cuentas del año y presupuesto. Si el club tiene personería, aquí se aprueban los estados financieros firmados por el contador y el revisor fiscal. Conviene hacerla en el primer trimestre, antes de los plazos de la DIAN (lección L2.3).</p></div>
           <div><h4>Extraordinaria</h4><p>Cuando hace falta, para un tema puntual: una reforma de estatutos, un reemplazo, una decisión urgente. Solo se tratan los temas de la convocatoria.</p></div>
           <div><h4>Electiva</h4><p>Cada cuatro años, para elegir la administración, la comisión disciplinaria y el control, si lo hay. Su convocatoria y su acta se piden para renovar o actualizar el reconocimiento (arts. 35 y 36).</p></div>
         </div>
@@ -36,6 +36,7 @@ export default {
           <li><div><h4>A todos, con anticipación y con prueba</h4><p>Por el medio que digan los estatutos y con la anticipación que pidan. Guarda la prueba: la captura del mensaje, el correo enviado o una lista firmada.</p></div></li>
           <li><div><h4>Quién vota</h4><p>Los afiliados a paz y salvo y sin suspensión de la comisión disciplinaria (art. 10). Por un afiliado menor de edad actúa su representante legal: la norma no lo detalla, así que conviene que los estatutos digan cómo se vota en ese caso. Lleva la lista de afiliados actualizada.</p></div></li>
           <li><div><h4>Informes antes</h4><p>Envía o muestra antes el informe de gestión y el de cuentas, para que las familias lleguen a decidir y no a preguntar (bloque Administrativo, A4.3).</p></div></li>
+          <li><div><h4>Cómo se vota</h4><p>Antes de votar, la asamblea nombra a dos personas que cuentan los votos y no son candidatas. Si los estatutos lo permiten, el voto secreto evita presiones. Decidan antes qué pasa si hay empate. Si se vota por poder, la lista de asistencia anota quién vota por quién y los poderes se anexan al acta.</p></div></li>
         </ol>`
     },
     {
@@ -46,16 +47,17 @@ export default {
           <li>Cada punto del orden del día, lo que se decidió y con cuántos votos a favor y en contra.</li>
           <li>Firmas de quien presidió y de quien fue secretario de la asamblea.</li>
         </ul>
-        <p class="tip">Escribe el acta durante la reunión o el mismo día, y guárdala con su lista de asistencia y la prueba de la convocatoria. Las actas de la junta también se guardan: con ellas se prueban las ausencias de un directivo (lección L3.2) y las decisiones de gasto.</p>`
+        <p class="tip">Si el acta no se termina el mismo día, la asamblea puede nombrar a dos asistentes para revisarla y aprobarla con el presidente y el secretario. Escribe el acta durante la reunión o lo antes posible, y guárdala con su lista de asistencia y la prueba de la convocatoria. Las actas de la junta también se guardan: con ellas se prueban las ausencias de un directivo (lección L3.2) y las decisiones de gasto.</p>`
     },
     {
       titulo: 'Después de elegir una junta: trámites y empalme',
       html: `<div class="cards">
           <div><h4>El mismo día</h4><p>Cartas de aceptación de cada persona elegida. Si hay junta, su primera reunión reparte los cargos y nombra el tercer miembro de la comisión disciplinaria, con acta (art. 13).</p></div>
-          <div><h4>En las semanas siguientes</h4><p>Actualización del reconocimiento ante la oficina de deportes (art. 36; lección L2.2) y aviso a la liga (capítulo L4). Si hay personería: registro ante la Gobernación, RUT actualizado dentro del mes siguiente y cambio de firmas en el banco (lección L2.3).</p></div>
-          <div><h4>El empalme</h4><p>La junta saliente entrega: libros y soportes de cuentas, actas, carpeta de afiliados, inventario y las claves de las redes y del correo del club (bloque Administrativo, A8.1). Que quede en un acta de entrega firmada por las dos juntas.</p></div>
+          <div><h4>En las semanas siguientes</h4><p>Actualización del reconocimiento ante la oficina de deportes (art. 36; lección L2.2) y aviso a la liga con el acta de elección y las cartas de aceptación, para que sepa quién firma por el club (capítulo L4). Si hay personería: registro ante la Gobernación, RUT actualizado dentro del mes siguiente y cambio de firmas en el banco (lección L2.3).</p></div>
+          <div><h4>El empalme</h4><p>La junta saliente entrega: libros y soportes de cuentas, actas, carpeta de afiliados, contratos y convenios vigentes, inventario y las claves de las redes y del correo del club (bloque Administrativo, A8.1). Que quede en un acta de entrega firmada por las dos juntas. Las constancias de inhabilidades, las autorizaciones de datos y los casos abiertos de protección se entregan en reserva, solo al nuevo responsable de protección: nunca en el acta general.</p></div>
         </div>
-        <p class="tip">La carpeta de afiliados tiene datos de menores. Se entrega completa a quien la va a custodiar, no se reparte por WhatsApp.</p>`
+        <p class="tip">La carpeta de afiliados tiene datos de menores. Se entrega completa a quien la va a custodiar, no se reparte por WhatsApp.</p>
+        <p class="tip"><b>Si la junta saliente no entrega</b>, pídele la entrega por escrito con un plazo. Si no cumple, informa a la asamblea. Si retiene plata o documentos del club, busca asesoría: puede tener consecuencias legales.</p>`
     }
   ],
 

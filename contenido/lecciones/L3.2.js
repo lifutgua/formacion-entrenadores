@@ -8,7 +8,7 @@ export default {
     titulo: 'La sanción que nadie podía decidir',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'En el club de Hernán, un jugador de la sub-17 insultó a un árbitro y la liga pidió que el club tomara medidas. Hernán buscó a la comisión disciplinaria: uno de sus miembros era el papá del jugador, otro era el tesorero del club y el tercero nunca se nombró.',
+      'En el club de Hernán, un jugador de la sub-17 insultó a un árbitro y la liga pidió que el club tomara medidas. La comisión del torneo ya lo había suspendido dos fechas; para la medida interna, Hernán buscó a la comisión disciplinaria del club: uno de sus miembros era el papá del jugador, otro era el tesorero del club y el tercero nunca se nombró.',
       'Sin una comisión que pudiera decidir, la sanción la puso el entrenador “a dedo”. La familia reclamó que era injusta, y tenía un punto: el club no había seguido su propio procedimiento. Para completar, el vicepresidente llevaba seis meses sin ir a una reunión y nadie sabía si seguía en el cargo.'
     ],
     pregunta: {
@@ -33,23 +33,29 @@ export default {
       titulo: 'Una junta que funciona de verdad',
       html: `<ul>
           <li><b>Pocos cargos, pero reales.</b> Un club pequeño puede funcionar con un presidente. Es mejor uno que trabaja que siete cargos vacíos.</li>
-          <li><b>El directivo que desaparece.</b> Si un miembro de la junta renuncia, o falta sin justa causa a <b>5 reuniones seguidas o 7 no seguidas</b>, los demás nombran su reemplazo, siempre que conserven la mayoría elegida por la asamblea; si no, la asamblea elige los reemplazos (art. 16). Por eso cada reunión necesita su lista de asistencia. Si el club tiene un presidente y falta, lo reemplaza la asamblea (art. 12).</li>
+          <li><b>El directivo que desaparece.</b> Si un miembro de la junta renuncia, o falta sin justa causa a <b>5 reuniones seguidas o 7 no seguidas</b>, los demás nombran su reemplazo, siempre que conserven la mayoría elegida por la asamblea; si no, la asamblea elige los reemplazos (art. 16). Antes de nombrarlo, escríbele al directivo: cuántas reuniones ha faltado y un plazo corto para explicar si tuvo una justa causa. Si no responde o no la tuvo, la junta deja constancia en el acta y nombra el reemplazo. Por eso cada reunión necesita su lista de asistencia. Si el club tiene un presidente y falta, lo reemplaza la asamblea (art. 12).</li>
           <li><b>Cada reemplazo completa el período</b>: no empieza uno nuevo (art. 14). Y cada cambio en la administración obliga a actualizar el reconocimiento (lección L2.2).</li>
-          <li><b>La comisión disciplinaria, fuera del club.</b> Personas respetadas que no sean afiliadas ni directivas: un profesor, un líder comunal, un abogado conocido.</li>
+          <li><b>La comisión disciplinaria, fuera del club.</b> Personas respetadas que no sean afiliadas ni directivas: un profesor, un líder comunal, un abogado conocido. Lo que la comisión conoce de un jugador menor no se comenta fuera de ella.</li>
+          <li><b>El entrenador decide lo deportivo, no lo disciplinario.</b> Puede dejar a un jugador fuera de un partido por una razón deportiva acordada, pero una sanción disciplinaria la decide la comisión, con su procedimiento.</li>
         </ul>`
     },
     {
       titulo: 'La junta responde por los adultos que trabajan con los jugadores',
       html: `<div class="cards">
           <div><h4>A quién se verifica</h4><p>La Ley 1918 de 2018, modificada por la Ley 2375 de 2024, inhabilita para trabajar con niños a las personas condenadas por delitos sexuales contra menores, e incluye expresamente a los <b>clubes deportivos</b>. Cubre a quien tenga contacto directo con los jugadores, con pago o sin pago: entrenadores, asistentes, utileros, conductores y voluntarios, y también a los directivos.</p></div>
-          <div><h4>Cómo y cada cuánto</h4><p>Con la <b>autorización previa</b> de la persona, el club consulta el registro de inhabilidades de la Policía Nacional antes de que empiece, y actualiza la consulta <b>cada cuatro meses</b> (Ley 1918 de 2018, art. 4). La constancia es reservada: la guarda el responsable de protección.</p></div>
+          <div><h4>Cómo y cada cuánto</h4><p>Con la <b>autorización previa</b> de la persona, el club consulta el registro de inhabilidades de la Policía Nacional antes de que empiece, y actualiza la consulta <b>cada cuatro meses</b> (Ley 1918 de 2018, art. 4). La constancia es reservada: la guarda el responsable de protección, no se publica ni se comparte en grupos, y si cambia el responsable se entrega en el empalme (lección L3.3).</p></div>
           <div><h4>Lo que cuesta no hacerlo</h4><p>No verificar, o vincular a una persona inhabilitada, se sanciona con multas de 50 a 500 salarios mínimos (Ley 2375 de 2024). Si el club no tiene personería jurídica, pueden responder los directivos.</p></div>
         </div>
         <p class="tip">La consulta pide datos de la entidad. Si tu club no tiene NIT, pregunta en la liga o en la oficina de deportes del municipio cómo hacerla. Y recuerda que el registro solo muestra condenas: el código de conducta (inducción I2) y las reglas de los dos adultos siguen siendo necesarios.</p>`
     },
     {
       titulo: 'Lo que la comisión disciplinaria no decide',
-      html: `<p>La comisión resuelve las faltas deportivas y de convivencia del club. Pero <b>un caso de abuso o violencia contra un jugador no se “arregla internamente”</b>:</p>
+      html: `<p>La comisión del club conoce las faltas de sus miembros y las de los eventos que organiza el club (art. 26). Hay dos cosas que no decide sola:</p>
+        <ul>
+          <li><b>Las faltas en los partidos de la liga</b> las juzga primero la comisión disciplinaria del torneo, con su código: suspensiones y multas. El club puede tomar además una medida interna, con su procedimiento, pensada para formar al jugador y no para castigarlo dos veces.</li>
+          <li><b>Un caso de abuso o violencia contra un jugador no se “arregla internamente”.</b> Toda persona debe denunciar los delitos que conozca y que deban investigarse de oficio (Ley 906 de 2004, art. 67).</li>
+        </ul>
+        <p>En los casos de abuso:</p>
         <ul>
           <li>Se sigue la ruta de protección y se denuncia ante las autoridades (inducción I3). El entrenador tiene el deber legal de denunciar los hechos que puedan ser delito (Ley 2521 de 2025, art. 6).</li>
           <li>En los casos de explotación sexual de menores, quien lo sabe por su oficio y no lo informa comete un delito (Código Penal, art. 219-B).</li>
@@ -77,7 +83,7 @@ export default {
       q: 'El vicepresidente de una junta de 5 lleva seis reuniones seguidas sin asistir y no ha dado explicaciones. Los otros cuatro siguen activos. ¿Qué puede hacer el club?',
       o: [
         ['Esperar a la próxima asamblea electiva, porque solo la asamblea puede cambiar a un directivo.', 0, 'La norma permite algo más ágil: si conservan la mayoría elegida por la asamblea, los demás miembros nombran el reemplazo (art. 16).'],
-        ['Los otros cuatro miembros nombran su reemplazo, que completa el período, y el club pide la actualización del reconocimiento.', 1, 'Así es. Faltar sin justa causa a 5 reuniones seguidas permite el reemplazo (art. 16); quien entra completa el período (art. 14) y el cambio se reporta (art. 36). Dejen todo en actas, con las listas de asistencia.'],
+        ['Después de avisarle por escrito y darle un plazo para justificar, los otros cuatro nombran su reemplazo, que completa el período, y el club pide la actualización del reconocimiento.', 1, 'Así es. Faltar sin justa causa a 5 reuniones seguidas permite el reemplazo (art. 16); quien entra completa el período (art. 14) y el cambio se reporta (art. 36). Avisarle antes y dejar todo en actas, con las listas de asistencia, evita que el reemplazo se impugne.'],
         ['Nombrar el reemplazo por un período nuevo de 4 años.', 0, 'Cualquier reemplazo dentro del período es para completarlo (art. 14).']
       ]
     },
