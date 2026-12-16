@@ -22,7 +22,7 @@ export default {
     {
       titulo: 'Cómo se inscribe un jugador',
       html: `<ol class="ladder">
-          <li><div><h4>El club inscribe al jugador en la liga</h4><p>Solo se inscriben jugadores afiliados al club (lección L4.2). Con la solicitud, el documento de identidad, la foto y el certificado médico (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo B). El Estatuto pide autorización de los padres para los menores de 16, pero en la ley colombiana todo menor de 18 actúa por medio de su representante legal: <b>pide su firma para todos los menores</b>.</p></div></li>
+          <li><div><h4>El club inscribe al jugador en la liga</h4><p>Solo se inscriben jugadores afiliados al club (lección L4.2). Con la solicitud, el documento de identidad, la foto y el certificado médico (Estatuto del Jugador de la Federación Colombiana de Fútbol, Resolución 2798 de 2011, con modificaciones hasta la Resolución 4251 de 2021, anexo B). El Estatuto pide autorización de los padres para los menores de 16, pero en la ley colombiana todo menor de 18 actúa por medio de su representante legal: <b>pide su firma para todos los menores</b>.</p></div></li>
           <li><div><h4>La liga lo registra en el sistema de la Federación</h4><p>El registro se hace en <b>COMET</b>, el sistema de la Federación Colombiana de Fútbol que exige el Reglamento Interclubes 2026 de Difútbol (art. 14); confirma en la liga que es el que usa para sus torneos. Allí queda la ficha del jugador, que lo acompaña si cambia de club.</p></div></li>
           <li><div><h4>Se inscribe en cada torneo</h4><p>Cada torneo tiene su reglamento, con fechas, cupos y documentos. En los campeonatos nacionales de Difútbol (Reglamento Interclubes 2026, Res. 06125 de 2025), por ejemplo, <b>sin carné no se juega</b> y el árbitro puede pedir además el documento de identidad (Reglamento Interclubes 2026, art. 19).</p></div></li>
         </ol>
@@ -53,7 +53,7 @@ export default {
     {
       titulo: 'Traslados durante la temporada',
       html: `<ul>
-          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y el Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018) limita a dos los clubes por temporada (art. 6). En el reglamento de la FIFA la regla general es un poco distinta: hasta tres clubes registrados en una temporada, con partidos oficiales en máximo dos. Antes de prometerle algo a una familia, confirma en la liga la regla vigente.</li>
+          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y el Estatuto del Jugador limita a dos los clubes por temporada (art. 6). En el reglamento de la FIFA la regla general es un poco distinta: hasta tres clubes registrados en una temporada, con partidos oficiales en máximo dos. Antes de prometerle algo a una familia, confirma en la liga la regla vigente.</li>
           <li>No se puede pedir la transferencia mientras se juega un campeonato oficial. Si el jugador es menor de 18, la solicitud la firma su representante legal (Estatuto, anexo D).</li>
           <li>Ojo con las deudas: el Estatuto del Jugador (anexo D) dice que las deudas de cuotas con el club <b>no impiden la transferencia</b> en la Federación. Con un menor, prima su interés superior: la deuda no se cobra reteniéndolo (lección L4.2). Las reglas completas de la transferencia, en el capítulo L5.</li>
         </ul>`
@@ -98,7 +98,7 @@ export default {
       o: [
         ['Puede irse cuando quiera, porque es aficionado y no tiene contrato.', 0, 'Ser aficionado no cambia la regla: el Estatuto del Jugador de la FCF no permite pedir la transferencia mientras se juega un campeonato oficial.'],
         ['Puede irse si su nuevo club paga los derechos de formación.', 0, 'Los derechos de formación aplican en otros momentos, como cuando un jugador firma como profesional (capítulo L5). No resuelven el problema del campeonato en curso.'],
-        ['Debe esperar a que termine el campeonato para pedir la transferencia.', 1, 'Así es (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo D).']
+        ['Debe esperar a que termine el campeonato para pedir la transferencia.', 1, 'Así es (Estatuto del Jugador, anexo D).']
       ]
     },
     {

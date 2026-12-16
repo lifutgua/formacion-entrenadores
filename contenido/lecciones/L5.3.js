@@ -22,12 +22,12 @@ export default {
     {
       titulo: 'Qué es y cuándo se causa',
       html: `<ul>
-          <li>La indemnización por formación se causa cuando un jugador <b>firma su primer contrato como profesional</b> y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador de la Federación Colombiana de Fútbol (versión con las modificaciones hasta la Resolución 4251 de 2021), art. 34). Si el jugador tiene entre 15 y 17 años, su contrato necesita además la autorización del inspector de trabajo y tiene límites de jornada (Ley 1098 de 2006, arts. 113 y 114; lección L5.4).</li>
+          <li>La indemnización por formación se causa cuando un jugador <b>firma su primer contrato como profesional</b> y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador de la Federación Colombiana de Fútbol (Resolución 2798 de 2011, con modificaciones hasta la Resolución 4251 de 2021), art. 34). Si el jugador tiene entre 15 y 17 años, su contrato necesita además la autorización del inspector de trabajo y tiene límites de jornada (Ley 1098 de 2006, arts. 113 y 114; lección L5.4).</li>
           <li>La paga el club que lo contrata a los clubes que lo formaron. Se cuentan las temporadas desde la de sus 12 años hasta la de sus 21.</li>
           <li>Solo cobran los clubes afiliados a una liga, inscritos en el Sistema Comet y con <b>reconocimiento deportivo vigente</b> durante esas temporadas y al momento de reclamar (art. 34, num. 1.3).</li>
           <li><b>No se cuentan las temporadas en que el jugador no estuvo inscrito en una competición oficial</b> (art. 34, num. 1.4). Los amistosos y los festivales no cuentan.</li>
         </ul>
-        <p class="tip">Según el Estatuto, la indemnización nacional no aplica al fútbol femenino ni al fútbol sala (art. 34, parágrafo). Aun así, conviene documentar la formación de todas las jugadoras y jugadores: las reglas pueden cambiar.</p>`
+        <p class="tip">Según el Estatuto, la indemnización nacional no aplica al fútbol femenino ni al fútbol sala (art. 34, parágrafo). Aun así, conviene documentar la formación de todas las jugadoras y jugadores: las reglas pueden cambiar. Si una jugadora firma su primer contrato en otro país, consulta con un abogado deportivo qué reglas de la FIFA aplican.</p>`
     },
     {
       titulo: 'Cuánto vale',
@@ -37,6 +37,11 @@ export default {
           <div><h4>Selección Colombia</h4><p>Si el jugador jugó con una selección Colombia en una competición oficial de la CONMEBOL o la FIFA, el valor se duplica.</p></div>
         </div>
         <p>Se usa el salario mínimo del momento en que el jugador firma y se inscribe como profesional. Se paga dentro de los 30 días siguientes y <b>solo en una cuenta a nombre del club formador</b>, nunca a una persona (art. 35). Los clubes pueden pactar otra cosa por escrito, pero el acuerdo debe registrarse ante la Federación (art. 34, num. 2). Hay dos años para reclamar (art. 36).</p>
+        <ul>
+          <li><b>Varios clubes formadores.</b> Si el jugador pasó por varios clubes, cada uno cobra solo las temporadas en que lo tuvo inscrito.</li>
+          <li><b>Cómo se reclama.</b> Primero, una carta al club profesional con el cálculo y las pruebas. Si no paga en los 30 días, la reclamación ante la Federación (art. 36). El proceso puede tener costos: conviene un abogado deportivo.</li>
+          <li><b>Es plata del club.</b> La indemnización es un ingreso del club: entra en su contabilidad y en su declaración de renta (lección L2.3). Que la asamblea decida en qué se usa, como canchas, becas o formación de entrenadores, y que se informe en la rendición de cuentas (bloque Administrativo, A4.3).</li>
+        </ul>
         <p class="tip">Ejemplo: cuatro temporadas inscrito entre los 12 y los 15 años y dos entre los 16 y los 17 suman 4 × 6 + 2 × 12 = 48 salarios mínimos. Con el mínimo de 2026 ($1.750.905), son unos $84 millones.</p>
         <p>Aparte, cuando un aficionado se inscribe como profesional, el club profesional paga derechos de inscripción a la liga (1,5 salarios mínimos) y a Difútbol (uno), salvo que el jugador venga de sus propias divisiones menores (Estatuto del Jugador, anexo A, parágrafos I y II). Ese pago es para la liga y Difútbol, no para el club formador.</p>`
     },
@@ -48,6 +53,7 @@ export default {
           <li><div><h4>Que el club puede recibir el pago</h4><p>Una cuenta bancaria a nombre del club (art. 35). Para eso el club necesita personería jurídica y NIT: el reconocimiento deportivo solo no basta para abrir una cuenta a su nombre (lección L2.3).</p></div></li>
         </ol>
         <p class="tip">La Cámara Nacional de Resolución de Disputas de la Federación ha negado indemnizaciones a clubes aficionados por no probar la inscripción en una competición oficial (por ejemplo, el laudo CNRD 012 de 2021, del 13 de agosto de 2021).</p>
+        <p class="tip"><b>La regla de oro del club formador.</b> Cada temporada, inscribe a todos tus jugadores de 12 años en adelante en al menos un torneo oficial de la liga, aunque la categoría no tenga opciones de ganar, y pon esas inscripciones en el presupuesto (bloque Administrativo, A4.1). Si la liga no organiza torneo para una categoría, pregunta por escrito si hay otra competición oficial que cuente. Una temporada sin inscripción no se puede recuperar después.</p>
         <p><b>Qué guardar de cada jugador:</b></p>
         <div class="cards">
           <div><h4>Inscripciones</h4><p>La constancia de inscripción en el Sistema Comet y las planillas oficiales de cada torneo de la liga.</p></div>

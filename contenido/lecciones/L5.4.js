@@ -2,7 +2,7 @@
 export default {
   id: 'L5.4',
   lead: 'Cuando un jugador destaca, aparecen ojeadores, “empresarios” y promesas de pruebas en el exterior. Algunos son serios; otros buscan quedarse con un porcentaje del futuro del jugador o cobrarle a la familia. Aquí ves qué no se puede firmar y cómo protege el club a sus jugadores. Al final te llevas el protocolo del club ante ofertas.',
-  momentos: { situacion: 1, clave: 7, herramienta: 3, comprueba: 2 },
+  momentos: { situacion: 1, clave: 7, herramienta: 3, comprueba: 3 },
 
   situacion: {
     titulo: 'El “contrato de representación”',
@@ -26,6 +26,7 @@ export default {
           <li>Un menor de 15 años no puede trabajar, salvo excepciones autorizadas por el inspector de trabajo (Ley 1098 de 2006, art. 35). Para los profesionales, la Corte dijo que no hay derechos deportivos sin contrato de trabajo vigente. Una “cesión de derechos deportivos” de un aficionado de 13 años no tiene respaldo: lo que tiene el club es su inscripción, y su paso a otro club sigue el procedimiento de transferencia (lección L5.2).</li>
           <li>La Corte ha protegido a jugadores frente a clubes que los retenían, y ha advertido que un jugador no puede tratarse como un simple activo (Sentencias T-498 de 1994 y T-740 de 2010).</li>
           <li>El entrenador tiene prohibido limitar la libertad de elección de los deportistas (Ley 2521 de 2025, art. 7).</li>
+          <li>Tampoco se “recomienda” a un jugador a cambio de plata: un entrenador o un directivo que recibe comisiones de clubes, academias o agentes por sus jugadores deja de decidir pensando en ellos. Si un club profesional quiere apoyar al club formador, lo hace por escrito, a nombre del club y en su cuenta.</li>
         </ul>
         <p class="tip">Lo que protege de verdad al club formador es la indemnización por formación, pagada directamente al club, y un buen expediente de cada jugador (lección L5.3).</p>`
     },
@@ -37,7 +38,7 @@ export default {
           <div><h4>Con licencia</h4><p>Los agentes deben tener licencia de la FIFA. La Federación ha pedido a los clubes aficionados no trabajar con agentes sin licencia (circular del 19 de mayo de 2026).</p></div>
         </div>
         <p class="tip">Señales de alerta: piden dinero a la familia, prometen un club extranjero, piden firmar un porcentaje o exclusividad, o hablan con el jugador a espaldas de sus padres.</p>
-        <div class="oscuro"><h4>Si alguien quiere sacar a un jugador del país</h4><p>Un menor solo puede salir de Colombia con el permiso autenticado del padre o la madre que no viaja con él, o de ambos si viaja con otra persona, con destino, propósito y fechas (Ley 1098 de 2006, art. 110). Si un “empresario” ofrece llevarlo, pide plata o quiere que viaje sin su familia, no es solo una posible estafa: puede ser trata de personas, que es un delito (Código Penal, art. 188A). Avisa a la familia y denuncia ante el ICBF (141) o la Fiscalía (122). Es la ruta de protección que anotaste en el mapa de la lección L1.1.</p></div>`
+        <div class="oscuro"><h4>Si alguien quiere sacar a un jugador del país</h4><p>Un menor solo puede salir de Colombia con el permiso autenticado del padre o la madre que no viaja con él, o de ambos si viaja con otra persona, con destino, propósito y fechas (Ley 1098 de 2006, art. 110). Si un “empresario” ofrece llevarlo, pide plata o quiere que viaje sin su familia, no es solo una posible estafa: puede ser trata de personas, que es un delito (Código Penal, art. 188A). Avisa a la familia y denuncia ante el ICBF (141) o la Fiscalía (122). Si ya le cobraron plata a la familia, también puede denunciar la estafa ante la Fiscalía. Es la ruta de protección que anotaste en el mapa de la lección L1.1.</p></div>`
     },
     {
       titulo: 'Pruebas, viajes y primer contrato',
@@ -55,8 +56,8 @@ export default {
     intro: 'Marca qué tiene tu club. El protocolo sirve para que todos los entrenadores actúen igual cuando aparece un ojeador o una oferta.',
     tituloSalida: 'PROTOCOLO DEL CLUB ANTE OFERTAS POR UN JUGADOR',
     campos: [
-      { id: 'responsable', etiqueta: 'Quién atiende a ojeadores y clubes interesados', placeholder: 'Nombre y cargo' },
-      { id: 'asesor', etiqueta: 'Abogado deportivo o persona de la liga que asesora', placeholder: 'Nombre y contacto' }
+      { id: 'responsable', etiqueta: 'Quién atiende a ojeadores y clubes interesados', placeholder: 'Cargo (el nombre va en el documento impreso)' },
+      { id: 'asesor', etiqueta: 'Abogado deportivo o entidad que asesora', placeholder: 'Ej.: oficina jurídica de la liga, con su teléfono' }
     ],
     requeridos: ['responsable'],
     grupos: [
@@ -67,6 +68,7 @@ export default {
       { nombre: 'Cuando aparece alguien', items: [
         { t: 'Pedimos identificación, a quién representa y su licencia de agente, y lo verificamos con la liga o la Federación.', nota: 'Sin licencia, no se trabaja con él.' },
         { t: 'Informamos a los padres y nunca dejamos al jugador a solas con el ojeador.', nota: 'Ningún adulto externo a solas con un jugador.' },
+        { t: 'El responsable anota cada contacto: fecha, quién, a quién representa, si se verificó la licencia y qué se le dijo a la familia.', nota: 'Guárdalo con acceso restringido: prueba que el club actuó bien.' },
         { t: 'Advertimos a la familia que no pague nada ni firme porcentajes o exclusividades.', nota: 'Reglamento FIFA, art. 18ter.' },
         { t: 'Si piden dinero, ofrecen viajes al exterior o buscan al jugador a espaldas de la familia, avisamos a la familia y activamos la ruta de protección.', nota: 'Ruta de protección (lección L1.1): ICBF 141, Fiscalía 122.' }
       ] },
@@ -75,7 +77,8 @@ export default {
         { t: 'Si no paga, reclamamos ante la Federación dentro de los dos años.', nota: 'Art. 36.' }
       ] },
       { nombre: 'Nunca', items: [
-        { t: 'El club no retiene autorizaciones de transferencia ni hace firmar “cesiones de derechos” de menores.', nota: 'Lecciones L5.1 y L5.2.' }
+        { t: 'El club no retiene autorizaciones de transferencia ni hace firmar “cesiones de derechos” de menores.', nota: 'Lecciones L5.1 y L5.2.' },
+        { t: 'Ningún entrenador ni directivo recibe pagos, comisiones ni regalos de clubes, academias, agentes u ojeadores por un jugador.', nota: 'Cualquier apoyo va por escrito, a nombre del club y a su cuenta (lección L5.3).' }
       ] }
     ],
     veredicto: r => r.si === r.total ? 'El club tiene un protocolo para proteger a sus jugadores ante las ofertas.' : 'Empieza por informar a las familias: es la mejor defensa contra los falsos empresarios.'
@@ -96,6 +99,14 @@ export default {
         ['Es válido si lo firman los dos padres.', 0, 'Un aficionado de esa edad no tiene un contrato de trabajo, y un menor de 15 años no puede trabajar. Lo que el club tiene es su inscripción, no algo que se pueda ceder.'],
         ['No tiene respaldo: el club solo tiene la inscripción de esos jugadores, y su paso a otro club sigue el procedimiento de transferencia del Estatuto.', 1, 'Así es: los jugadores pueden ser titulares de sus propios derechos deportivos (C-320 de 1997). Lo que protege al club es la indemnización por formación y un buen expediente.'],
         ['Es válido si el club no cobra nada por la cesión.', 0, 'Que no haya cobro no cambia que la cesión no tiene respaldo legal.']
+      ]
+    },
+    {
+      q: 'Una academia de otra ciudad le ofrece al entrenador de la sub-15 un pago por cada jugador que le “recomiende”. ¿Qué es correcto?',
+      o: [
+        ['Aceptar, si el entrenador le cuenta a la junta.', 0, 'Contarlo no quita el conflicto de interés: el entrenador empieza a decidir pensando en el pago y no en el jugador.'],
+        ['Rechazarlo: ningún entrenador ni directivo recibe pagos por jugadores. Si la academia quiere apoyar al club, lo hace por escrito, a nombre del club y en su cuenta.', 1, 'Correcto. Y la decisión de ir a otra academia es de la familia y del jugador, con información clara.'],
+        ['Aceptar, si el pago es pequeño y el jugador de verdad mejora.', 0, 'El monto no cambia el problema. El protocolo del club debe prohibirlo.']
       ]
     }
   ],

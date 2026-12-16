@@ -32,7 +32,7 @@ export function texto(d, usuario) {
   const r = calcular(d);
   const temporadas = EDADES.map(e => {
     const a = anioDe(d, e);
-    return `${d['t' + e] === 'si' ? '[x]' : '[ ]'} Temporada de sus ${e} años${a ? ` (${a})` : ''}`;
+    return `${d['t' + e] === 'si' ? '[x]' : '[ ]'} Temporada de sus ${e} años${a ? ` (${a})` : ''}${d['t' + e] === 'si' ? '' : ' · no cuenta: sin inscripción oficial con el club'}`;
   }).join('\n');
   return `CÁLCULO DE LA INDEMNIZACIÓN POR FORMACIÓN (estimado)
 Club formador: ${v(d.club || (usuario && usuario.club))}
@@ -46,10 +46,10 @@ CÁLCULO
 • De 12 a 15 años: ${r.menores} temporada(s) × 6 salarios mínimos = ${r.menores * 6}
 • De 16 a 21 años: ${r.mayores} temporada(s) × 12 salarios mínimos = ${r.mayores * 12}${d.seleccion === 'si' ? '\n• Jugó con una selección Colombia en competición oficial de la CONMEBOL o la FIFA: el valor se duplica.' : ''}
 • Total: ${r.salarios} salarios mínimos × ${pesos(r.smmlv)} = ${pesos(r.pesos)}
-(Se usa el salario mínimo del momento en que firme y se inscriba como profesional; aquí, ${pesos(r.smmlv)}.)${d.reconocimiento === 'si' ? '' : '\n\nOJO: no marcaste que el club tuvo reconocimiento deportivo vigente en todas esas temporadas. Las temporadas sin reconocimiento vigente pueden no contar (art. 34, num. 1.3): quítalas del cálculo o verifica con la liga.'}${d.pruebas === 'si' ? '' : '\nOJO: no marcaste que tienes las constancias de inscripción de cada temporada. Sin ellas, la temporada no se puede probar (lección L5.3).'}
+(Se usa el salario mínimo del año en que firme y se inscriba como profesional; aquí, ${pesos(r.smmlv)}. Actualízalo cada año: el valor final depende de ese momento.)${d.reconocimiento === 'si' ? '' : '\n\nOJO: no marcaste que el club tuvo reconocimiento deportivo vigente en todas esas temporadas. Las temporadas sin reconocimiento vigente pueden no contar (art. 34, num. 1.3): quítalas del cálculo o verifica con la liga.'}${d.pruebas === 'si' ? '' : '\nOJO: no marcaste que tienes las constancias de inscripción de cada temporada. Sin ellas, la temporada no se puede probar (lección L5.3).'}
 
 CUÁNDO SE COBRA
-• Solo si el jugador firma su primer contrato como profesional y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador FCF, versión con modificaciones hasta 2021, art. 34).
+• Solo si el jugador firma su primer contrato como profesional y se inscribe como tal en el Sistema Comet antes de terminar la temporada en que cumple 23 años (Estatuto del Jugador FCF, Res. 2798 de 2011 con modificaciones hasta la Res. 4251 de 2021, art. 34).
 • La paga el club que lo contrata, dentro de los 30 días siguientes, y solo en una cuenta a nombre del club formador (art. 35).
 • Los clubes pueden pactar otra cosa por escrito; el acuerdo se registra ante la Federación (art. 34, num. 2).
 • Hay dos años para reclamar ante la Federación (art. 36).
