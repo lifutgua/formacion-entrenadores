@@ -27,6 +27,7 @@ export default {
           <li><div><h4>Se inscribe en cada torneo</h4><p>Cada torneo tiene su reglamento, con fechas, cupos y documentos. En los campeonatos nacionales de Difútbol (Reglamento Interclubes 2026, Res. 06125 de 2025), por ejemplo, <b>sin carné no se juega</b> y el árbitro puede pedir además el documento de identidad (Reglamento Interclubes 2026, art. 19).</p></div></li>
         </ol>
         <p><b>¿Cuántos jugadores?</b> Para constituir el club bastan 10 deportistas (lección L1.2), pero cada torneo fija en su reglamento cuántos jugadores debe tener inscritos cada equipo, como mínimo y como máximo, y cuántos se pueden inscribir o cambiar durante el torneo. Pide el reglamento antes de abrir una categoría: un equipo con el mínimo justo se queda sin jugar si dos jugadores se enferman o se lesionan.</p>
+        <p>Los carnés los guarda el <b>delegado</b> del club: se revisan antes de cada partido y no se entregan a los jugadores, para que no se pierdan (bloque Administrativo, A2.3). Si uno se pierde, pregunta en la liga cuánto tarda y cuánto cuesta el duplicado.</p>
         <p class="tip">El presidente del club responde por la veracidad de los datos y debe verificar los documentos en la fuente que los expidió (Reglamento Interclubes 2026, art. 20). El registro civil se verifica con la Registraduría o la notaría que lo expidió: es la mejor defensa ante una reclamación. Firmar una planilla sin revisarla no es un trámite menor.</p>`
     },
     {
@@ -37,7 +38,7 @@ export default {
           <div><h4>Sub-15</h4><p>Nacidos a partir del 1 de enero de 2011.</p></div>
           <div><h4>Sub-17</h4><p>Nacidos a partir del 1 de enero de 2009.</p></div>
         </div>
-        <p class="tip">Regla práctica: <b>año de la temporada menos el número de la categoría</b>. Sub-13 en 2026: 2026 − 13 = 2013. Pero cada torneo de la liga fija sus propias categorías: confírmalas en su reglamento.</p>`
+        <p class="tip">Regla práctica: <b>año de la temporada menos el número de la categoría</b>. Sub-13 en 2026: 2026 − 13 = 2013. Pero cada torneo de la liga fija sus propias categorías: algunos usan categorías de dos años o mixtas en las edades tempranas. Confírmalas en su reglamento cada temporada.</p>`
     },
     {
       titulo: 'La edad no se negocia',
@@ -46,12 +47,13 @@ export default {
           <li>La falsedad en la edad, la adulteración del registro civil y la suplantación de jugadores son <b>faltas graves</b>: el equipo pierde los puntos y puede ser expulsado del campeonato (arts. 82 y 84). Quien falsifica documentos puede ser suspendido <b>hasta por cinco años</b> (art. 96).</li>
           <li>Además, alterar un registro civil es un delito, y el que más pierde es el jugador: compite con jugadores menores, aprende menos y queda con un documento falso.</li>
         </ul>
-        <p class="tip">Si una familia te propone “arreglar” la edad de un jugador, la respuesta es no. Explícale que el jugador puede quedar sancionado y el club también.</p>`
+        <p class="tip"><b>Documentos recientes.</b> Un jugador migrante o un colombiano nacido en el exterior puede tener un registro civil expedido hace poco, aunque su edad sea real, y la regla de los tres años lo puede dejar por fuera de un nacional. Pregunta con tiempo en la liga cómo prueba su edad, qué documentos del país de origen sirven y si necesitan apostilla. Pregunta también qué pasa si la familia no da el consentimiento para la resonancia, y explícaselo antes de inscribirlo en un nacional.</p>
+        <p class="tip">Si una familia te propone “arreglar” la edad de un jugador, la respuesta es no. Explícale que el jugador puede quedar sancionado y el club también. Y si sabes que otro club ofrece falsificar documentos, infórmalo a la liga: perjudica a todos los que compiten limpio.</p>`
     },
     {
       titulo: 'Traslados durante la temporada',
       html: `<ul>
-          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y en máximo dos clubes por temporada (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), art. 6).</li>
+          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y el Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018) limita a dos los clubes por temporada (art. 6). En el reglamento de la FIFA la regla general es un poco distinta: hasta tres clubes registrados en una temporada, con partidos oficiales en máximo dos. Antes de prometerle algo a una familia, confirma en la liga la regla vigente.</li>
           <li>No se puede pedir la transferencia mientras se juega un campeonato oficial. Si el jugador es menor de 18, la solicitud la firma su representante legal (Estatuto, anexo D).</li>
           <li>Ojo con las deudas: el Estatuto del Jugador (anexo D) dice que las deudas de cuotas con el club <b>no impiden la transferencia</b> en la Federación. Con un menor, prima su interés superior: la deuda no se cobra reteniéndolo (lección L4.2). Las reglas completas de la transferencia, en el capítulo L5.</li>
         </ul>`
@@ -61,7 +63,7 @@ export default {
       html: `<p>En La Guajira es común entrenar a jugadores venezolanos. El Reglamento de la FIFA sobre el Estatuto y la Transferencia de Jugadores (art. 19) protege a los menores: prohíbe su transferencia internacional y también la <b>primera inscripción de un menor extranjero</b>, aunque nunca haya jugado federado en su país, salvo excepciones. Las que más aplican aquí:</p>
         <div class="cards">
           <div><h4>Los padres se trasladaron</h4><p>La familia llegó a Colombia por razones ajenas al fútbol, como trabajo o protección. Es la excepción típica de las familias migrantes.</p></div>
-          <div><h4>Zona de frontera</h4><p>El jugador vive a máximo 50 km de la frontera, el club está a máximo 50 km del otro lado, entre la casa y el club no hay más de 100 km y el jugador sigue viviendo con sus padres.</p></div>
+          <div><h4>Zona de frontera</h4><p>El jugador vive a máximo 50 km de la frontera, el club está a máximo 50 km del otro lado, entre la casa y el club no hay más de 100 km, el jugador sigue viviendo con sus padres y <b>las dos federaciones dan su consentimiento</b>. Es para el jugador que vive del otro lado y cruza a entrenar, por ejemplo desde Paraguachón a Maicao. El que ya vive en Colombia entra normalmente por la excepción de los padres trasladados.</p></div>
           <div><h4>Cinco años en el país</h4><p>Si el menor ha vivido al menos cinco años seguidos en Colombia, la restricción de primera inscripción no aplica.</p></div>
         </div>
         <p>Hay también una excepción humanitaria para menores que salieron de su país sin sus padres y están protegidos. Si el jugador tiene <b>menos de 10 años</b>, la Federación verifica la excepción sin pedir aprobación a la FIFA; desde los 10 años, por regla general, se necesita aprobación de la FIFA.</p>
@@ -70,6 +72,7 @@ export default {
           <li>Confirma con la liga si necesita aprobación de la Federación o de la FIFA.</li>
           <li>Reúne los documentos que prueban por qué vive en Colombia y su documento migratorio.</li>
           <li>No lo inscribas sin la aprobación: el equipo puede perder los puntos.</li>
+          <li>Guarda copia de la aprobación en el expediente del jugador: si se va a otro club, ese club la va a necesitar.</li>
         </ol>
         <p class="tip">Mientras tanto, <b>el jugador puede entrenar y jugar amistosos con el club</b>. La regla de la FIFA limita la inscripción en competencias oficiales, no su derecho a hacer deporte.</p>`
     }

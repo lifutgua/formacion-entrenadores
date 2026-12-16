@@ -40,7 +40,7 @@ export default {
       html: `<ul>
           <li>Necesita la <b>autorización de transferencia</b> (renuncia a la afiliación) que expide la administración del club anterior (art. 8, num. 5). Pídela por escrito; si es menor, la firma su representante legal.</li>
           <li>La Resolución 410 no fija condiciones para darla. En el fútbol, además, la transferencia queda registrada en la Federación por medio de la liga, y el Estatuto del Jugador de la FCF tiene sus propias reglas. Lo vemos a fondo en el capítulo L5.</li>
-          <li>Si el club anterior se niega o no responde, pide la respuesta por escrito y consulta a la liga.</li>
+          <li>Si el club anterior se niega o no responde, pide la respuesta por escrito y consulta a la liga. Ayuda que los estatutos de cada club fijen un plazo para responder estas solicitudes (lección L3.1); si se vence, pide a la liga que intervenga.</li>
         </ul>
         <p class="tip">Si la familia debe cuotas al club anterior, la deuda es de la familia, no del jugador: se cobra por las vías normales, pero no se usa para impedir que juegue. Con un menor prima su interés superior (Ley 1098 de 2006, art. 8). Y no inscribas en torneos a un jugador que viene de otro club hasta tener la autorización.</p>`
     },
@@ -48,10 +48,10 @@ export default {
       titulo: 'Los datos de un menor se pueden tratar, con condiciones',
       html: `<div class="cards">
           <div><h4>La regla</h4><p>La Ley 1581 de 2012 protege especialmente los datos de niños y adolescentes (art. 7). Se pueden tratar cuando el uso responde a su interés superior y respeta sus derechos, con la <b>autorización del representante legal</b>, después de escuchar la opinión del jugador según su madurez (Decreto 1377 de 2013, art. 12).</p></div>
-          <div><h4>Lo que se informa</h4><p>Qué datos y para qué (todas las finalidades, concretas), qué respuestas son voluntarias, los derechos de la familia (conocer, actualizar, rectificar, revocar, quejarse ante la Superintendencia de Industria y Comercio) y quién responde por el club (Ley 1581, arts. 8 y 12).</p></div>
-          <div><h4>Datos sensibles</h4><p>Los datos de salud, como el certificado médico o una ficha de alergias, son sensibles (art. 5): se piden con autorización expresa y se guardan con acceso restringido.</p></div>
+          <div><h4>Lo que se informa</h4><p>Qué datos y para qué (todas las finalidades, concretas), qué respuestas son voluntarias, los derechos de la familia (conocer, actualizar, rectificar, revocar, quejarse ante la Superintendencia de Industria y Comercio) y quién responde por el club (Ley 1581, arts. 8 y 12). Además, el club debe tener una <b>política de tratamiento</b> corta y por escrito, y la autorización remite a ella (Decreto 1377 de 2013, art. 13). La herramienta te deja un borrador.</p></div>
+          <div><h4>Datos sensibles</h4><p>Los datos de salud son sensibles (art. 5), y ninguna actividad se puede condicionar a que se entreguen (Decreto 1377, art. 6). La norma deportiva exige el certificado médico de aptitud (Resolución 410, art. 8), pero el club solo necesita saber si el jugador está <b>apto</b>: pide que el certificado diga eso, sin diagnósticos. Cualquier otro dato de salud, como una ficha de alergias o medicamentos, es opcional, se pide con autorización expresa y se guarda con acceso restringido.</p></div>
         </div>
-        <p class="tip">La autorización se pide al recoger los datos, es decir, en la afiliación, y el club debe poder probarla: guarda la copia firmada (Decreto 1377, art. 5; Ley 1581, art. 17).</p>`
+        <p class="tip">La autorización se pide al recoger los datos, es decir, en la afiliación, y el club debe poder probarla: guarda la copia firmada (Decreto 1377, art. 5; Ley 1581, art. 17). Del certificado de afiliación a salud basta saber a qué EPS pertenece el jugador. Y un club pequeño normalmente no tiene que inscribir sus bases de datos en el registro de la Superintendencia, que hoy aplica a entidades con activos altos; si el club crece mucho, consúltalo.</p>`
     },
     {
       titulo: 'Lo necesario y lo opcional, por separado',
@@ -59,16 +59,16 @@ export default {
           <li><b>Necesario:</b> los datos para afiliar e inscribir al jugador y comunicarse con la familia. Si la familia no los entrega, el club no puede afiliarlo, porque la norma deportiva los exige.</li>
           <li><b>Opcional:</b> la ficha de salud, las fotos para uso interno, las fotos en redes, el nombre junto a la foto. Cada uso se autoriza por separado, con un “sí” o un “no”, y <b>el jugador juega igual</b> si la familia dice que no.</li>
           <li><b>Revocable:</b> la familia puede retirar cuando quiera la autorización de lo opcional, y el club deja de usarlo desde ese momento.</li>
-          <li><b>La imagen:</b> una autorización general no permite cualquier uso. Nada de fotos con nombre completo, colegio o barrio, y nada de uso comercial (un patrocinador) sin autorización expresa. Si el jugador no quiere que publiquen su foto, aunque su familia lo haya autorizado, lo prudente es no publicarla.</li>
+          <li><b>La imagen:</b> una autorización general no permite cualquier uso. Nada de fotos con nombre completo, colegio o barrio, y nada de uso comercial (un patrocinador) sin autorización expresa. Si el jugador no quiere que publiquen su foto, aunque su familia lo haya autorizado, lo prudente es no publicarla. En las fotos de grupo, ubica al jugador sin autorización de espaldas o fuera del cuadro, o no publiques la foto si se le reconoce.</li>
         </ul>
-        <p class="tip"><b>Las cinco reglas prácticas:</b> pide solo lo que necesitas; guárdalo en un lugar con acceso restringido; no compartas listas con datos en grupos; borra lo que ya no necesitas; y si los datos se filtran, avisa a las familias y corrige de inmediato. Cómo manejar las redes del club, en el bloque Administrativo (A8.1).</p>`
+        <p class="tip"><b>Las cinco reglas prácticas:</b> pide solo lo que necesitas; guárdalo en un lugar con acceso restringido; no compartas listas con datos en grupos; borra lo que ya no necesitas (salvo el expediente de formación, que se conserva aunque el jugador se vaya porque sirve para los derechos de formación, capítulo L5); y si los datos se filtran, avisa a las familias y corrige de inmediato. Cómo manejar las redes del club, en el bloque Administrativo (A8.1).</p>`
     }
   ],
 
   herramienta: {
     tipo: 'autorizacion',
     titulo: 'Arma el formato de autorización de tu club',
-    intro: 'Completa los datos del club y escoge las finalidades. Las necesarias van fijas; las opcionales quedan con casillas de “sí” y “no” para que cada familia decida.'
+    intro: 'Completa los datos del club y escoge las finalidades. Las necesarias van fijas; las opcionales quedan con casillas de “sí” y “no” para que cada familia decida. Debajo sale un borrador de la política de tratamiento del club.'
   },
 
   quiz: [

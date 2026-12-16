@@ -41,7 +41,9 @@ const DOCS = [
   ['docRegistro', 'Registro civil original de cada jugador, verificado en la fuente (la registraduría o notaría que lo expidió)'],
   ['docIdentidad', 'Copia del documento de identidad (tarjeta de identidad o cédula) de cada jugador'],
   ['docAfiliacion', 'Cada jugador está afiliado al club (lección L4.2) y tiene certificado médico'],
-  ['docPlanilla', 'Planilla o autorización firmada por uno de los padres o el representante legal de cada menor']
+  ['docPlanilla', 'Planilla o autorización firmada por uno de los padres o el representante legal de cada menor'],
+  ['docExtranjero', 'Si hay jugadores extranjeros: la liga confirmó si necesitan aprobación de la Federación o de la FIFA, y la tenemos'],
+  ['docCarnes', 'Los carnés quedan con el delegado y se revisan antes de cada partido']
 ];
 
 export function texto(d, usuario) {

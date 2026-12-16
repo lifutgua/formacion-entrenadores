@@ -34,25 +34,30 @@ export default {
         <ol class="docs">
           <li>Solicitud del presidente o representante legal.</li>
           <li>Copia de la resolución de reconocimiento deportivo <b>vigente</b>.</li>
-          <li>Listado de deportistas afiliados con <b>fecha de nacimiento, sexo, dirección y teléfono</b>, con el mínimo de deportistas del club.</li>
+          <li>Listado de deportistas afiliados, debidamente identificados, con <b>fecha de nacimiento, sexo, dirección y teléfono</b>, con el mínimo de deportistas del club.</li>
           <li>Copia del acta de la asamblea que eligió la administración y la comisión disciplinaria (y el control, si lo hay).</li>
           <li>Documento con el nombramiento del tercer miembro de la comisión disciplinaria (si hay junta, el acta donde se reparten los cargos).</li>
           <li>Copia de los estatutos aprobados por la asamblea; si el club tiene personería, con su inscripción ante la autoridad competente.</li>
           <li>Constancia de que el club conoce los estatutos, las reformas y los reglamentos de la liga, y de su voluntad de cumplirlos.</li>
           <li>Si tiene personería: copia de la personería y certificado de existencia y representación legal de <b>no más de tres meses</b>.</li>
           <li>Dirección, teléfono y correo de la parte administrativa del club.</li>
+          <li>Si es un club de una entidad no deportiva (un colegio, una empresa, una caja de compensación): certificado de existencia de la entidad, o el reconocimiento oficial si es un colegio.</li>
+          <li>Si es un club de un colegio: la constancia de nombramiento del rector o director.</li>
           <li>Los demás requisitos de los estatutos y reglamentos de la liga.</li>
         </ol>
-        <p class="tip">El listado tiene datos de menores. Entrégalo solo a la liga, por el canal que ella indique, nunca por grupos de WhatsApp. En el teléfono puedes poner el del representante legal (lección L4.2). Los clubes de colegios y otras entidades no deportivas presentan además el certificado de su entidad o el nombramiento del rector (art. 39).</p>`
+        <p>Los numerales 10 y 11 solo aplican a los clubes de entidades no deportivas, como los colegios. Un club deportivo común presenta los otros diez.</p>
+        <p class="tip">El listado tiene datos de menores. Entrégalo solo a la liga, por el canal que ella indique, nunca por grupos de WhatsApp. La norma pide dirección y teléfono, pero no más: no agregues EPS, colegio ni otros datos que no se piden. En el teléfono puedes poner el del representante legal (lección L4.2), y la familia debe saber, por la autorización de datos, que el club los entrega a la liga.</p>`
     },
     {
       titulo: 'Lo que puede pedir la liga, y qué hacer si no responde',
       html: `<ul>
-          <li>La liga puede pedir requisitos propios de sus estatutos y reglamentos, como una <b>cuota de afiliación</b> o un formato de solicitud (art. 39, num. 12). Pídelos por escrito antes de armar la carpeta.</li>
-          <li>Radica la solicitud por escrito y con sello de recibido. Si la liga no responde, puedes presentar un <b>derecho de petición</b> para que te informe en qué va el trámite (Ley 1755 de 2015).</li>
+          <li>La liga puede pedir requisitos propios de sus estatutos y reglamentos, como una <b>cuota de afiliación</b> o un formato de solicitud (art. 39, num. 12). Pídelos por escrito, con el documento de la liga que fija la cuota, antes de armar la carpeta.</li>
+          <li>Pon en el presupuesto del club todos los costos de la liga: afiliación, sostenimiento si lo hay, inscripción de cada equipo y carnés (bloque Administrativo, A4.1). Muchos clubes los descubren el día de la inscripción.</li>
+          <li>Que la junta designe por escrito a <b>una persona</b> para los trámites ante la liga, como el secretario o el delegado, para que la liga no reciba instrucciones de tres personas distintas.</li>
+          <li>Radica la solicitud por escrito y con sello de recibido. Si la liga no responde, puedes presentar un <b>derecho de petición</b> para que te informe en qué va el trámite. La liga es una entidad privada, pero cumple funciones de interés público en el deporte; el derecho de petición ante organizaciones privadas está en la Ley 1755 de 2015 (art. 32). Si tienes dudas sobre cómo plantearlo, pide asesoría.</li>
           <li>Si la liga niega la afiliación, pide que te expliquen por escrito el motivo. Si crees que no hay razón válida, puedes acudir al Ministerio del Deporte, que ejerce inspección, vigilancia y control sobre los organismos deportivos.</li>
         </ul>
-        <p class="tip"><b>Para mantener la afiliación:</b> cuotas al día, aviso a la liga cada vez que cambie la junta (con el acta de elección y las cartas de aceptación, lección L3.3) y el reconocimiento siempre vigente. Si el reconocimiento vence, la afiliación queda en el aire.</p>`
+        <p class="tip"><b>Para mantener la afiliación:</b> cuotas al día, aviso a la liga cada vez que cambie la junta (con el acta de elección y las cartas de aceptación, lección L3.3) y el reconocimiento siempre vigente. Si el reconocimiento vence, la afiliación queda en el aire. Una vez al año, pide a la liga la constancia de afiliación y el <b>paz y salvo</b>: los piden algunos torneos, patrocinadores y convocatorias públicas.</p>`
     }
   ],
 
@@ -64,31 +69,37 @@ export default {
     campos: [
       { id: 'estado', etiqueta: 'Situación del club', placeholder: 'Afiliación nueva o club ya afiliado' },
       { id: 'radicado', etiqueta: 'Fecha de radicación en la liga', tipo: 'date' },
-      { id: 'cierre', etiqueta: 'Fecha de cierre de inscripciones del próximo torneo', tipo: 'date' }
+      { id: 'cierre', etiqueta: 'Fecha de cierre de inscripciones del próximo torneo', tipo: 'date' },
+      { id: 'vencRec', etiqueta: 'Fecha de vencimiento del reconocimiento deportivo', tipo: 'date' }
     ],
     requeridos: ['estado'],
     grupos: [
       { nombre: 'Documentos del club (art. 39)', items: [
         { t: '1. Solicitud de afiliación firmada por el presidente o representante legal.', nota: 'Pregunta si la liga tiene un formato.' },
         { t: '2. Copia de la resolución de reconocimiento deportivo vigente.', nota: 'Si venció o está por vencer, renuévala primero (lección L2.2).' },
-        { t: '3. Listado de afiliados con fecha de nacimiento, sexo, dirección y teléfono.', nota: 'Revisa el mínimo de deportistas. Entrégalo solo a la liga, por un canal seguro.' },
+        { t: '3. Listado de afiliados con fecha de nacimiento, sexo, dirección y teléfono.', nota: 'Revisa el mínimo de deportistas. Solo los datos que pide la norma o la liga, por un canal seguro.' },
         { t: '4. Acta de la asamblea que eligió la administración y la comisión disciplinaria.', nota: 'Si fue la asamblea de constitución, es el acta de constitución (lección L2.1).' },
         { t: '5. Nombramiento del tercer miembro de la comisión disciplinaria.', nota: 'Lo hace el presidente o, si hay junta, consta en el acta de reparto de cargos.' },
         { t: '6. Estatutos aprobados (inscritos, si hay personería).', nota: 'Revisa que estén actualizados a la Resolución 410 de 2026 (lección L3.1).' },
         { t: '7. Constancia de que el club conoce y cumplirá los estatutos y reglamentos de la liga.', nota: 'Pide a la liga sus estatutos y reglamentos antes de firmarla.' },
         { t: '8. Personería y certificado de existencia de no más de 3 meses (si aplica).', nota: 'Si el club no tiene personería, marca “Listo”: no aplica.' },
-        { t: '9. Dirección, teléfono y correo de la parte administrativa.', nota: 'Usa un correo del club, no uno personal.' }
+        { t: '9. Dirección, teléfono y correo de la parte administrativa.', nota: 'Usa un correo del club, no uno personal.' },
+        { t: '10 y 11. Documentos de la entidad y del rector (solo clubes de colegios u otras entidades no deportivas).', nota: 'Si tu club no es de una de esas entidades, marca “Listo”: no aplica.' }
       ] },
       { nombre: 'Requisitos de la liga', items: [
         { t: 'Tenemos por escrito la lista de requisitos propios de la liga.', nota: 'Pídela en la secretaría de la liga.' },
-        { t: 'Pagamos la cuota de afiliación (si la hay) y guardamos el recibo.', nota: 'Pregunta el valor y la forma de pago.' }
+        { t: 'Pagamos la cuota de afiliación (si la hay) y guardamos el recibo.', nota: 'Pide el documento de la liga que fija la cuota y ponla en el presupuesto, con las inscripciones y los carnés.' },
+        { t: 'La junta designó por escrito a la persona que hace los trámites ante la liga.', nota: 'El secretario o el delegado.' }
       ] },
       { nombre: 'Después de radicar', items: [
         { t: 'Tenemos copia de lo radicado con sello de recibido.', nota: 'Es tu prueba si hay demoras.' },
         { t: 'Recibimos la resolución o constancia de afiliación y la guardamos.', nota: 'Si pasan semanas sin respuesta, presenta un derecho de petición.' }
       ] }
     ],
-    veredicto: r => r.si === r.total ? 'La afiliación está completa. Mantén las cuotas al día y avisa a la liga cada cambio de junta.' : 'Termina la carpeta antes de la fecha de cierre del torneo: sin afiliación no se inscriben equipos.'
+    veredicto: (r, d) => {
+      const aviso = d && d.vencRec && d.cierre && d.vencRec <= d.cierre ? '! El reconocimiento vence antes del cierre de inscripciones: renuévalo ya (lección L2.2).\n' : '';
+      return aviso + (r.si === r.total ? (aviso ? 'La carpeta está completa, pero sin reconocimiento vigente la afiliación queda en el aire.' : 'La afiliación está completa.') + ' Mantén las cuotas al día y avisa a la liga cada cambio de junta.' : 'Termina la carpeta antes de la fecha de cierre del torneo: sin afiliación no se inscriben equipos.');
+    }
   },
 
   quiz: [
