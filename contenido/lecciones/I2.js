@@ -56,24 +56,24 @@ export default {
     intro: 'Lee cada compromiso y márcalo si estás dispuesto a cumplirlo. Cuando los marques todos, firma. Queda guardado en tu cuenta y lo puedes copiar para compartirlo.',
     compromisos: [
       { grupo: 'Con los jugadores', items: [
-        'Trato a todos los jugadores con respeto, sin insultos, apodos ofensivos ni burlas.',
-        'Corrijo la acción, no a la persona, y los errores graves los hablo en privado.',
-        'Reparto los minutos con un criterio claro que el grupo conoce.',
-        'No consumo alcohol ni cigarrillo frente a los jugadores ni llego a entrenar bajo sus efectos.'
+        'Tratar a todos los jugadores con respeto, sin insultos, apodos ofensivos ni burlas.',
+        'Corregir la acción, no a la persona, y hablar en privado los errores graves.',
+        'Repartir los minutos con un criterio claro que el grupo conozca.',
+        'No consumir alcohol ni cigarrillo frente a los jugadores ni llegar a entrenar bajo sus efectos.'
       ] },
       { grupo: 'Con su seguridad', items: [
-        'Nunca me quedo a solas con un jugador en un espacio cerrado.',
-        'Me comunico con los jugadores por grupos o con su familia al tanto.',
-        'No tomo fotos ni videos en vestuarios, y solo publico imágenes con autorización.',
-        'Informo de inmediato cualquier sospecha de maltrato o abuso.'
+        'No quedarme nunca a solas con un jugador en un espacio cerrado.',
+        'Comunicarme con los jugadores por grupos o con su familia al tanto.',
+        'No tomar fotos ni videos en vestuarios, y publicar imágenes solo con autorización.',
+        'Informar de inmediato cualquier sospecha de maltrato o abuso.'
       ] },
       { grupo: 'Con el juego', items: [
-        'Respeto al árbitro, al rival y a su cuerpo técnico, gane o pierda.',
-        'Promuevo el juego limpio y celebro sin humillar al rival.'
+        'Respetar al árbitro, al rival y a su cuerpo técnico, gane o pierda.',
+        'Promover el juego limpio y celebrar sin humillar al rival.'
       ] },
       { grupo: 'Con el club y las familias', items: [
-        'Llego puntual y aviso con tiempo cualquier cambio.',
-        'Guardo reserva sobre los datos personales y la situación de cada jugador.'
+        'Llegar puntual y avisar con tiempo cualquier cambio.',
+        'Guardar reserva sobre los datos personales y la situación de cada jugador.'
       ] }
     ]
   },
