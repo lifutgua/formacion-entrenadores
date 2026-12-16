@@ -5,7 +5,7 @@
  */
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { esc } from '../ui.js';
-import { festivos } from './recurso.js';
+import { festivos } from './festivos.js';
 
 export const FORMATOS = [
   { id: 'fInscripcion', t: 'Ficha de inscripción del jugador' },

@@ -4,7 +4,7 @@
  * festivo o en semana de exámenes, y dice qué falta planear.
  */
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
-import { festivos } from './recurso.js';
+import { festivos } from './festivos.js';
 
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 
