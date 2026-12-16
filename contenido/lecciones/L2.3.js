@@ -1,117 +1,93 @@
-/** Bloque Legal · L2. Constitución y legalización del club · Lección 3: Estatutos y junta directiva que funcionen de verdad. */
+/** Bloque Legal · L2. Conformación del club · Lección 3: Personería jurídica, RUT y cuenta bancaria. */
 export default {
   id: 'L2.3',
-  lead: 'Muchos clubes tienen una junta que solo existe en el papel. Aquí ves qué órganos exige la norma, quién puede estar en cada uno, qué deben decir los estatutos y qué le exige la ley a la junta para proteger a los jugadores. Al final te llevas la estructura directiva de tu club con alertas de lo que falta.',
-  momentos: { situacion: 1, clave: 8, herramienta: 3, comprueba: 3 },
+  lead: 'El reconocimiento hace que el club exista para el deporte. La personería jurídica lo convierte en una entidad con patrimonio propio, que puede tener NIT, cuenta y contratos. Aquí ves cuándo hace falta, en qué orden se tramita y qué obligaciones trae. Al final sabrás si tu club la necesita y quién hace cada trámite.',
+  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 2 },
 
   situacion: {
-    titulo: 'La sanción que nadie podía decidir',
+    titulo: 'La plata en la cuenta de la tesorera',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'En el club de Hernán, un jugador de la sub-17 insultó a un árbitro y la liga pidió que el club tomara medidas. Hernán buscó a la comisión disciplinaria: uno de sus miembros era el papá del jugador, otro era el tesorero del club y el tercero nunca se nombró.',
-      'Sin una comisión que pudiera decidir, la sanción la puso el entrenador “a dedo”. La familia reclamó que era injusta, y tenía un punto: el club no había seguido su propio procedimiento.'
+      'El club de Ana Isabel, en Barrancas, consiguió un patrocinador y empezó a cobrar mensualidades. Como el club no tenía cuenta, todo se consignaba en la cuenta de ahorros de la tesorera.',
+      'A fin de año, el banco le reportó a la DIAN los movimientos de la tesorera como si fueran suyos, el patrocinador pidió una factura o un certificado que el club no podía dar, y una familia preguntó en la asamblea por qué la plata del club estaba a nombre de una persona.'
     ],
     pregunta: {
-      titulo: '¿Qué habría cambiado una comisión bien conformada?',
-      texto: 'Piensa en quién debería decidir una sanción y quién no debería estar en esa decisión.'
+      titulo: '¿Qué le faltó al club?',
+      texto: 'El club tenía reconocimiento deportivo y estaba afiliado a la liga. ¿Por qué no podía tener una cuenta a su nombre?'
     }
   },
 
-  tituloClave: 'Los órganos del club y sus reglas',
+  tituloClave: 'Personería, RUT y cuenta: en ese orden',
   ideas: [
     {
-      titulo: 'Cuatro órganos, cada uno con su papel',
-      html: `<p>La Resolución 1286 de 2024 (arts. 7 a 11) fija la estructura mínima de un club deportivo:</p>
-        <ol class="ladder">
-          <li><div><h4>Asamblea de afiliados</h4><p>Es la máxima autoridad del club. Aprueba los estatutos y elige a los demás órganos.</p></div></li>
-          <li><div><h4>Administración</h4><p>Puede ser <b>un responsable o presidente</b>, o un <b>órgano colegiado de mínimo 3 miembros</b>. Su período es de 4 años y puede ser reelegido hasta por dos períodos seguidos. Sus miembros deben acreditar un curso de mínimo 40 horas en administración deportiva (Resolución 1203 de 2025 del Ministerio del Deporte). Nadie puede ocupar cargos de elección en más de un organismo deportivo (art. 9).</p></div></li>
-          <li><div><h4>Comisión disciplinaria</h4><p><b>Tres miembros</b>: dos los elige la asamblea y uno la administración. No pueden integrarla los afiliados del club ni los miembros de la administración o del control. Su período también es de 4 años. Se recomienda que uno sea abogado.</p></div></li>
-          <li><div><h4>Control (fiscal o revisor fiscal)</h4><p>No es obligatorio, salvo que el club tenga personería jurídica: en ese caso necesita revisor fiscal, que debe ser contador público titulado.</p></div></li>
+      titulo: 'Cuándo la necesita tu club',
+      html: `<p>Por regla general, un club deportivo o promotor municipal <b>no está obligado</b> a tener personería jurídica, salvo cuando quiere acceder a recursos públicos y en los demás casos que diga la ley (Resolución 410 de 2026 del Ministerio del Deporte, art. 37). En la práctica, también la necesitas para:</p>
+        <ul>
+          <li><b>Abrir una cuenta bancaria a nombre del club.</b> Sin personería, el club no tiene NIT propio y la plata termina en la cuenta de una persona.</li>
+          <li><b>Firmar contratos</b> con patrocinadores, proveedores o entrenadores a nombre del club.</li>
+          <li><b>Separar el patrimonio</b>: con personería, el club responde con lo suyo. Sin ella, ante una deuda o una demanda responden los directivos y asociados.</li>
+        </ul>
+        <p class="tip">Los clubes de entidades no deportivas (un colegio, una junta de acción comunal) usan la personería de su entidad o el reconocimiento oficial del colegio (art. 37). No sacan una propia.</p>`
+    },
+    {
+      titulo: 'Los tres trámites, en orden',
+      html: `<ol class="ladder">
+          <li><div><h4>Gobernación → personería jurídica</h4><p>La otorga la Gobernación del departamento donde el club tiene su domicilio: en nuestro caso, la Gobernación de La Guajira (art. 37). Pide por escrito la lista de requisitos y formatos. Antes de ir, ajusta los estatutos: con personería, el club debe tener <b>órgano de control</b>, con revisor fiscal que sea contador público con tarjeta profesional vigente (arts. 20 y 23), y el presidente pasa a ser el <b>representante legal</b> (arts. 12 y 13).</p></div></li>
+          <li><div><h4>DIAN → RUT y NIT</h4><p>Con la personería, el club se inscribe en el Registro Único Tributario y recibe su NIT. La inscripción es gratis y se hace antes de empezar a manejar plata (Estatuto Tributario, art. 555-2). Cualquier cambio de dirección, representante legal o actividad se actualiza dentro del mes siguiente; si no, hay sanción por cada día de retraso (art. 658-3).</p></div></li>
+          <li><div><h4>Banco → cuenta del club</h4><p>Con la personería, el certificado de existencia y representación legal y el RUT, el representante legal abre la cuenta a nombre del club. Pide en el banco o la cooperativa su lista de requisitos: cambia de una entidad a otra. Pide que la cuenta tenga <b>firmas conjuntas</b> (por ejemplo, presidente y tesorero), para que nadie mueva la plata solo.</p></div></li>
         </ol>`
     },
     {
-      titulo: 'Lo que deben decir el acta y los estatutos',
-      html: `<p>El <b>acta de constitución</b> (art. 13) debe tener como mínimo: lugar, fecha y hora; los fundadores identificados; nombre, objeto y domicilio del club; la aprobación de los estatutos; la elección de la administración; la elección del control, si se aprobó; la elección de dos miembros de la comisión disciplinaria; y las cuotas de afiliación y sostenimiento, si las hay.</p>
-        <p>Los <b>estatutos</b> (art. 14) deben regular al menos 13 temas. Entre ellos: nombre, naturaleza jurídica y objeto; estructura y órganos; derechos y deberes de los afiliados; patrimonio; duración y causales de disolución; y <b>buena gobernanza y prevención de la violencia basada en género</b>.</p>
-        <p class="tip">No copies los estatutos de otro club sin leerlos. Pide en la oficina de deportes de tu municipio un modelo actualizado a la Resolución 1286 de 2024 y ajústalo a tu club.</p>`
-    },
-    {
-      titulo: 'Una junta que funciona de verdad',
-      html: `<ul>
-          <li><b>Pocos cargos, pero reales.</b> Un club pequeño puede funcionar con un responsable. Es mejor un presidente que trabaja que una junta de siete personas que nunca se reúne.</li>
-          <li><b>Todo queda en actas.</b> Las decisiones del órgano colegiado se dejan por escrito (art. 9). Sin acta, una decisión no se puede probar.</li>
-          <li><b>La comisión disciplinaria, fuera del club.</b> Busca personas respetadas que no sean papás de jugadores ni directivos: un profesor, un líder comunal, un abogado conocido.</li>
-          <li><b>Fechas a la vista.</b> Anota cuándo termina el período de la junta y avisa a la alcaldía cada cambio (actualización del reconocimiento).</li>
-        </ul>`
-    },
-    {
-      titulo: 'La junta también responde por la protección de los jugadores',
-      html: `<ul>
-          <li><b>Verifiquen a cada adulto.</b> La Ley 2375 de 2024 incluye expresamente a los <b>clubes deportivos</b> entre los lugares donde aplica la inhabilidad por delitos sexuales contra menores. Cubre a quien tenga contacto directo con los jugadores, con pago o sin pago: entrenadores, asistentes, utileros, transportadores y voluntarios. Antes de que empiecen, con su autorización, consulten el registro de inhabilidades de la Policía Nacional, y actualicen la consulta cada cuatro meses (Ley 1918 de 2018, art. 4; lección L4.1). No verificar se sanciona con multas de 50 a 500 salarios mínimos.</li>
-          <li><b>El entrenador tiene deberes legales.</b> La Ley 2521 de 2025 (código deontológico del entrenador) le exige proteger especialmente a los menores, prevenir cualquier abuso y denunciar ante las autoridades los hechos que puedan ser delito (art. 6). El maltrato o abuso de un deportista es falta gravísima y puede costarle la tarjeta o el registro de entrenador (art. 21).</li>
-          <li><b>Nada se “arregla internamente”.</b> Un caso de abuso no lo decide la comisión disciplinaria ni la junta: se denuncia y se sigue la ruta de la lección I3. En los casos de explotación sexual de menores, quien lo sabe por su oficio y no lo informa comete un delito (Código Penal, art. 219-B).</li>
-        </ul>
-        <p class="tip">Este tema lo profundizamos en los capítulos L4 (Protección del menor) y L6 (Datos e imagen).</p>`
-    },
-    {
-      titulo: 'Dos reglas que evitan conflictos con las familias',
+      titulo: 'Lo que trae la personería',
       html: `<div class="cards">
-          <div><h4>Solo se cobran las cuotas que aprobó la asamblea</h4><p>A un deportista solo se le pueden cobrar tres tipos de cuota: de admisión o afiliación, de sostenimiento (ordinaria o extraordinaria) y el aporte para competencias oficiales. Todas, aprobadas por la asamblea <b>en su valor exacto</b> (Resolución 1286 de 2024, art. 27). Una “inscripción extra” que nadie aprobó no se puede exigir.</p></div>
-          <div><h4>La carta de libertad no tiene costo</h4><p>Un jugador puede cambiar de club con autorización de la administración del club actual, presentando paz y salvo y renuncia por escrito; si es menor, la firma su representante legal. El club solo puede negarla si el retiro afecta su participación en el calendario oficial, y <b>no puede cobrar por ella</b> (art. 26).</p></div>
+          <div><h4>Obligaciones tributarias</h4><p>Un club con personería es una entidad sin ánimo de lucro, pero eso no lo exime de impuestos: por regla general es contribuyente de renta y <b>declara cada año</b>, aunque haya tenido pocos ingresos (Estatuto Tributario, art. 19). Puede pedir a la DIAN que lo califique en el Régimen Tributario Especial, porque el deporte es una actividad meritoria (arts. 356-2 y 359).</p></div>
+          <div><h4>Revisor fiscal y contabilidad</h4><p>El revisor fiscal es obligatorio y el club debe llevar sus cuentas en orden. Busca un contador que conozca entidades sin ánimo de lucro: pregunta en la liga o en el municipio si hay apoyo para clubes.</p></div>
+          <div><h4>Papeles al día</h4><p>Para afiliarse a la liga, un club con personería presenta su certificado de existencia y representación legal con <b>no más de tres meses</b> (art. 39). Pregunta en la Gobernación cómo se registran allí los cambios de junta y las reformas de estatutos.</p></div>
         </div>
-        <p>La afiliación, las fichas y los traslados los vemos a fondo en el capítulo L3.</p>`
+        <p class="tip"><b>Si tu club todavía no tiene personería</b>, la plata que maneja queda a nombre de personas: si las cuotas, rifas o patrocinios pasan por la cuenta del tesorero, el banco se los reporta a la DIAN como movimientos de él, y puede quedar obligado a declarar renta. Mientras tanto, lleva un libro de caja con recibos y actas que prueben que la plata es del club, rinde cuentas en cada asamblea y saca la personería apenas el club maneje montos importantes. Consulta las cifras y los topes de cada año con un contador.</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'estructura',
-    titulo: 'Arma la estructura directiva de tu club',
-    intro: 'Llena quién está en cada órgano. La herramienta te avisa si algo no cumple la norma y calcula cuándo termina el período de la junta.'
+    tipo: 'personeria',
+    titulo: '¿Tu club necesita personería jurídica?',
+    intro: 'Marca para qué la necesitaría el club y qué tiene listo. La herramienta te dice si es obligatoria o conveniente, en qué orden hacer los trámites y qué falta antes de ir a la Gobernación.'
   },
 
   quiz: [
     {
-      q: 'Hernán quiere arreglar la comisión disciplinaria. ¿Cuál de estas personas SÍ puede integrarla?',
+      q: 'El club de Ana Isabel tiene reconocimiento deportivo y está afiliado a la liga. ¿Por qué no puede abrir una cuenta a su nombre?',
       o: [
-        ['El papá de un jugador, porque conoce bien el club.', 0, 'Aunque no esté afiliado, el papá de un jugador tiene interés directo en las decisiones disciplinarias. Y si está afiliado al club, la norma no lo permite.'],
-        ['El tesorero, porque ya está comprometido con el club.', 0, 'Los miembros de la administración no pueden estar en la comisión disciplinaria.'],
-        ['Una profesora del barrio que no es afiliada ni directiva del club.', 1, 'Correcto. La comisión no puede tener afiliados ni miembros de la administración o del control.']
+        ['Porque le falta la afiliación a Difútbol.', 0, 'La afiliación sirve para competir; no le da al club existencia como entidad ante un banco.'],
+        ['Porque no tiene personería jurídica: sin ella no tiene NIT propio ni existe como entidad con patrimonio propio.', 1, 'Correcto. El reconocimiento es un trámite del deporte; la personería es la que convierte al club en una entidad que puede tener RUT, NIT y cuenta.'],
+        ['Porque los clubes de fútbol aficionado no pueden tener cuentas bancarias.', 0, 'Sí pueden, cuando tienen personería, RUT y los documentos que pida el banco.']
       ]
     },
     {
-      q: 'Un club pequeño de Albania tiene 12 jugadores y pocos adultos comprometidos. ¿Qué estructura de administración puede tener?',
+      q: 'Un club acaba de recibir su personería jurídica de la Gobernación. ¿Qué es lo primero que debe hacer antes de recibir la primera consignación?',
       o: [
-        ['Un responsable o presidente elegido por la asamblea.', 1, 'Así es. La norma permite un responsable en lugar de un órgano colegiado.'],
-        ['Obligatoriamente una junta de 5 miembros: presidente, vicepresidente, tesorero, secretario y vocal.', 0, 'Es un modelo común, pero la norma no lo exige: basta un responsable o un órgano colegiado de mínimo 3.'],
-        ['Ninguna: con tan pocos adultos no puede ser club deportivo.', 0, 'El mínimo que pide la norma es de deportistas (10), no de directivos.']
+        ['Inscribirse en el RUT ante la DIAN para obtener su NIT, y luego abrir la cuenta.', 1, 'Así es. El RUT se saca antes de empezar a manejar plata, y el banco lo pide para abrir la cuenta.'],
+        ['Abrir la cuenta con la cédula del presidente, que ahora es el representante legal.', 0, 'Una cuenta con la cédula del presidente sigue siendo una cuenta personal. La cuenta debe estar a nombre del club, con su NIT.'],
+        ['Esperar a la primera declaración de renta, que es cuando la DIAN asigna el NIT.', 0, 'Es al revés: primero el RUT y el NIT, y después las declaraciones.']
       ]
     },
     {
-      q: 'El club de Hernán no tiene personería jurídica ni recibe recursos públicos. ¿Necesita revisor fiscal?',
+      q: 'Un directivo dice: “Si sacamos la personería, como somos sin ánimo de lucro, no tenemos que declarar nada”. ¿Qué le respondes?',
       o: [
-        ['Sí: todo club deportivo debe tener revisor fiscal.', 0, 'Muchos lo creen, pero la Resolución 1286 de 2024 deja el control como opcional para los clubes sin personería jurídica.'],
-        ['No es obligatorio; puede tener un fiscal o revisor si los estatutos lo prevén.', 1, 'Correcto. El control solo es obligatorio cuando el club tiene personería jurídica.'],
-        ['Sí, pero puede ser cualquier persona de confianza.', 0, 'Si hay revisor fiscal, debe ser contador público titulado.']
-      ]
-    },
-    {
-      q: 'Un papá que ayuda como utilero los fines de semana, sin cobrar, empieza a acompañar a la sub-11. ¿Qué debe hacer el club?',
-      o: [
-        ['Nada: la verificación de inhabilidades es solo para quienes tienen contrato o reciben pago.', 0, 'La Ley 2375 de 2024 aplica también a quienes trabajan con los jugadores sin remuneración.'],
-        ['Pedirle autorización y consultar el registro de inhabilidades antes de que empiece.', 1, 'Correcto. Todo adulto con contacto directo con los jugadores se verifica, sea pagado o voluntario.'],
-        ['Pedirle que firme el código de conducta; con eso es suficiente.', 0, 'El código de conducta ayuda, pero no reemplaza la consulta del registro de inhabilidades.']
+        ['Tiene razón: las entidades sin ánimo de lucro no son contribuyentes.', 0, 'Los clubes deportivos no están en la lista de entidades no contribuyentes: por regla general declaran renta.'],
+        ['Tiene razón, siempre que el club tenga pocos ingresos.', 0, 'Los pocos ingresos no lo eximen: el club declara cada año, aunque haya tenido muy pocos.'],
+        ['No: el club declara renta cada año. Puede pedir el Régimen Tributario Especial, pero igual declara. Conviene hacerlo con un contador.', 1, 'Correcto. Sin ánimo de lucro no es lo mismo que sin impuestos (Estatuto Tributario, arts. 19 y 356-2).']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Revisa la junta de tu club',
-    texto: 'Una estructura que cumple en el papel y funciona en la práctica evita la mayoría de los conflictos.',
+    titulo: 'Decidan en junta',
+    texto: 'Sacar o no la personería es una decisión del club, no de una persona.',
     tareas: [
-      'Llena la herramienta con los nombres reales de cada órgano.',
-      'Si la comisión disciplinaria está incompleta o tiene afiliados, propón en la junta dos o tres personas que podrían integrarla.',
-      'Busca los estatutos del club y revisa si hablan de buena gobernanza, prevención de la violencia basada en género y cuotas aprobadas por la asamblea.',
-      'Haz la lista de todos los adultos que tienen contacto con los jugadores y verifica que a cada uno se le consultó el registro de inhabilidades.'
+      'Llena la herramienta con la junta.',
+      'Si la necesitan, pidan por escrito en la Gobernación la lista de requisitos y pregunten en un banco o cooperativa de la región qué piden para abrir la cuenta.',
+      'Si deciden seguir sin personería, dejen la decisión en un acta y abran el libro de caja del club.'
     ]
   }
 };

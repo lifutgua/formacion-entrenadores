@@ -1,15 +1,15 @@
-/** Bloque Legal · L2. Constitución y legalización del club · Lección 2: Reconocimiento deportivo paso a paso. */
+/** Bloque Legal · L2. Conformación del club · Lección 2: El reconocimiento deportivo. */
 export default {
   id: 'L2.2',
-  lead: 'El reconocimiento deportivo es el papel que hace que tu club exista en el sistema deportivo. Aquí está, documento por documento, lo que pide la norma vigente. Al final te llevas tu checklist con la fecha de vencimiento calculada.',
-  momentos: { situacion: 1, clave: 5, herramienta: 4, comprueba: 2 },
+  lead: 'El reconocimiento deportivo es el papel que hace que tu club exista en el sistema deportivo. Aquí está, documento por documento, lo que pide la norma vigente, cuánto dura y cuándo hay que actualizarlo. Al final te llevas tu checklist con la fecha de vencimiento calculada.',
+  momentos: { situacion: 1, clave: 6, herramienta: 4, comprueba: 2 },
 
   situacion: {
     titulo: 'La carpeta que volvió tres veces',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'Luz Marina radicó la carpeta del reconocimiento en la oficina de deportes de su municipio. A la semana se la devolvieron: faltaba el acta donde se nombraba el tercer miembro de la comisión disciplinaria.',
-      'La segunda vez faltó la aceptación expresa de los deportistas. La tercera, el plan de desarrollo deportivo. Tres meses después, el club seguía sin reconocimiento, y no porque los requisitos fueran difíciles: nadie los había revisado completos antes de radicar.'
+      'Luz Marina radicó la carpeta del reconocimiento en la oficina de deportes de Hatonuevo. A la semana se la devolvieron: faltaba el documento donde se nombraba el tercer miembro de la comisión disciplinaria.',
+      'La segunda vez faltaron las cartas de aceptación de los cargos. La tercera, el plan de desarrollo deportivo. Tres meses después, el club seguía sin reconocimiento, y no porque los requisitos fueran difíciles: nadie los había revisado completos antes de radicar.'
     ],
     pregunta: {
       titulo: '¿Cómo lo habrías evitado?',
@@ -17,74 +17,87 @@ export default {
     }
   },
 
-  tituloClave: 'El trámite, según la Resolución 1286 de 2024',
+  tituloClave: 'El trámite, según la Resolución 410 de 2026',
   ideas: [
     {
-      titulo: 'Quién lo da, cuánto dura y cuándo se actualiza',
+      titulo: 'Quién lo da, cuánto dura y qué abre',
       html: `<ul>
-          <li><b>Lo otorga</b> el alcalde del municipio donde tiene domicilio el club, a través de la entidad de deportes del municipio (art. 15). Esa misma entidad lo renueva, lo suspende o lo revoca.</li>
-          <li><b>Dura cinco años</b>, contados desde que queda en firme la resolución (art. 17): cuando ya se notificó y pasó el plazo para recursos, no el día en que se firmó.</li>
-          <li>Se pide <b>actualización</b> cuando cambian los miembros de la administración o del control (art. 20), y se informan los <b>nuevos afiliados</b> dentro de los cinco días siguientes.</li>
-          <li>Si un documento ya lo entregaste antes, sigue vigente y no ha cambiado, <b>no tienes que volver a adjuntarlo</b>: indícalo en la solicitud.</li>
+          <li><b>Lo otorga</b> el alcalde, el ente deportivo municipal o la dependencia que haga sus veces. La misma entidad lo renueva, lo actualiza, lo suspende o lo revoca (Resolución 410 de 2026 del Ministerio del Deporte, art. 31).</li>
+          <li><b>Dura cinco años</b>, contados desde que queda ejecutoriada la resolución que lo otorga o lo renueva (art. 33). “Ejecutoriada” no es el día en que se firmó: es cuando ya se notificó y pasó el plazo para presentar recursos.</li>
+          <li><b>Abre la puerta</b> al Sistema Nacional del Deporte, a la participación deportiva y a la asesoría de las entidades del deporte. También a los recursos públicos, siempre que el club tenga personería jurídica (art. 32; lección L2.3).</li>
+          <li>La entidad <b>verifica</b> que el club siga cumpliendo las condiciones mientras el reconocimiento esté vigente (art. 33).</li>
         </ul>
-        <p class="tip">Cada municipio puede reglamentar cómo se radica (art. 29). Antes de armar la carpeta, pide en la oficina de deportes sus formatos, cuántas copias quieren y si aceptan radicación digital.</p>`
+        <p class="tip">Antes de armar la carpeta, pide en la oficina de deportes sus formatos, cuántas copias quieren y si aceptan radicación digital. Cada municipio organiza el trámite a su manera.</p>`
     },
     {
-      titulo: 'Los 11 documentos para obtenerlo',
-      html: `<p>Para un club deportivo, el artículo 18 pide:</p>
+      titulo: 'Los 12 documentos para obtenerlo',
+      html: `<p>Para un club deportivo o promotor, el artículo 34 pide:</p>
         <ol class="docs">
-          <li>Solicitud firmada por el presidente, responsable o representante legal.</li>
-          <li>Listado de deportistas con dirección y teléfono.</li>
-          <li>Resolución de afiliación de quienes entraron después de la constitución.</li>
-          <li>Acta de constitución, con la elección de los órganos.</li>
-          <li>Acta del órgano de administración con la distribución de cargos y la elección del tercer miembro de la comisión disciplinaria (o el documento de nombramiento, si hay un responsable).</li>
-          <li>Tarjeta profesional del revisor fiscal, si lo hay.</li>
-          <li>Aceptación expresa de los deportistas.</li>
-          <li>Estatutos.</li>
-          <li>Acreditación de la capacitación de los miembros del órgano de administración.</li>
-          <li>Dirección, teléfono y correo de la oficina y de las instalaciones deportivas.</li>
+          <li>Solicitud del presidente o representante legal, dirigida al alcalde o al ente deportivo.</li>
+          <li>Listado de deportistas identificados, con dirección, correo y teléfono.</li>
+          <li>Documento de afiliación de quienes entraron después de la constitución.</li>
+          <li>Copia del acta de constitución (lección L2.1).</li>
+          <li>Documento con el nombramiento del tercer miembro de la comisión disciplinaria (si hay junta, el acta donde se reparten los cargos y se nombra).</li>
+          <li>Tarjeta profesional del revisor fiscal, si los estatutos lo prevén.</li>
+          <li>Aceptación expresa de cada deportista: su afiliación, su participación y las normas del deporte y antidopaje.</li>
+          <li>Copia de los estatutos.</li>
+          <li>Acreditación de la capacitación de los miembros de la administración.</li>
+          <li>Dirección, teléfono y correo de la parte administrativa del club.</li>
+          <li><b>Cartas de aceptación del cargo</b>, firmadas por cada persona elegida en la administración, la comisión disciplinaria y los demás órganos.</li>
           <li>Plan de desarrollo deportivo.</li>
-        </ol>`
+        </ol>
+        <p class="tip">Los clubes de entidades no deportivas (colegios, juntas de acción comunal, cajas de compensación) tienen una lista distinta: incluye la personería de la entidad o el nombramiento del rector. Pídela en la oficina de deportes.</p>`
     },
     {
-      titulo: 'Los dos documentos que más se olvidan',
+      titulo: 'Los documentos que más se olvidan',
       html: `<div class="cards">
-          <div><h4>La capacitación de los directivos</h4><p>Los miembros de la administración deben acreditar un curso de mínimo 40 horas en administración deportiva (Resolución 1203 de 2025 del Ministerio del Deporte). Lo dictan el Ministerio, el Comité Olímpico Colombiano y otras entidades autorizadas. <b>Háganlo antes de la elección</b>: si eligen una junta sin capacitación, el problema aparece al radicar. Pregunta en la oficina de deportes o en el IDDG qué cursos y certificados aceptan.</p></div>
-          <div><h4>El plan de desarrollo deportivo</h4><p>No tiene que ser largo. Basta con dejar claro qué categorías tiene el club, qué objetivos formativos tiene para los próximos años, dónde entrena y con qué recursos cuenta. Las lecciones del bloque Administrativo te ayudarán a armarlo.</p></div>
+          <div><h4>La capacitación de los directivos</h4><p>Los miembros de la administración deben acreditarla (Decreto Ley 1228 de 1995, art. 25, y su reglamentación: hoy, la Resolución 1203 de 2025 del Ministerio del Deporte, con un curso de mínimo 40 horas). <b>Háganlo antes de la elección</b>: si eligen una junta sin capacitación, el problema aparece al radicar. Pregunta en la oficina de deportes o en el IDDG qué cursos y certificados aceptan.</p></div>
+          <div><h4>Las cartas de aceptación</h4><p>Una hoja por persona elegida: “Acepto el cargo de … en el Club …”, con nombre, documento y firma. Hazlas firmar el mismo día de la asamblea.</p></div>
+          <div><h4>El plan de desarrollo deportivo</h4><p>No tiene que ser largo: qué categorías tiene el club, qué objetivos formativos tiene para los próximos años, dónde entrena y con qué recursos cuenta. Las lecciones del bloque Administrativo te ayudan a armarlo.</p></div>
         </div>
-        <p class="tip">Saca una copia de todo antes de radicar y pide que te sellen el recibido. Si te devuelven la carpeta, pide por escrito qué falta.</p>`
+        <p class="tip">Saca una copia de todo antes de radicar y pide que te sellen el recibido. Si te devuelven la carpeta, pide por escrito qué falta. El listado de deportistas tiene datos de menores: entrégalo solo a la entidad y guarda tu copia con acceso restringido.</p>`
+    },
+    {
+      titulo: 'Después: renovar y actualizar',
+      html: `<div class="cards">
+          <div><h4>Renovación, cada cinco años</h4><p>Se piden documentos parecidos a los del otorgamiento, más la convocatoria y el acta de la asamblea electiva (art. 35). La norma no dice con cuánta anticipación pedirla: empieza unos seis meses antes del vencimiento.</p></div>
+          <div><h4>Actualización, cuando cambia la administración o el control</h4><p>Si entra un presidente, un tesorero o un revisor fiscal nuevo, se pide la actualización con el acta de la elección, la capacitación de los nuevos y sus cartas de aceptación (art. 36). La actualización <b>no cambia</b> la fecha de vencimiento (art. 33).</p></div>
+        </div>
+        <p>Las resoluciones sobre el reconocimiento siguen el Código de Procedimiento Administrativo (art. 32). Si te lo niegan, la resolución dice qué recursos proceden; por regla general se presentan dentro de los 10 días siguientes a la notificación (Ley 1437 de 2011, art. 76).</p>
+        <p class="tip">El período de la junta (4 años) y la vigencia del reconocimiento (5 años) <b>no coinciden</b>. Anota las dos fechas por separado en el calendario del club.</p>`
     }
   ],
 
   herramienta: {
     tipo: 'checklist',
     titulo: 'Tu checklist del reconocimiento deportivo',
-    intro: 'Marca cada documento. Cuando llegue la resolución, anota su fecha y la herramienta te dice cuándo vence.',
+    intro: 'Marca cada documento. Cuando llegue la resolución, anota la fecha en que quedó ejecutoriada y la herramienta te dice cuándo vence.',
     tituloSalida: 'CHECKLIST DEL RECONOCIMIENTO DEPORTIVO',
     campos: [
       { id: 'tramite', etiqueta: 'Trámite', placeholder: 'Otorgamiento, renovación o actualización' },
       { id: 'radicado', etiqueta: 'Fecha de radicación', tipo: 'date' },
-      { id: 'fechaResolucion', etiqueta: 'Fecha en que quedó en firme la resolución (ejecutoria)', tipo: 'date', ayuda: 'Si no la sabes, pregúntala en la oficina de deportes. Si solo tienes la fecha de la resolución, súmale un mes de margen.' }
+      { id: 'fechaResolucion', etiqueta: 'Fecha en que quedó ejecutoriada la resolución', tipo: 'date', ayuda: 'Si no la sabes, pregúntala en la oficina de deportes. Si solo tienes la fecha de la resolución, súmale un mes de margen.' }
     ],
     requeridos: ['tramite'],
     vence: { campo: 'fechaResolucion', anos: 5, etiqueta: 'El reconocimiento vence el' },
     grupos: [
       { nombre: 'Solicitud y deportistas', items: [
-        { t: '1. Solicitud firmada por el presidente o responsable.', nota: 'Pide el formato en la oficina de deportes o redáctala dirigida al alcalde.' },
-        { t: '2. Listado de deportistas con dirección y teléfono.', nota: 'Mínimo 10 deportistas. Son datos de menores: ten la autorización firmada de cada familia.' },
-        { t: '3. Resolución de afiliación de los que entraron después de la constitución.', nota: 'La expide el órgano de administración del club.' },
-        { t: '7. Aceptación expresa de los deportistas (firmada por el representante legal si es menor).', nota: 'Un formato sencillo firmado por cada familia.' }
+        { t: '1. Solicitud firmada por el presidente o representante legal.', nota: 'Pide el formato en la oficina de deportes o redáctala dirigida al alcalde.' },
+        { t: '2. Listado de deportistas con dirección, correo y teléfono.', nota: 'Mínimo 10 en un club deportivo. Son datos de menores: ten la autorización firmada de cada familia.' },
+        { t: '3. Documento de afiliación de los que entraron después de la constitución.', nota: 'Lo expide la administración del club (lección L2.1).' },
+        { t: '7. Aceptación expresa de cada deportista (firmada por el representante legal si es menor).', nota: 'Un formato sencillo firmado por cada familia.' }
       ] },
-      { nombre: 'Actas y estatutos', items: [
-        { t: '4. Acta de constitución con la elección de los órganos.', nota: 'Revisa que tenga los 8 puntos de la lección L2.3.' },
-        { t: '5. Acta de distribución de cargos y elección del tercer miembro de la comisión disciplinaria.', nota: 'El tercer miembro lo elige el órgano de administración.' },
-        { t: '8. Estatutos aprobados por la asamblea.', nota: 'Revisa los temas mínimos en la lección L2.3.' },
-        { t: '6. Tarjeta profesional del revisor fiscal (si el club tiene).', nota: 'Si el club no tiene revisor fiscal, marca “Listo”: no aplica.' }
+      { nombre: 'Actas, estatutos y cargos', items: [
+        { t: '4. Acta de constitución.', nota: 'Revisa que tenga los puntos del artículo 29 (lección L2.1).' },
+        { t: '5. Nombramiento del tercer miembro de la comisión disciplinaria.', nota: 'Lo nombra el presidente o, si hay junta, consta en el acta donde se reparten los cargos.' },
+        { t: '8. Estatutos aprobados por la asamblea.', nota: 'Revisa los temas mínimos en la lección L3.1.' },
+        { t: '11. Cartas de aceptación del cargo de cada persona elegida.', nota: 'Una por persona: administración, comisión disciplinaria y demás órganos.' },
+        { t: '6. Tarjeta profesional del revisor fiscal (si los estatutos lo prevén).', nota: 'Si el club no tiene revisor fiscal, marca “Listo”: no aplica.' }
       ] },
       { nombre: 'Funcionamiento', items: [
-        { t: '9. Certificados de capacitación de los directivos (mínimo 40 horas).', nota: 'Resolución 1203 de 2025. Pregunta en la oficina de deportes qué certificados aceptan.' },
-        { t: '10. Dirección, teléfono y correo de la oficina y de la cancha.', nota: 'Si no hay oficina, usa la dirección del presidente. Ojo: quedará en el expediente, que es público.' },
-        { t: '11. Plan de desarrollo deportivo.', nota: 'Categorías, objetivos, escenario y recursos.' }
+        { t: '9. Certificados de capacitación de los directivos.', nota: 'Pregunta en la oficina de deportes qué cursos y certificados aceptan.' },
+        { t: '10. Dirección, teléfono y correo de la parte administrativa del club.', nota: 'Si no hay oficina, piensa bien qué dirección das: quedará en el expediente.' },
+        { t: '12. Plan de desarrollo deportivo.', nota: 'Categorías, objetivos, escenario y recursos.' }
       ] }
     ],
     veredicto: r => r.si === r.total ? 'La carpeta está completa: saca copias, radica y pide el sello de recibido.' : 'Todavía no radiques: una carpeta incompleta te la devuelven y pierdes semanas.'
@@ -92,27 +105,27 @@ export default {
 
   quiz: [
     {
-      q: 'Luz Marina ya radicó una vez y le devolvieron la carpeta por un solo documento. ¿Qué es lo correcto al volver a radicar?',
+      q: 'Luz Marina ya radicó una vez y le devolvieron la carpeta por un solo documento. ¿Qué es lo más prudente al volver?',
       o: [
-        ['Entregar solo el documento que faltaba y pedir que lo agreguen a la carpeta anterior.', 0, 'Puede pasar en algunas oficinas, pero sin una respuesta escrita no tienes cómo probar qué entregaste.'],
+        ['Entregar solo el documento que faltaba, sin radicado, para no hacer más fila.', 0, 'Puede que se lo reciban, pero sin sello de recibido no tiene cómo probar qué entregó ni cuándo.'],
         ['Pedir por escrito qué falta, completar y radicar de nuevo con copia sellada de recibido.', 1, 'Correcto. Lo escrito y el sello de recibido te protegen si hay demoras o pérdidas.'],
-        ['Volver a armar toda la carpeta desde cero, por si acaso.', 0, 'No hace falta: los documentos vigentes y sin cambios no se vuelven a adjuntar si lo indicas en la solicitud.']
+        ['Esperar a que la oficina la llame para decirle qué más hace falta.', 0, 'Esperar sin una respuesta escrita es la forma más común de perder meses.']
       ]
     },
     {
-      q: '¿Cuál de estos documentos NO está entre los que pide la Resolución 1286 de 2024 para el reconocimiento de un club deportivo?',
+      q: 'En marzo el club cambió de tesorero. El reconocimiento quedó ejecutoriado en agosto de 2025. ¿Qué pasa?',
       o: [
-        ['El plan de desarrollo deportivo.', 0, 'Sí lo pide: es el documento 11.'],
-        ['La acreditación de la capacitación de los directivos.', 0, 'Sí la pide: es el documento 9.'],
-        ['El certificado de personería jurídica expedido por la Gobernación.', 1, 'Correcto. Un club deportivo municipal no necesita personería para el reconocimiento: solo para recibir recursos públicos.']
+        ['Hay que pedir la actualización, y el reconocimiento sigue venciendo en agosto de 2030.', 1, 'Así es. El cambio en la administración obliga a actualizar (art. 36), y la actualización no modifica la vigencia (art. 33).'],
+        ['Hay que pedir la actualización, y con ella empiezan a correr otros cinco años.', 0, 'Es una confusión frecuente, pero la norma dice que el acto que actualiza no modifica la vigencia. Para cinco años más, hay que renovar.'],
+        ['Nada hasta la renovación: el tesorero no es el representante legal.', 0, 'El tesorero hace parte del órgano de administración, así que el cambio se reporta con una actualización.']
       ]
     },
     {
-      q: 'El reconocimiento del club quedó en firme el 10 de agosto de 2025. Un nuevo jugador se afilia el 1 de marzo de 2026. ¿Qué hay que hacer?',
+      q: '¿Cuál de estos documentos NO está entre los que pide la Resolución 410 de 2026 para otorgar el reconocimiento a un club deportivo?',
       o: [
-        ['Informarlo a la entidad que otorgó el reconocimiento dentro de los 5 días siguientes.', 1, 'Así es. Los nuevos afiliados se informan dentro de los cinco días siguientes (Resolución 1286 de 2024).'],
-        ['Nada hasta la renovación, en agosto de 2030.', 0, 'Esperar cinco años deja al club con un listado desactualizado ante la alcaldía.'],
-        ['Pedir una actualización completa del reconocimiento.', 0, 'La actualización es para cambios en la administración o el control. Un nuevo jugador solo se informa.']
+        ['Las cartas de aceptación del cargo de las personas elegidas.', 0, 'Sí las pide: es el documento 11, y es de los que más se olvidan.'],
+        ['El certificado de personería jurídica expedido por la Gobernación.', 1, 'Correcto. Un club deportivo municipal no necesita personería para el reconocimiento. Solo la piden a los clubes de entidades no deportivas, que presentan la de su entidad.'],
+        ['La acreditación de la capacitación de los directivos.', 0, 'Sí la pide: es el documento 9.']
       ]
     }
   ],

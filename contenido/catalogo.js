@@ -31,7 +31,10 @@ export const BLOQUES = [
     capitulos: ['El club dentro del fútbol colombiano', 'Conformación del club', 'Estatutos y gobierno del club', 'Afiliaciones', 'Derechos deportivos de los jugadores'],
     lecciones: [
       { id: 'L1.1', cap: 1, titulo: 'Quién es quién en el fútbol colombiano', minutos: 10, producto: 'Mapa de entidades del club' },
-      { id: 'L1.2', cap: 1, titulo: 'Qué tipo de club ser: club de hecho o club legal', minutos: 12, producto: 'Diagnóstico legal del club' }
+      { id: 'L1.2', cap: 1, titulo: 'Qué tipo de club ser: club de hecho o club legal', minutos: 12, producto: 'Diagnóstico legal del club' },
+      { id: 'L2.1', cap: 2, titulo: 'Fundar el club paso a paso', minutos: 13, producto: 'Borrador del acta de constitución' },
+      { id: 'L2.2', cap: 2, titulo: 'El reconocimiento deportivo', minutos: 13, producto: 'Checklist del reconocimiento deportivo' },
+      { id: 'L2.3', cap: 2, titulo: 'Personería jurídica, RUT y cuenta bancaria', minutos: 12, producto: 'Decisión y ruta de la personería jurídica' }
     ]
   },
   {

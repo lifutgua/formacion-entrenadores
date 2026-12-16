@@ -23,7 +23,7 @@ export default {
       titulo: 'La línea del Estado: reconoce, vigila y apoya',
       html: `<p>La Ley 181 de 1995 creó el <b>Sistema Nacional del Deporte</b>: el conjunto de entidades públicas y privadas que organizan el deporte en el país. En la parte pública hay tres niveles:</p>
         <ol class="ladder">
-          <li><div><h4>Ministerio del Deporte</h4><p>Dirige el sector en todo el país. Antes se llamaba Coldeportes; la Ley 1967 de 2019 lo convirtió en ministerio. Es quien fija los requisitos para los clubes.</p></div></li>
+          <li><div><h4>Ministerio del Deporte</h4><p>Dirige el sector en todo el país. Antes se llamaba Coldeportes; la Ley 1967 de 2019 lo convirtió en ministerio. Es quien fija los requisitos para los clubes: hoy están en su Resolución 410 de 2026.</p></div></li>
           <li><div><h4>Instituto Departamental del Deporte de La Guajira (IDDG)</h4><p>Es el ente deportivo del departamento: apoya programas y competencias en La Guajira.</p></div></li>
           <li><div><h4>El ente deportivo de tu municipio o distrito</h4><p>El instituto o la oficina de deportes de la alcaldía municipal o distrital (Riohacha es distrito). <b>Es el que le da el reconocimiento deportivo a tu club</b>, a nombre del alcalde.</p></div></li>
         </ol>

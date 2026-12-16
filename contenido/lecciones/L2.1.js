@@ -1,126 +1,102 @@
-/** Bloque Legal · L2. Constitución y legalización del club · Lección 1: Club de hecho o club legal: por qué legalizarse. */
+/** Bloque Legal · L2. Conformación del club · Lección 1: Fundar el club paso a paso. */
 export default {
   id: 'L2.1',
-  lead: 'Muchos clubes funcionan años sin papeles, hasta el día en que los necesitan. Aquí ves qué figura le sirve a tu club y qué pierde mientras no se legalice. Al final te llevas el diagnóstico legal de tu club.',
-  momentos: { situacion: 1, clave: 5, herramienta: 2, comprueba: 2 },
+  lead: 'Un club nace en una reunión: la asamblea de constitución. Aquí ves cómo prepararla, qué debe quedar en el acta y cómo se afilian los jugadores después. Al final te llevas el borrador del acta de tu club.',
+  momentos: { situacion: 1, clave: 6, herramienta: 4, comprueba: 2 },
 
   situacion: {
-    titulo: 'El torneo al que no pudieron entrar',
+    titulo: 'La reunión que hubo que repetir',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'Yeison entrena desde hace cinco años una escuela con 25 jugadores en Uribia. Tienen uniformes, un nombre conocido en el barrio y buenos resultados en torneos de integración.',
-      'Este año su sub-13 tiene nivel para el torneo de la liga. Cuando va a inscribirse le preguntan por el reconocimiento deportivo del club. No lo tiene. Su categoría se queda por fuera, y los papás preguntan por qué otros clubes sí pudieron.'
+      'Jhon entrena a 18 jugadores en Albania y decidió legalizar la escuela. Un sábado reunió a las familias en la cancha, contó la idea y pasó una hoja para que firmaran “los que están de acuerdo”. Ese mismo día eligieron presidente a la mamá que más ayuda y nombraron la comisión disciplinaria con dos papás y el tesorero.',
+      'En la oficina de deportes le explicaron que esa hoja no era un acta: no decía nombre, objeto ni domicilio del club, no aprobaba estatutos y no hablaba de cuotas. Además, la comisión disciplinaria no podía tener afiliados ni directivos, y la presidenta no tenía el curso de administración deportiva. Tuvieron que repetir la reunión.'
     ],
     pregunta: {
       titulo: 'Antes de seguir',
-      texto: '¿Tu club tiene reconocimiento deportivo? Si no lo sabes, esa ya es una respuesta: probablemente funciona como club de hecho.'
+      texto: '¿Qué tendría que haber llevado Jhon preparado a esa reunión para que todo quedara bien desde la primera vez?'
     }
   },
 
-  tituloClave: 'Qué es legalizarse y qué figura te sirve',
+  tituloClave: 'Constituir el club, según la Resolución 410 de 2026',
   ideas: [
     {
-      titulo: 'Club de hecho: funciona, pero no existe para el sistema',
-      html: `<p>Un <b>club de hecho</b> es un grupo que entrena y juega, pero sin reconocimiento deportivo. Mientras siga así:</p>
-        <ul>
-          <li>No puede afiliarse a la liga ni jugar sus torneos oficiales.</li>
-          <li>No accede a los beneficios que exigen reconocimiento vigente (Resolución 1286 de 2024, art. 16).</li>
-          <li>No puede recibir recursos públicos.</li>
-          <li>No tiene órganos ni reglas escritas: las decisiones dependen de quien lo dirige, y cualquier conflicto con una familia se resuelve “de palabra”.</li>
-        </ul>
-        <p class="tip">El reconocimiento hace que el club exista en el sistema deportivo, pero <b>no lo convierte en una persona jurídica</b>. La personería jurídica es la que lo separa como entidad con patrimonio propio. Sin ella, ante una deuda o una demanda por una lesión responden los directivos y asociados. Para cubrir accidentes y responsabilidad civil, considera además una póliza (capítulo L5).</p>`
-    },
-    {
-      titulo: 'Tres figuras posibles',
-      html: `<div class="cards">
-          <div><h4>Club deportivo</h4><p>Para un solo deporte. Necesita <b>mínimo 10 deportistas inscritos</b>, u 8 si es un club de personas con discapacidad (Resolución 1286 de 2024, art. 3). Es la figura de la mayoría de clubes de fútbol.</p></div>
-          <div><h4>Club promotor</h4><p>Fomenta varios deportes y puede inscribir cualquier número plural de deportistas. Lo promueve la entidad de deportes del municipio. Hay un límite: en los municipios de categorías tercera a sexta, máximo uno por municipio; en los de categoría especial, primera y segunda, uno por comuna y uno por corregimiento (art. 3). Pregunta en la alcaldía si ya existe uno.</p></div>
-          <div><h4>Club de una entidad no deportiva</h4><p>Un colegio, una caja de compensación, una junta de acción comunal o una empresa pueden tener su club sin cambiar su propia estructura (Decreto Ley 1228 de 1995, art. 2). La Resolución 1286 de 2024 les pide documentos distintos, como el certificado de existencia de la entidad o el nombramiento del rector (arts. 12 y 18).</p></div>
-        </div>
-        <p class="tip">¿Tu escuela funciona dentro de un colegio o con la junta de acción comunal? Pregunta si te sirve la tercera figura: usa la personería de esa entidad y el trámite es distinto.</p>`
-    },
-    {
-      titulo: 'Reconocimiento deportivo no es lo mismo que personería jurídica',
-      html: `<p>Para funcionar como club deportivo en el municipio se necesita (Resolución 1286 de 2024, art. 12):</p>
-        <ol class="ladder">
-          <li><div><h4>Acta de constitución</h4><p>Con los fundadores, los estatutos aprobados y los órganos elegidos.</p></div></li>
-          <li><div><h4>Listado de deportistas y su aceptación expresa</h4><p>Si el jugador es menor de edad, la solicitud de afiliación la presenta su papá, mamá o representante legal (art. 6). Ese listado tiene datos personales de menores: pide a las familias autorización por escrito para tratarlos (Ley 1581 de 2012) y guárdalo con cuidado.</p></div></li>
-          <li><div><h4>Declaración antidopaje y estatutos</h4><p>Los estatutos los vemos en la lección L2.3.</p></div></li>
-          <li><div><h4>Reconocimiento deportivo</h4><p>Lo otorga el alcalde a través de la entidad de deportes del municipio. El paso a paso está en la lección L2.2.</p></div></li>
+      titulo: 'Antes de la asamblea: lo que se prepara',
+      html: `<ol class="ladder">
+          <li><div><h4>Los deportistas</h4><p>Mínimo 10 para un club deportivo; en fútbol, mira además lo que reglamente la Federación (Resolución 410 de 2026 del Ministerio del Deporte, art. 3). Los fundadores son deportistas: quedan como <b>afiliados constituyentes</b> y su calidad la prueba el acta (art. 6). Por cada menor de edad actúa su papá, mamá o representante legal.</p></div></li>
+          <li><div><h4>El nombre y el domicilio</h4><p>El nombre debe decir qué tipo de club es: “Club Deportivo …” o “Club Promotor …” (art. 4). El club funciona en el municipio donde tiene su domicilio (art. 5).</p></div></li>
+          <li><div><h4>El borrador de estatutos</h4><p>Se lleva escrito para leerlo y votarlo. Qué deben decir, en la lección L3.1.</p></div></li>
+          <li><div><h4>Los candidatos</h4><p>Para la administración, personas con el certificado de capacitación en administración deportiva o que lo saquen antes de radicar (art. 18). Para la comisión disciplinaria, dos personas que <b>no sean afiliadas</b> ni estén en la administración o el control (art. 27): un profesor, un líder comunal.</p></div></li>
+          <li><div><h4>La propuesta de cuotas</h4><p>El acta debe aprobar el valor de las cuotas de afiliación y de sostenimiento (art. 29). Si el club no va a cobrar, que el acta lo diga.</p></div></li>
         </ol>
-        <p>La <b>personería jurídica</b> no está en esa lista: solo se necesita para recibir recursos públicos (art. 23).</p>`
+        <p class="tip">Avisa a todas las familias con anticipación: fecha, hora, lugar y orden del día. Una asamblea a la que no se invitó a todos se presta a reclamos después.</p>`
+    },
+    {
+      titulo: 'El acta de constitución: lo que debe decir',
+      html: `<p>El artículo 29 pide como mínimo:</p>
+        <div class="cards">
+          <div><h4>1 a 3 · La reunión y el club</h4><p>Lugar, fecha y hora; los fundadores identificados, indicando que son afiliados deportistas; nombre, objeto y domicilio del club.</p></div>
+          <div><h4>4 a 6 · Estatutos y órganos</h4><p>La aprobación de los estatutos, la elección del órgano de administración (un presidente o una junta de mínimo 3) y la del órgano de control, si los estatutos lo prevén.</p></div>
+          <div><h4>7 a 9 · Disciplina y cuotas</h4><p>La elección de dos miembros de la comisión disciplinaria (el tercero lo nombra la administración), la de la comisión especializada si aplica, y el valor de las cuotas.</p></div>
+        </div>
+        <p>Al acta se anexan la lista de asistencia firmada, los estatutos aprobados y una <b>carta de aceptación del cargo</b> firmada por cada persona elegida: la alcaldía la pide para el reconocimiento (art. 34).</p>
+        <p class="tip">La norma no dice quién firma el acta. Lo usual es que la firmen el presidente y el secretario de la reunión, con la lista de asistencia como anexo. Pregunta en la oficina de deportes de tu municipio si tienen un formato.</p>`
+    },
+    {
+      titulo: 'Después: afiliar a los jugadores que llegan',
+      html: `<p>Quien entra después de la fundación se afilia con un <b>documento de afiliación</b> que expide la administración del club (arts. 6 y 7). El jugador, o su representante si es menor, presenta (art. 8):</p>
+        <ul>
+          <li>Una petición escrita con nombre, documento, dirección, fecha y lugar de nacimiento, y el deporte.</li>
+          <li>Copia del documento de identidad y el <b>certificado de afiliación a salud</b>.</li>
+          <li>Un <b>certificado médico</b> de salud general y aptitud deportiva.</li>
+          <li>Si viene de otro club, la autorización de transferencia de ese club (capítulo L5).</li>
+          <li>El compromiso de participación, la aceptación de las normas antidopaje y la cuota de afiliación, si la hay.</li>
+        </ul>
+        <p class="tip"><b>Si un jugador no tiene EPS</b>, oriéntalo antes de afiliarlo: un migrante con Permiso por Protección Temporal puede afiliarse a salud, y los jugadores wayuu pueden estar en una EPS indígena. Pregunta en la secretaría de salud del municipio.</p>
+        <p class="tip"><b>La plata y la afiliación.</b> Si un afiliado no paga, la desafiliación es automática, y vuelve a ser afiliado cuando paga (art. 7). Si el club da becas o exonera cuotas, que lo apruebe la asamblea y quede escrito, para que ningún jugador becado figure en mora (bloque Administrativo, A4.2).</p>
+        <p>El certificado médico es un dato de salud: es un <b>dato sensible</b> (Ley 1581 de 2012, art. 5). Guárdalo con la autorización de la familia, en una carpeta con acceso restringido. Cómo afiliar e inscribir jugadores ante la liga lo vemos en el capítulo L4.</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'checklist',
-    titulo: 'Diagnóstico legal de tu club',
-    intro: 'Responde con honestidad cómo está tu club hoy. Al final sabrás si funciona como club de hecho, si va en camino o si ya está legalizado.',
-    tituloSalida: 'DIAGNÓSTICO LEGAL DEL CLUB',
-    campos: [
-      { id: 'figura', etiqueta: 'Figura que le sirve al club', placeholder: 'Club deportivo, club promotor o club de una entidad no deportiva' }
-    ],
-    requeridos: ['figura'],
-    grupos: [
-      { nombre: 'Lo básico para existir', items: [
-        { t: 'Tenemos al menos 10 deportistas que quieren afiliarse (o el número que pida la figura elegida).', nota: 'Haz la lista de jugadores con nombre completo y documento.' },
-        { t: 'Los papás o representantes de los jugadores menores firmaron la solicitud de afiliación.', nota: 'Prepara un formato de afiliación para que lo firmen las familias.' },
-        { t: 'Tenemos acta de constitución firmada por los fundadores.', nota: 'Convoca la asamblea de constitución (lección L2.3).' },
-        { t: 'Tenemos estatutos aprobados por la asamblea.', nota: 'Redáctalos con la lista de la lección L2.3.' }
-      ] },
-      { nombre: 'Órganos del club', items: [
-        { t: 'Hay un presidente o una junta elegida por la asamblea.', nota: 'Elígelos en la asamblea y déjalo en el acta.' },
-        { t: 'Hay comisión disciplinaria de 3 miembros.', nota: 'Dos los elige la asamblea y uno la administración.' },
-        { t: 'Los directivos tienen certificado vigente de capacitación en administración deportiva (mínimo 40 horas).', nota: 'Inscríbanse en un curso antes de la elección (lección L2.2).' }
-      ] },
-      { nombre: 'Protección de los jugadores', items: [
-        { t: 'Consultamos el registro de inhabilidades por delitos sexuales contra menores de todos los adultos que trabajan con los jugadores.', nota: 'Entrenadores, asistentes, utileros, transportadores y voluntarios (lección L2.3).' },
-        { t: 'Las familias firmaron autorización para el uso de datos e imagen de los jugadores.', nota: 'Prepara un formato sencillo; lo profundizamos en el capítulo L6.' }
-      ] },
-      { nombre: 'Reconocimiento y competencia', items: [
-        { t: 'El club tiene reconocimiento deportivo vigente.', nota: 'Sigue el paso a paso de la lección L2.2.' },
-        { t: 'El club está afiliado a la liga.', nota: 'Primero el reconocimiento; después la afiliación a la liga.' }
-      ] }
-    ],
-    veredicto: r => r.si === r.total ? 'RESULTADO: club legalizado. Mantén vigente el reconocimiento y al día la afiliación.'
-      : r.si + r.tramite >= r.total / 2 ? 'RESULTADO: club en camino. Termina lo pendiente en el orden de la lista.'
-      : 'RESULTADO: club de hecho. Empieza por los deportistas y el acta de constitución.'
+    tipo: 'acta',
+    titulo: 'Prepara la asamblea y el borrador del acta',
+    intro: 'Llena los datos de la reunión. La herramienta arma el borrador del acta con los puntos que pide la norma y te avisa qué falta. Los nombres no se escriben aquí: el acta deja los espacios para llenarla en papel.'
   },
 
   quiz: [
     {
-      q: 'La escuela de Yeison tiene 25 jugadores de fútbol, todos menores de edad. ¿Cuál es la figura más adecuada?',
+      q: 'Jhon quiere repetir la asamblea. ¿Quiénes pueden ser elegidos para la comisión disciplinaria?',
       o: [
-        ['Club promotor, porque trabaja con niños y jóvenes.', 0, 'El club promotor es para fomentar varios deportes cuando no hay deportistas suficientes. La edad no define la figura.'],
-        ['Club deportivo, porque es un solo deporte y supera los 10 deportistas.', 1, 'Correcto. Es la figura de la mayoría de clubes de fútbol.'],
-        ['Ninguna: los menores de edad no pueden afiliarse a un club.', 0, 'Sí pueden. La solicitud de afiliación la presenta su representante legal.']
+        ['Dos papás de jugadores, porque conocen el club y están comprometidos.', 0, 'Es lo que hizo Jhon la primera vez. Si sus hijos están afiliados y ellos actúan como sus representantes, el problema es la independencia: la comisión debe juzgar sin intereses dentro del club.'],
+        ['Dos personas que no sean afiliadas al club ni estén en la administración o el control, elegidas por la asamblea; el tercer miembro lo nombra la administración.', 1, 'Correcto. Así lo dicen los artículos 24 y 27 de la Resolución 410 de 2026.'],
+        ['El tesorero y el entrenador, porque son quienes ven las faltas.', 0, 'El tesorero hace parte de la administración: no puede estar en la comisión. Y quien ve la falta no debería ser quien la juzga.']
       ]
     },
     {
-      q: 'Un directivo dice: “Primero saquemos la personería jurídica en la Gobernación y después vemos lo del reconocimiento”. ¿Qué le respondes?',
+      q: 'El club no quiere cobrar cuotas por ahora. ¿Qué debe hacer en el acta de constitución?',
       o: [
-        ['Tiene razón: sin personería no se puede pedir el reconocimiento.', 0, 'Un club municipal no está obligado a tener personería para obtener el reconocimiento deportivo.'],
-        ['Tiene razón: la personería es lo que habilita para jugar en la liga.', 0, 'Para competir se necesita reconocimiento y afiliación a la liga, no personería.'],
-        ['El orden es otro: la personería solo hace falta si el club va a recibir recursos públicos.', 1, 'Así es. Lo que el club necesita primero es el reconocimiento deportivo (Resolución 1286 de 2024, arts. 12 y 23).']
+        ['Nada: si no hay cuotas, el tema no se menciona.', 0, 'La norma pide que el acta apruebe el valor de las cuotas (art. 29). Si no se dice nada, después cualquiera puede proponer un cobro sin que la asamblea lo haya decidido.'],
+        ['Fijar una cuota simbólica, porque la norma obliga a cobrar.', 0, 'La norma no obliga a cobrar: pide que la asamblea decida. Cobrar o no es decisión del club.'],
+        ['Dejar escrito que la asamblea decidió no cobrar por ahora.', 1, 'Así es. Queda claro qué se decidió, y si después quieren cobrar, lo aprueba la asamblea.']
       ]
     },
     {
-      q: 'Una escuela de fútbol funciona dentro de un colegio. ¿Qué es cierto?',
+      q: 'Una jugadora de 12 años llega al club seis meses después de la fundación. ¿Qué es correcto?',
       o: [
-        ['Puede ser el club del colegio sin que el colegio cambie su estructura, usando la personería o el reconocimiento oficial del colegio.', 1, 'Correcto. Es la figura de club de una entidad no deportiva (Decreto Ley 1228 de 1995, art. 2).'],
-        ['Tiene que separarse del colegio y crear un club independiente.', 0, 'Puede hacerlo, pero no es obligatorio: la norma permite que el colegio tenga su propio club.'],
-        ['No necesita reconocimiento deportivo, porque el colegio ya tiene licencia de funcionamiento.', 0, 'Igual necesita reconocimiento deportivo. Lo que cambia son los documentos que presenta.']
+        ['Su mamá presenta la solicitud con los documentos del artículo 8, incluidos el certificado de salud y el médico, y el club le expide el documento de afiliación.', 1, 'Correcto. Si el deportista es menor, la solicitud la presenta su representante legal (art. 8).'],
+        ['Firma ella misma la solicitud, porque ya tiene tarjeta de identidad.', 0, 'Tener tarjeta de identidad no la hace mayor de edad: la solicitud la presenta su representante legal.'],
+        ['Hay que esperar a la próxima asamblea para que la acepten como afiliada.', 0, 'El documento de afiliación lo expide la administración del club; no hace falta esperar a la asamblea.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Habla con tu junta',
-    texto: 'El diagnóstico solo sirve si lo conoce quien puede actuar.',
+    titulo: 'Pon fecha a la asamblea',
+    texto: 'El acta se escribe antes de la reunión, no después.',
     tareas: [
-      'Llena el diagnóstico con la información real de tu club.',
-      'Compártelo con el presidente o la junta del club.',
-      'Acuerden quién se encarga del primer punto pendiente y para qué fecha.'
+      'Llena la herramienta y revisa cada alerta de “PARA REVISAR”.',
+      'Consigue las dos personas externas para la comisión disciplinaria.',
+      'Pregunta en la oficina de deportes si tienen formato de acta o de carta de aceptación del cargo.'
     ]
   }
 };
