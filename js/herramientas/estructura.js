@@ -1,106 +1,114 @@
 /**
- * Herramienta L2.3: estructura directiva del club según la Resolución 1286 de 2024 del Ministerio del Deporte
- * (asamblea, administración, comisión disciplinaria y control), con alertas de lo que falta.
+ * Herramienta L3.2: estructura del club según la Resolución 410 de 2026 del Ministerio del Deporte
+ * (asamblea, administración, comisión disciplinaria y control), con alertas. Usa cargos, no nombres.
  */
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
 import { sumarAnos } from './checklist.js';
+import { esc } from '../ui.js';
 
-const lineas = t => String(t || '').split('\n').map(x => x.trim()).filter(Boolean);
+const num = x => { const n = parseInt(x, 10); return Number.isFinite(n) && n > 0 ? Math.min(n, 999) : 0; };
+
+const CONFIRMA = [
+  { id: 'capOk', t: 'Todos los miembros de la administración tienen certificado de capacitación en administración deportiva.' },
+  { id: 'dobleOk', t: 'Ningún miembro de la administración tiene cargo de elección en otro organismo deportivo (liga u otro club).' },
+  { id: 'discOk', t: 'Nadie de la comisión disciplinaria es afiliado del club ni miembro de la administración o del control.' },
+  { id: 'actasOk', t: 'Las decisiones de la administración quedan por escrito (resoluciones y actas).' },
+  { id: 'inhabOk', t: 'Consultamos el registro de inhabilidades de todos los adultos con contacto con los jugadores, y lo repetimos cada cuatro meses.' }
+];
 
 function alertas(d) {
   const a = [];
-  const miembros = lineas(d.miembros);
-  if (!d.presidente) a.push('Falta el presidente o responsable (será el representante del club).');
-  if (d.modo === 'colegiado' && miembros.length + (d.presidente ? 1 : 0) < 3) a.push('Un órgano de administración colegiado necesita mínimo 3 miembros, incluido el presidente.');
-  const disc = [d.disc1, d.disc2, d.disc3].filter(x => x && String(x).trim());
-  if (disc.length < 3) a.push(`La comisión disciplinaria tiene ${disc.length} de 3 miembros (2 los elige la asamblea y 1 el órgano de administración).`);
-  if (d.capOk !== 'si') a.push('Confirma que los miembros de la administración tienen certificado de capacitación en administración deportiva (mínimo 40 horas).');
-  if (d.inhabOk !== 'si') a.push('Consulta el registro de inhabilidades por delitos sexuales contra menores de todos los adultos que trabajan con los jugadores.');
-  if (d.discOk !== 'si') a.push('Confirma que nadie de la comisión disciplinaria es afiliado del club ni miembro de la administración o del control.');
-  if (d.personeria === 'si' && d.control !== 'revisor') a.push('Con personería jurídica, el club debe tener revisor fiscal (contador público titulado).');
-  if (Number(d.deportistas) > 0 && Number(d.deportistas) < 10) a.push('Un club deportivo necesita al menos 10 deportistas inscritos.');
-  if (!d.fecha) a.push('Anota la fecha de la asamblea electiva para saber cuándo termina el período.');
+  const dep = num(d.deportistas);
+  if (dep > 0 && dep < 10) a.push(`El club tiene ${dep} deportistas: un club deportivo necesita mínimo 10 (art. 3).`);
+  if (d.modo === 'colegiado' && num(d.miembros) > 0 && num(d.miembros) < 3) a.push('Una junta (órgano colegiado) tiene mínimo 3 miembros (art. 13).');
+  const disc = Math.min(num(d.disc), 3);
+  if (disc < 3) a.push(`La comisión disciplinaria tiene ${disc} de 3 miembros: 2 los elige la asamblea y 1 la administración (art. 24).`);
+  if (d.capOk !== 'si') a.push('Sin la capacitación de los directivos, la alcaldía no otorga ni actualiza el reconocimiento (arts. 18, 34 y 36).');
+  if (d.dobleOk !== 'si') a.push('Nadie puede tener cargo de elección en más de un organismo deportivo (art. 15).');
+  if (d.discOk !== 'si') a.push('La comisión disciplinaria no puede tener afiliados ni miembros de la administración o del control (art. 27).');
+  if (d.actasOk !== 'si') a.push('Las decisiones de una junta se toman mediante resolución y sus deliberaciones quedan en actas (art. 13). Sin acta, una decisión no se puede probar.');
+  if (d.inhabOk !== 'si') a.push('Consulten el registro de inhabilidades de cada adulto antes de que empiece y cada cuatro meses (Ley 1918 de 2018, art. 4).');
+  if (d.personeria === 'si' && d.control !== 'revisor') a.push('Con personería jurídica, el club debe tener órgano de control: revisor fiscal, contador público con tarjeta vigente (arts. 20 y 23).');
+  if (!d.fecha) a.push('Anota la fecha en que empezó el período de la administración para saber cuándo termina.');
   return a;
 }
 
 export function texto(d, usuario) {
   d = d || {};
-  const miembros = lineas(d.miembros);
-  const control = { ninguno: 'No tiene (no es obligatorio si no hay personería jurídica)', fiscal: `Fiscal: ${v(d.controlNombre)}`, revisor: `Revisor fiscal (contador público): ${v(d.controlNombre)}` }[d.control || 'ninguno'];
   const a = alertas(d);
-  return `ESTRUCTURA DIRECTIVA DEL CLUB
+  const cargos = String(d.cargos || '').split(/[\n,;]+/).map(x => x.trim()).filter(Boolean).slice(0, 15);
+  const adm = d.modo === 'colegiado'
+    ? `Junta de ${num(d.miembros) || '[número, mínimo 3]'} miembros, elegidos por votación uninominal.\nCargos: ${cargos.length ? cargos.join(', ') : '[completar cargos]'}\nQuórum: la mitad más uno de sus miembros (art. 13).`
+    : 'Un presidente elegido por la asamblea. Si falta, la asamblea elige su reemplazo (art. 12).';
+  return `ESTRUCTURA DEL CLUB
 Club: ${v(d.club || (usuario && usuario.club))}
 Deportistas afiliados: ${v(d.deportistas)}
 
-ASAMBLEA DE AFILIADOS (máxima autoridad del club)
-Asamblea electiva: ${d.fecha ? sumarAnos(d.fecha, 0) : '[completar fecha]'}${d.fecha ? `\nPeríodo de 4 años: hasta el ${sumarAnos(d.fecha, 4)}` : ''}
+ASAMBLEA DE AFILIADOS (máximo órgano del club)
+La integran los afiliados a paz y salvo y sin suspensión de la comisión disciplinaria (art. 10).
 
-ADMINISTRACIÓN (${d.modo === 'colegiado' ? 'órgano colegiado' : 'responsable o presidente'})
-Presidente: ${v(d.presidente)}${d.modo === 'colegiado' ? '\n' + (miembros.length ? miembros.map(m => '• ' + m).join('\n') : '• [completar miembros]') : ''}
+ADMINISTRACIÓN
+${adm}
+Período: 4 años${d.fecha ? `, del ${sumarAnos(d.fecha, 0)} al ${sumarAnos(d.fecha, 4)}` : ''}. Reelección hasta por dos períodos seguidos (art. 15).
+Si un miembro renuncia o falta sin justa causa a 5 reuniones seguidas o 7 no seguidas, los demás nombran su reemplazo, si conservan la mayoría elegida por la asamblea; si no, lo elige la asamblea (art. 16).
 
-COMISIÓN DISCIPLINARIA (3 miembros)
-1. ${v(d.disc1)} (elegido por la asamblea)
-2. ${v(d.disc2)} (elegido por la asamblea)
-3. ${v(d.disc3)} (elegido por la administración)
+COMISIÓN DISCIPLINARIA (3 miembros, mismo período)
+${Math.min(num(d.disc), 3)} de 3 nombrados: 2 por la asamblea y 1 por la administración (art. 24).
 
-CONTROL: ${control}
-Personería jurídica: ${d.personeria === 'si' ? 'Sí' : 'No'}
+CONTROL
+${d.control === 'revisor' ? 'Revisor fiscal (contador público con tarjeta vigente), mismo período que la administración (arts. 20 y 21).' : d.personeria === 'si' ? 'Sin órgano de control: con personería jurídica es obligatorio (art. 23).' : 'Sin órgano de control. No es obligatorio sin personería jurídica (art. 19).'}
+Personería jurídica: ${d.personeria === 'si' ? 'Sí (el presidente es el representante legal)' : 'No'}
 
-Capacitación de la administración (40 horas): ${d.capOk === 'si' ? 'Sí' : 'Pendiente'}
-Registro de inhabilidades consultado a todos los adultos: ${d.inhabOk === 'si' ? 'Sí' : 'Pendiente'}
-${a.length ? '\nPENDIENTE\n' + a.map(x => '! ' + x).join('\n') : '\nLa estructura cumple lo mínimo. Revisa que los estatutos digan lo mismo.'}`;
+CONFIRMADO
+${CONFIRMA.map(x => `${d[x.id] === 'si' ? '[✓]' : '[ ]'} ${x.t}`).join('\n')}
+${a.length ? '\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : '\nLa estructura cumple lo mínimo. Revisa que los estatutos digan lo mismo (lección L3.1).'}`;
 }
 
-export const listo = d => Boolean(d && d.presidente && d.fecha && alertas(d).length === 0);
+export const listo = d => Boolean(d && d.fecha && alertas(d).length === 0);
 
 export function montar(el, ctx) {
-  const d = Object.assign({ club: ctx.usuario.club || '', modo: 'responsable', control: 'ninguno', personeria: 'no', discOk: '', capOk: '', inhabOk: '' }, ctx.datos);
-  const opcion = (nombre, valor, txt) => `<label><input type="radio" name="${nombre}" value="${valor}" ${d[nombre] === valor ? 'checked' : ''}>${txt}</label>`;
+  const d = Object.assign({ club: ctx.usuario.club || '', modo: 'unipersonal', control: 'ninguno', personeria: 'no' }, ctx.datos);
+  if (d.modo === 'responsable') d.modo = 'unipersonal';
+  const radio = (name, val, t) => `<label class="confirma"><input type="radio" name="${name}" value="${val}" ${d[name] === val ? 'checked' : ''}><span>${esc(t)}</span></label>`;
+  const caja = x => `<label class="confirma"><input type="checkbox" id="${x.id}" ${d[x.id] === 'si' ? 'checked' : ''}><span>${esc(x.t)}</span></label>`;
   el.innerHTML = `<div class="herr">
     <form class="form" autocomplete="off" onsubmit="return false">
       <div class="pair">
         ${campo('club', 'Club', d.club, { max: 80 })}
         ${campo('deportistas', 'Deportistas afiliados', d.deportistas, { tipo: 'number', max: 4 })}
       </div>
-      ${campo('fecha', 'Fecha de la asamblea electiva', d.fecha, { tipo: 'date' })}
+      ${campo('fecha', 'Fecha en que empezó el período de la administración', d.fecha, { tipo: 'date' })}
       <fieldset><legend>¿Cómo se administra el club?</legend>
-        <div class="opciones">${opcion('modo', 'responsable', 'Un responsable o presidente')}${opcion('modo', 'colegiado', 'Una junta de 3 o más')}</div>
-        ${campo('presidente', 'Presidente o responsable', d.presidente, { max: 80 })}
-        <label class="confirma"><input type="checkbox" id="capOk" ${d.capOk === 'si' ? 'checked' : ''}><span>Todos tienen certificado de capacitación en administración deportiva (mínimo 40 horas)</span></label>
-        <div data-si="colegiado">${campo('miembros', 'Otros miembros de la junta (uno por línea: cargo y nombre)', d.miembros, { area: true, placeholder: 'Tesorero: Ana Pérez\nSecretario: Luis Gómez', max: 600 })}</div>
+        ${radio('modo', 'unipersonal', 'Un presidente')}${radio('modo', 'colegiado', 'Una junta de 3 o más')}
+        <div class="pair">
+          ${campo('miembros', 'Si es junta: número de miembros', d.miembros, { tipo: 'number', max: 2 })}
+          ${campo('cargos', 'Si es junta: cargos (sin nombres)', d.cargos, { max: 160, placeholder: 'Ej.: presidente, tesorero, secretario' })}
+        </div>
       </fieldset>
       <fieldset><legend>Comisión disciplinaria</legend>
-        ${campo('disc1', 'Miembro 1 (lo elige la asamblea)', d.disc1, { max: 80 })}
-        ${campo('disc2', 'Miembro 2 (lo elige la asamblea)', d.disc2, { max: 80 })}
-        ${campo('disc3', 'Miembro 3 (lo elige la administración)', d.disc3, { max: 80 })}
-        <label class="confirma"><input type="checkbox" id="discOk" ${d.discOk === 'si' ? 'checked' : ''}><span>Confirmo que ninguno es afiliado del club ni miembro de la administración o del control</span></label>
+        ${campo('disc', 'Cuántos de los 3 miembros están nombrados', d.disc, { tipo: 'number', max: 1 })}
       </fieldset>
-      <fieldset><legend>Control y personería</legend>
-        <div class="opciones">${opcion('personeria', 'no', 'Sin personería jurídica')}${opcion('personeria', 'si', 'Con personería jurídica')}</div>
-        <div class="opciones">${opcion('control', 'ninguno', 'Sin órgano de control')}${opcion('control', 'fiscal', 'Fiscal')}${opcion('control', 'revisor', 'Revisor fiscal')}</div>
-        <div data-si-control>${campo('controlNombre', 'Nombre del fiscal o revisor', d.controlNombre, { max: 80 })}</div>
+      <fieldset><legend>Personería y control</legend>
+        ${radio('personeria', 'no', 'Sin personería jurídica')}${radio('personeria', 'si', 'Con personería jurídica')}
+        ${radio('control', 'ninguno', 'Sin órgano de control')}${radio('control', 'revisor', 'Con revisor fiscal')}
       </fieldset>
-      <fieldset><legend>Protección de los jugadores</legend>
-        <label class="confirma"><input type="checkbox" id="inhabOk" ${d.inhabOk === 'si' ? 'checked' : ''}><span>Consultamos el registro de inhabilidades de todos los adultos que tienen contacto con los jugadores (entrenadores, asistentes, utileros, transportadores y voluntarios)</span></label>
-      </fieldset>
+      <fieldset><legend>Confirma</legend>${CONFIRMA.map(caja).join('')}</fieldset>
+      <p class="note">No escribas nombres: la herramienta trabaja con cargos. Los nombres van en las actas del club.</p>
     </form>
     ${salida()}
   </div>`;
   const form = el.querySelector('form');
-  const mostrar = () => {
-    form.querySelector('[data-si="colegiado"]').hidden = d.modo !== 'colegiado';
-    form.querySelector('[data-si-control]').hidden = d.control === 'ninguno';
-  };
   const pintar = () => { el.querySelector('#hSalida').textContent = texto(d, ctx.usuario); };
-  form.addEventListener('input', () => {
+  const cambio = () => {
     Object.assign(d, leerCampos(form));
     ['modo', 'control', 'personeria'].forEach(n => { const r = form.querySelector(`input[name="${n}"]:checked`); if (r) d[n] = r.value; });
-    ['discOk', 'capOk', 'inhabOk'].forEach(id => { d[id] = form.querySelector('#' + id).checked ? 'si' : ''; });
-    mostrar();
+    CONFIRMA.forEach(x => { d[x.id] = form.querySelector('#' + x.id).checked ? 'si' : ''; });
+    ['presidente', 'miembros_nombres', 'disc1', 'disc2', 'disc3', 'controlNombre'].forEach(k => { delete d[k]; });
     pintar();
     ctx.guardar(Object.assign({}, d));
-  });
+  };
+  form.addEventListener('input', cambio);
+  form.addEventListener('change', cambio);
   montarCopiar(el, ctx);
-  mostrar();
   pintar();
 }

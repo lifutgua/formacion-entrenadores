@@ -34,7 +34,10 @@ export const BLOQUES = [
       { id: 'L1.2', cap: 1, titulo: 'Qué tipo de club ser: club de hecho o club legal', minutos: 12, producto: 'Diagnóstico legal del club' },
       { id: 'L2.1', cap: 2, titulo: 'Fundar el club paso a paso', minutos: 13, producto: 'Borrador del acta de constitución' },
       { id: 'L2.2', cap: 2, titulo: 'El reconocimiento deportivo', minutos: 13, producto: 'Checklist del reconocimiento deportivo' },
-      { id: 'L2.3', cap: 2, titulo: 'Personería jurídica, RUT y cuenta bancaria', minutos: 12, producto: 'Decisión y ruta de la personería jurídica' }
+      { id: 'L2.3', cap: 2, titulo: 'Personería jurídica, RUT y cuenta bancaria', minutos: 12, producto: 'Decisión y ruta de la personería jurídica' },
+      { id: 'L3.1', cap: 3, titulo: 'Qué deben decir los estatutos', minutos: 13, producto: 'Revisión de los estatutos del club' },
+      { id: 'L3.2', cap: 3, titulo: 'Los órganos del club y la verificación de los adultos', minutos: 13, producto: 'Estructura del club con alertas' },
+      { id: 'L3.3', cap: 3, titulo: 'Asambleas, actas y cambio de junta', minutos: 13, producto: 'Convocatoria y tareas de la próxima asamblea' }
     ]
   },
   {

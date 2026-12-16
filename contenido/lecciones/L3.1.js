@@ -1,128 +1,129 @@
-/** Bloque Legal · L3. Afiliación e inscripción · Lección 1: Afiliar el club a la liga. */
+/** Bloque Legal · L3. Estatutos y gobierno del club · Lección 1: Qué deben decir los estatutos. */
 export default {
   id: 'L3.1',
-  lead: 'Con el reconocimiento deportivo, el club existe en el sistema. Para jugar los torneos oficiales le falta afiliarse a la liga. Aquí ves qué pide la norma y qué puede pedir la liga. Al final te llevas la carpeta de afiliación revisada.',
-  momentos: { situacion: 1, clave: 5, herramienta: 3, comprueba: 2 },
+  lead: 'Los estatutos son las reglas de juego del club: quién decide, cómo se elige, qué se cobra y qué pasa cuando hay un problema. Aquí ves los temas que exige la norma y los que conviene agregar para que el club funcione de verdad. Al final te llevas la revisión de los estatutos de tu club.',
+  momentos: { situacion: 1, clave: 6, herramienta: 4, comprueba: 2 },
 
   situacion: {
-    titulo: 'Un mes perdido por una fotocopia',
+    titulo: 'Los estatutos copiados de internet',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'El club de Dairo, en Maicao, recibió en diciembre su reconocimiento deportivo. En enero llevó a la liga la solicitud de afiliación con todos los papeles que tenía a mano.',
-      'La liga le pidió el acta de distribución de cargos en original o copia autenticada, y el listado de jugadores con fecha de nacimiento y sexo: el suyo solo tenía nombres y teléfonos. Cuando volvió con todo, ya había cerrado la inscripción de equipos del primer torneo del año.'
+      'Para fundar el club, la junta de Wilmer, en Fonseca, bajó de internet los estatutos de un club de otra ciudad y les cambió el nombre. Decían que la junta tenía siete miembros, que la asamblea se convocaba por carta certificada y que para reformar los estatutos se necesitaba la asistencia del 80 % de los afiliados.',
+      'Dos años después, el club quiere reformarlos: la junta nunca ha tenido más de tres personas y las familias se comunican por WhatsApp. Pero a ninguna asamblea ha llegado el 80 %, así que no pueden cambiar ni la regla que les impide cambiarlos.'
     ],
     pregunta: {
       titulo: 'Antes de seguir',
-      texto: '¿Sabes qué documentos te pide la liga y en qué fechas recibe afiliaciones? Si no lo sabes, el riesgo es el mismo de Dairo.'
+      texto: '¿Alguien en tu club ha leído completos los estatutos? ¿Sabrías decir cuántos afiliados se necesitan para reformarlos?'
     }
   },
 
-  tituloClave: 'Cómo se afilia el club a la liga',
+  tituloClave: 'Los estatutos, según la Resolución 410 de 2026',
   ideas: [
     {
-      titulo: 'Primero el reconocimiento, después la liga',
-      html: `<p>En el fútbol, la Federación está conformada por ligas. Por eso un club se afilia a la <b>liga de su departamento</b> (Resolución 1286 de 2024, art. 24), y por conducto de la liga los jugadores quedan inscritos en la Federación (art. 6, último inciso). El procedimiento de esa inscripción lo fija el Estatuto del Jugador de la FCF (lección L3.3).</p>
-        <ol class="ladder">
-          <li><div><h4>Reconocimiento deportivo vigente</h4><p>Es el primer requisito de la lista: sin él, la liga no puede afiliar al club (lecciones L2.1 y L2.2).</p></div></li>
-          <li><div><h4>Afiliación a la liga</h4><p>Se hace una vez y se mantiene: cuotas al día, datos actualizados y cumplimiento de los reglamentos de la liga.</p></div></li>
-          <li><div><h4>Inscripción en cada torneo</h4><p>Cada temporada se inscriben los equipos y los jugadores, con las fechas y los documentos que fije el reglamento del torneo (lección L3.3).</p></div></li>
-        </ol>
-        <p class="tip">Afiliación e inscripción no son lo mismo. Un club afiliado que no inscribe a tiempo sus equipos se queda por fuera de ese torneo.</p>`
+      titulo: 'Los 11 temas que exige la norma',
+      html: `<p>El artículo 30 de la Resolución 410 de 2026 del Ministerio del Deporte pide que los estatutos regulen como mínimo:</p>
+        <div class="cards">
+          <div><h4>El club</h4><p>1. Nombre (con “Club Deportivo” o “Club Promotor”, art. 4), objeto, domicilio, colores y actividades. 6. Cómo se fija o cambia el domicilio. 11. Causales de disolución y liquidación.</p></div>
+          <div><h4>Los afiliados</h4><p>2. Derechos y deberes, y condiciones de admisión, retiro y suspensión.</p></div>
+          <div><h4>El gobierno</h4><p>3. Estructura y funciones de la asamblea, la administración y la comisión disciplinaria (y del control, si lo hay). 4. Clases de asamblea, convocatoria y quórum. 5. Representación legal. 10. Cómo se eligen los órganos.</p></div>
+          <div><h4>Las reglas y la plata</h4><p>7. Cómo se reforman los estatutos y los reglamentos. 8. Cómo se conforma el patrimonio (Decreto 1085 de 2015, art. 2.3.4.1). 9. Cómo se administran y manejan los fondos.</p></div>
+        </div>
+        <p class="tip">No copies los estatutos de otro club sin leerlos. Pide en la oficina de deportes de tu municipio un modelo actualizado a la Resolución 410 de 2026 y ajústalo a tu club. Si el club tiene personería jurídica, cada reforma se inscribe ante la Gobernación (lección L2.3).</p>`
     },
     {
-      titulo: 'Lo que pide la norma',
-      html: `<p>El artículo 25 de la Resolución 1286 de 2024 fija 13 requisitos para que un club se afilie. Para un club deportivo de fútbol, en resumen:</p>
-        <ol class="docs">
-          <li>Solicitud firmada por el presidente, responsable o representante legal.</li>
-          <li>Copia de la resolución de reconocimiento deportivo <b>vigente</b>.</li>
-          <li>Listado de afiliados con <b>fecha de nacimiento, sexo, dirección y teléfono</b>. Son datos de menores: entrégalos solo a la liga y por un canal seguro, nunca por grupos de WhatsApp.</li>
-          <li>Acta de elección de los órganos de administración, control (si hay) y disciplina.</li>
-          <li>Acta de distribución de cargos y nombramiento del tercer miembro de la comisión disciplinaria, en <b>original o copia autenticada</b>.</li>
-          <li>Estatutos aprobados por la asamblea.</li>
-          <li>Constancia de que el club conoce los estatutos y reglamentos de la liga y se compromete a cumplirlos.</li>
-          <li>Dirección, teléfono y correo de la oficina, y dirección del escenario donde entrena.</li>
-          <li>Si tiene personería jurídica: certificado de existencia y representación legal de <b>no más de tres meses</b>.</li>
-          <li>Los demás requisitos de los estatutos y reglamentos de la liga.</li>
-        </ol>`
-    },
-    {
-      titulo: 'Lo que puede pedir la liga, y lo que no',
+      titulo: 'Reglas que funcionen en un club pequeño',
       html: `<ul>
-          <li>La liga puede exigir requisitos propios en sus estatutos y reglamentos, como una cuota de afiliación. Pero esos requisitos <b>no pueden restringir el derecho de asociación</b> ni el libre acceso al deporte (art. 25, parágrafo).</li>
-          <li>La Resolución 1286 no fija un plazo para que la liga responda, pero el club no queda desprotegido: la solicitud puede presentarse como <b>derecho de petición</b> (Ley 1755 de 2015), que obliga a responder de fondo. Si la liga no responde o niega la afiliación sin explicar por qué, el club puede quejarse ante el Ministerio del Deporte, que vigila a las ligas.</li>
-          <li>El club actúa en el municipio donde tiene su domicilio (art. 4). Si cambia de municipio, cambia también el ente que le da el reconocimiento.</li>
-        </ul>
-        <p class="tip">Antes de armar la carpeta, pide en la secretaría de la liga su lista de requisitos, el valor de la cuota de afiliación y el calendario de inscripciones del año. Radica la solicitud por escrito y con sello de recibido.</p>`
+          <li><b>Quórum realista.</b> Pon un quórum que el club pueda reunir y prevé una <b>segunda convocatoria</b>: si no llega el quórum a la hora citada, la asamblea puede sesionar después con los presentes, en las condiciones que digan los estatutos.</li>
+          <li><b>Convocatoria por los medios que usan las familias.</b> Si todos están en un grupo de WhatsApp, que los estatutos lo permitan, con un plazo mínimo de anticipación y la obligación de guardar la prueba del envío (lección L3.3).</li>
+          <li><b>Una junta del tamaño del club.</b> La norma permite un presidente o una junta de mínimo 3 (arts. 11 a 13). Es mejor un presidente que trabaja que siete cargos vacíos.</li>
+          <li><b>Reformas posibles.</b> Si para reformar se exige una mayoría muy alta, el club queda atrapado en sus propias reglas, como el de Wilmer.</li>
+        </ul>`
+    },
+    {
+      titulo: 'Lo que la norma ya no exige, pero conviene escribir',
+      html: `<p>La Resolución 410 de 2026 reemplazó a la 1286 de 2024 y dejó por fuera algunas reglas. Tu club puede, y debería, ponerlas en sus estatutos:</p>
+        <div class="cards">
+          <div><h4>Cuotas</h4><p>Que solo se cobren las cuotas que aprobó la asamblea, con su valor exacto. La norma ya liga las cuotas a la asamblea (arts. 8 y 29); los estatutos lo dejan claro. Incluye las becas y exoneraciones, y desde cuándo se considera que alguien no pagó, porque la desafiliación por no pago es automática (art. 7; lección L2.1).</p></div>
+          <div><h4>Protección de los jugadores</h4><p>La norma anterior pedía reglas de buena gobernanza y de prevención de la violencia basada en género. Ya no es un tema obligatorio de los estatutos, pero sí lo es proteger a los menores. Escribe que el club tiene código de conducta (inducción I2), ruta de protección (inducción I3), que verifica a los adultos (lección L3.2) y que prohíbe las represalias contra quien denuncia.</p></div>
+          <div><h4>Cambio de club</h4><p>Cómo se pide la autorización de transferencia (art. 8) y en qué plazo se responde. En el capítulo L5 vemos qué dicen las reglas del fútbol sobre su costo; mientras tanto, la recomendación de este curso es no cobrar por ella.</p></div>
+          <div><h4>Datos personales</h4><p>Quién guarda los datos de los jugadores, con qué autorización y para qué se usan (Ley 1581 de 2012; lección L4.2).</p></div>
+        </div>
+        <p class="tip">La comisión disciplinaria decide con base en la Ley 49 de 1993 y en un código disciplinario acorde con el de la Federación (art. 26). Pide a la liga el código que deben seguir los clubes.</p>`
     }
   ],
 
   herramienta: {
     tipo: 'checklist',
-    titulo: 'Tu carpeta de afiliación a la liga',
-    intro: 'Marca cada documento. Si el club ya está afiliado, úsala para revisar que la liga tenga los datos al día.',
-    tituloSalida: 'CARPETA DE AFILIACIÓN A LA LIGA',
+    titulo: 'Revisa los estatutos de tu club',
+    intro: 'Con los estatutos en la mano, marca cada tema. Si el club todavía no los tiene, usa la lista para redactarlos.',
+    tituloSalida: 'REVISIÓN DE LOS ESTATUTOS DEL CLUB',
     campos: [
-      { id: 'estado', etiqueta: 'Situación del club', placeholder: 'Afiliación nueva o club ya afiliado' },
-      { id: 'contactoLiga', etiqueta: 'Contacto en la secretaría de la liga', placeholder: 'Nombre y teléfono o correo' },
-      { id: 'radicado', etiqueta: 'Fecha de radicación en la liga', tipo: 'date' }
+      { id: 'fechaEstatutos', etiqueta: 'Fecha de aprobación (o de la última reforma)', tipo: 'date' },
+      { id: 'version', etiqueta: 'Norma que citan los estatutos', placeholder: 'Ej.: Resolución 410 de 2026, Resolución 1286 de 2024, ninguna' }
     ],
-    requeridos: ['estado'],
     grupos: [
-      { nombre: 'Documentos del club', items: [
-        { t: 'Solicitud de afiliación firmada por el presidente o responsable.', nota: 'Dirígela al órgano de administración de la liga.' },
-        { t: 'Copia de la resolución de reconocimiento deportivo vigente.', nota: 'Si venció o está por vencer, renuévala primero (lección L2.2).' },
-        { t: 'Listado de afiliados con fecha de nacimiento, sexo, dirección y teléfono.', nota: 'Revisa el mínimo de deportistas. Entrégalo solo a la liga, por un canal seguro.' },
-        { t: 'Acta de elección de los órganos (administración, control si hay, y disciplina).', nota: 'Es el acta de la asamblea que los eligió.' },
-        { t: 'Acta de distribución de cargos y del tercer miembro de la comisión disciplinaria, en original o copia autenticada.', nota: 'Autentícala en notaría antes de ir.' },
-        { t: 'Estatutos aprobados por la asamblea.', nota: 'Que estén actualizados a la Resolución 1286 de 2024 (lección L2.3).' },
-        { t: 'Constancia de que conocemos y acatamos los estatutos y reglamentos de la liga.', nota: 'Pide a la liga sus estatutos y reglamentos vigentes.' }
+      { nombre: 'El club y los afiliados (art. 30)', items: [
+        { t: '1. Nombre con “Club Deportivo” o “Club Promotor”, objeto, domicilio, colores y actividades.', nota: 'El tipo de club debe estar en el nombre (art. 4).' },
+        { t: '2. Derechos y deberes de los afiliados; admisión, retiro y suspensión.', nota: 'Incluye que si el afiliado es menor, actúa su representante legal.' },
+        { t: '6. Cómo se fija o cambia el domicilio.', nota: 'Basta un artículo corto que diga quién lo decide.' },
+        { t: '11. Causales de disolución y liquidación.', nota: 'Di también a quién pasan los bienes si el club se liquida.' }
       ] },
-      { nombre: 'Datos de contacto', items: [
-        { t: 'Dirección, teléfono y correo de la oficina del club.', nota: 'Usa un correo del club, no uno personal que se pierda si cambia la junta.' },
-        { t: 'Dirección del escenario donde entrena el club.', nota: 'Si es una cancha pública, indica cuál.' }
+      { nombre: 'El gobierno del club (art. 30)', items: [
+        { t: '3. Estructura y funciones de la asamblea, la administración y la comisión disciplinaria.', nota: 'Revisa la lección L3.2.' },
+        { t: '4. Clases de asamblea, convocatoria y quórum.', nota: 'Quórum realista y segunda convocatoria (lección L3.3).' },
+        { t: '5. Representación legal, funciones y responsabilidades.', nota: 'Con personería, el presidente es el representante legal (arts. 12 y 13).' },
+        { t: '10. Forma de elección de los órganos.', nota: 'Si hay junta, votación uninominal (art. 13).' },
+        { t: '7. Procedimiento para reformar estatutos y reglamentos.', nota: 'Que la mayoría exigida sea alcanzable.' }
       ] },
-      { nombre: 'Requisitos de la liga y casos especiales', items: [
-        { t: 'Tenemos por escrito los requisitos propios de la liga y pagamos la cuota de afiliación.', nota: 'Pide el recibo de pago.' },
-        { t: 'Si el club tiene personería: certificado de existencia y representación de no más de 3 meses.', nota: 'Si el club no tiene personería, marca “Listo”: no aplica.' }
+      { nombre: 'La plata (art. 30)', items: [
+        { t: '8. Conformación del patrimonio.', nota: 'Revísalo con el Decreto 1085 de 2015, art. 2.3.4.1.' },
+        { t: '9. Administración y manejo de fondos.', nota: 'Quién autoriza gastos, cómo se rinde cuentas y firmas conjuntas (lección L2.3).' }
+      ] },
+      { nombre: 'Lo que conviene agregar', items: [
+        { t: 'Solo se cobran las cuotas aprobadas por la asamblea; becas y desde cuándo hay mora.', nota: 'Evita cobros que nadie aprobó y desafiliaciones injustas (art. 7).' },
+        { t: 'Protección de los jugadores: código de conducta, ruta, verificación de adultos y no represalias.', nota: 'Inducción I2 e I3, lección L3.2.' },
+        { t: 'Cómo se pide y en qué plazo se responde la autorización de transferencia.', nota: 'Capítulo L5.' },
+        { t: 'Convocatoria por los medios que usan las familias, con prueba del envío.', nota: 'Lección L3.3.' },
+        { t: 'Los estatutos citan la Resolución 410 de 2026, no la 1286 de 2024.', nota: 'Si citan la norma anterior, planeen una reforma.' }
       ] }
     ],
-    veredicto: r => r.si === r.total ? 'La carpeta está completa: radícala con copia y pide que te sellen el recibido.' : 'Completa lo pendiente antes de radicar y revisa las fechas de inscripción de los torneos.'
+    veredicto: r => r.no ? 'Los estatutos necesitan una reforma: llévala a la próxima asamblea (lección L3.3). Si el club tiene personería, después se inscribe en la Gobernación.' : r.si === r.total ? 'Los estatutos cubren lo que exige la norma y lo que conviene. Revísalos cada vez que cambie la norma.' : 'Termina de revisar los puntos sin marcar.'
   },
 
   quiz: [
     {
-      q: 'Un club nuevo quiere jugar el torneo de la liga este año. Todavía está tramitando su reconocimiento deportivo en la alcaldía. ¿Qué es lo correcto?',
+      q: 'El club de Wilmer no logra reunir el 80 % que exigen sus estatutos para reformarlos. ¿Qué es lo más sensato?',
       o: [
-        ['Afiliarse ya a la liga con la constancia de radicación del reconocimiento.', 0, 'La norma pide copia de la resolución de reconocimiento vigente, no la constancia de que está en trámite.'],
-        ['Terminar el reconocimiento y, con la resolución, solicitar la afiliación a la liga.', 1, 'Correcto. El reconocimiento vigente es requisito para la afiliación (Resolución 1286 de 2024, art. 25).'],
-        ['Afiliarse directamente a Difútbol, que no exige reconocimiento.', 0, 'En el fútbol, el club se afilia a la liga departamental, y la liga inscribe a sus jugadores ante la Federación.']
+        ['Reformarlos en una reunión de junta, porque la asamblea no se puede reunir.', 0, 'Reformar los estatutos es función de la asamblea según sus propias reglas. Una reforma de la junta se puede impugnar y la alcaldía puede rechazarla.'],
+        ['Revisar si los estatutos prevén una segunda convocatoria y, si no, hacer el esfuerzo de reunir el quórum una vez para aprobar una reforma con reglas realistas.', 1, 'Correcto. La salida es cumplir una vez la regla difícil para cambiarla por una que el club pueda cumplir, y pedir asesoría en la oficina de deportes.'],
+        ['Ignorar los estatutos y seguir la Resolución 410, que no exige ningún porcentaje.', 0, 'La norma deja el quórum a los estatutos (art. 30): mientras no se reformen, son las reglas del club.']
       ]
     },
     {
-      q: 'El club tiene personería jurídica. Su certificado de existencia y representación legal es de hace cinco meses. ¿Sirve para la afiliación?',
+      q: 'Unos estatutos de 2025 dicen que el club solo cobra las cuotas que aprueba la asamblea y citan la Resolución 1286 de 2024. ¿Qué pasa con esa regla?',
       o: [
-        ['Sí, porque la personería sigue vigente.', 0, 'La personería puede estar vigente, pero la norma pide un certificado reciente.'],
-        ['Sí, si lo acompaña de una carta del presidente que confirme que nada ha cambiado.', 0, 'Una carta no reemplaza el certificado actualizado.'],
-        ['No: debe tener máximo tres meses de expedido.', 1, 'Así es (Resolución 1286 de 2024, art. 25).']
+        ['Sigue valiendo como regla del club, porque está en sus estatutos; conviene actualizar la cita a la Resolución 410 de 2026 en la próxima reforma.', 1, 'Así es. Que la norma nacional cambie no borra lo que el club decidió en sus estatutos, siempre que no la contradiga.'],
+        ['Quedó sin efecto, porque la Resolución 1286 fue derogada.', 0, 'La derogatoria afecta a la norma nacional, no a las reglas que el club adoptó en sus estatutos, mientras no contradigan la nueva.'],
+        ['Hay que reformar los estatutos de inmediato o el club pierde el reconocimiento.', 0, 'La Resolución 410 no tiene un régimen de transición que obligue a reformar de inmediato. Conviene actualizar las citas, pero no hay pérdida automática.']
       ]
     },
     {
-      q: 'Un club ya afiliado a la liga cambió de presidente y de tesorero en la asamblea. ¿A quién le debe informar?',
+      q: '¿Cuál de estos temas NO está entre los 11 que exige el artículo 30 de la Resolución 410 de 2026, aunque conviene incluirlo?',
       o: [
-        ['Solo a la liga, porque es el organismo al que está afiliado.', 0, 'La liga necesita los datos al día, pero el cambio de órganos también obliga a actualizar el reconocimiento en la alcaldía.'],
-        ['A la alcaldía, que actualiza el reconocimiento, y a la liga, para que tenga los datos al día.', 1, 'Correcto. Son dos trámites distintos, ante dos entidades distintas.'],
-        ['A nadie hasta la renovación del reconocimiento.', 0, 'El cambio en la administración obliga a pedir la actualización (art. 20), sin esperar la renovación.']
+        ['El procedimiento para reformar los estatutos.', 0, 'Sí lo exige: es el punto 7.'],
+        ['Las reglas de protección de los jugadores y de prevención de la violencia basada en género.', 1, 'Correcto. La Resolución 1286 lo pedía; la 410 no. Igual conviene escribirlo, porque el club está obligado a proteger a los menores.'],
+        ['Las disposiciones para administrar y manejar los fondos.', 0, 'Sí lo exige: es el punto 9.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Habla con la liga',
-    texto: 'Las fechas de la liga mandan sobre tu calendario.',
+    titulo: 'Lee los estatutos de tu club',
+    texto: 'Las reglas que nadie conoce no protegen a nadie.',
     tareas: [
-      'Pide a la secretaría de la liga, por escrito, sus requisitos de afiliación y el calendario de inscripciones del año.',
-      'Revisa la carpeta con la herramienta y completa lo que falte.',
-      'Anota en el calendario del club la fecha de cierre de inscripción del primer torneo del año.'
+      'Consigue los estatutos vigentes del club (o el modelo de la oficina de deportes, si todavía no los tienen).',
+      'Llena la herramienta y anota los artículos que habría que reformar.',
+      'Lleva la propuesta de reforma a la junta para incluirla en la próxima asamblea.'
     ]
   }
 };

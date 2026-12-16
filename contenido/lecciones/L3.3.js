@@ -1,127 +1,104 @@
-/** Bloque Legal · L3. Afiliación e inscripción · Lección 3: Inscribir jugadores en los torneos. */
+/** Bloque Legal · L3. Estatutos y gobierno del club · Lección 3: Asambleas, actas y cambio de junta. */
 export default {
   id: 'L3.3',
-  lead: 'Un jugador mal inscrito le puede costar al equipo los puntos o el campeonato. Aquí ves cómo se inscribe un jugador, cómo se define la categoría y qué pasa con los traslados durante la temporada. Al final te llevas la planilla de tu categoría revisada.',
-  momentos: { situacion: 1, clave: 8, herramienta: 3, comprueba: 3 },
+  lead: 'Una asamblea mal convocada se puede caer, y una junta nueva sin empalme empieza a ciegas. Aquí ves cómo convocar, quién vota, qué debe decir el acta y qué trámites siguen después de elegir una junta. Al final te llevas la convocatoria, el orden del día y la lista de tareas de tu próxima asamblea.',
+  momentos: { situacion: 1, clave: 6, herramienta: 4, comprueba: 2 },
 
   situacion: {
-    titulo: 'Los puntos que se perdieron en la mesa',
+    titulo: 'La elección que nadie reconoció',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'La sub-13 de Orlando ganó los tres primeros partidos del torneo. En el cuarto, el club rival presentó una reclamación: uno de sus jugadores había nacido en diciembre de 2012, y la categoría era para nacidos a partir de 2013. “Pero si cumplió 13 apenas en diciembre pasado”, se defendió Orlando.',
-      'El equipo perdió los puntos de los partidos donde jugó ese jugador. Y el papá de otro niño le contó a Orlando que en otro club le habían ofrecido “arreglarle” el registro civil a su hijo para que jugara una categoría menor.'
+      'En el club de Rosa, en Maicao, el período de la junta se venció. El presidente avisó de la asamblea electiva por el grupo de WhatsApp dos días antes, un jueves por la noche. Llegaron doce familias y eligieron una junta nueva.',
+      'Otras familias reclamaron: los estatutos pedían quince días de anticipación y nadie las había avisado por otro medio. La oficina de deportes no actualizó el reconocimiento hasta que se aclarara. Mientras tanto, el presidente saliente no entregaba las claves de la página del club ni los recibos, y el banco no reconocía las firmas nuevas.'
     ],
     pregunta: {
-      titulo: '¿Qué debió revisar Orlando?',
-      texto: 'Piensa cómo se define una categoría: ¿por la edad que el jugador cumple o por el año en que nació?'
+      titulo: '¿Qué falló aquí?',
+      texto: 'La elección pudo ser justa y aun así quedar en duda. Piensa qué habría hecho falta antes y después de la asamblea.'
     }
   },
 
-  tituloClave: 'Inscripción, categorías y traslados',
+  tituloClave: 'Asambleas que se sostienen',
   ideas: [
     {
-      titulo: 'Cómo se inscribe un jugador',
+      titulo: 'Tres clases de asamblea, una sola regla: lo que digan los estatutos',
+      html: `<p>La Resolución 410 de 2026 del Ministerio del Deporte deja a los estatutos las clases de asamblea, la convocatoria y el quórum (art. 30). Lo usual es:</p>
+        <div class="cards">
+          <div><h4>Ordinaria</h4><p>Una vez al año, en la fecha que digan los estatutos: informe de gestión, cuentas del año y presupuesto.</p></div>
+          <div><h4>Extraordinaria</h4><p>Cuando hace falta, para un tema puntual: una reforma de estatutos, un reemplazo, una decisión urgente. Solo se tratan los temas de la convocatoria.</p></div>
+          <div><h4>Electiva</h4><p>Cada cuatro años, para elegir la administración, la comisión disciplinaria y el control, si lo hay. Su convocatoria y su acta se piden para renovar o actualizar el reconocimiento (arts. 35 y 36).</p></div>
+        </div>
+        <p class="tip">Antes de convocar, abre los estatutos y responde cuatro preguntas: ¿quién convoca?, ¿con cuántos días de anticipación?, ¿por qué medio?, ¿cuál es el quórum y si hay segunda convocatoria? Si no tienen respuesta, es hora de reformarlos (lección L3.1).</p>`
+    },
+    {
+      titulo: 'Convocar bien y saber quién vota',
       html: `<ol class="ladder">
-          <li><div><h4>El club inscribe al jugador en la liga</h4><p>Con la solicitud, el documento de identidad, la foto y el certificado médico (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo B). El Estatuto pide autorización de los padres para los menores de 16, pero en la ley colombiana todo menor de 18 actúa por medio de su representante legal: <b>pide su firma para todos los menores</b>.</p></div></li>
-          <li><div><h4>La liga lo registra en el sistema de la Federación</h4><p>El registro se hace en <b>COMET</b>, el sistema de la Federación Colombiana de Fútbol que exige el Reglamento Interclubes 2026 de Difútbol (art. 14); confirma en la liga que es el que usa para sus torneos. Allí queda la ficha del jugador, que lo acompaña si cambia de club.</p></div></li>
-          <li><div><h4>Se inscribe en cada torneo</h4><p>Cada torneo tiene su reglamento, con fechas, cupos y documentos. En los campeonatos nacionales de Difútbol (Reglamento Interclubes 2026, Res. 06125 de 2025), por ejemplo, <b>sin carné no se juega</b> y el árbitro puede pedir además el documento de identidad (Reglamento Interclubes 2026, art. 19).</p></div></li>
-        </ol>
-        <p class="tip">El presidente del club responde por la veracidad de los datos y debe verificar los documentos en la fuente que los expidió (Reglamento Interclubes 2026, art. 20). El registro civil se verifica con la Registraduría o la notaría que lo expidió: es la mejor defensa ante una reclamación. Firmar una planilla sin revisarla no es un trámite menor.</p>`
+          <li><div><h4>La convocatoria por escrito</h4><p>Quien convoca firma una <b>resolución de convocatoria</b> con fecha, hora, lugar y orden del día. Para la electiva, la alcaldía la pide (arts. 35 y 36).</p></div></li>
+          <li><div><h4>A todos, con anticipación y con prueba</h4><p>Por el medio que digan los estatutos y con la anticipación que pidan. Guarda la prueba: la captura del mensaje, el correo enviado o una lista firmada.</p></div></li>
+          <li><div><h4>Quién vota</h4><p>Los afiliados a paz y salvo y sin suspensión de la comisión disciplinaria (art. 10). Por un afiliado menor de edad actúa su representante legal: la norma no lo detalla, así que conviene que los estatutos digan cómo se vota en ese caso. Lleva la lista de afiliados actualizada.</p></div></li>
+          <li><div><h4>Informes antes</h4><p>Envía o muestra antes el informe de gestión y el de cuentas, para que las familias lleguen a decidir y no a preguntar (bloque Administrativo, A4.3).</p></div></li>
+        </ol>`
     },
     {
-      titulo: 'La categoría se define por el año de nacimiento',
-      html: `<p>Los reglamentos de Difútbol definen cada categoría por el <b>año de nacimiento</b>, no por la edad que el jugador cumple. Para la temporada 2026 (Reglamento Interclubes 2026, art. 12):</p>
-        <div class="cards">
-          <div><h4>Sub-13</h4><p>Nacidos a partir del 1 de enero de 2013.</p></div>
-          <div><h4>Sub-15</h4><p>Nacidos a partir del 1 de enero de 2011.</p></div>
-          <div><h4>Sub-17</h4><p>Nacidos a partir del 1 de enero de 2009.</p></div>
-        </div>
-        <p class="tip">Regla práctica: <b>año de la temporada menos el número de la categoría</b>. Sub-13 en 2026: 2026 − 13 = 2013. Pero cada torneo de la liga fija sus propias categorías: confírmalas en su reglamento.</p>`
-    },
-    {
-      titulo: 'La edad no se negocia',
+      titulo: 'El acta: lo que no está escrito no se decidió',
       html: `<ul>
-          <li>En los nacionales, el registro civil debe tener <b>al menos tres años de expedido</b> antes del inicio del campeonato, y en Sub-13, Sub-15 y Sub-17 otro club puede pedir una <b>resonancia magnética</b> para verificar la edad; la paga quien la pide (Reglamento Interclubes 2026, arts. 14 a 16). Es un procedimiento médico sobre un menor: requiere el consentimiento informado de su representante legal, y sus resultados son datos de salud que se guardan con reserva (Ley 1581 de 2012).</li>
-          <li>La falsedad en la edad, la adulteración del registro civil y la suplantación de jugadores son <b>faltas graves</b>: el equipo pierde los puntos y puede ser expulsado del campeonato (arts. 82 y 84). Quien falsifica documentos puede ser suspendido <b>hasta por cinco años</b> (art. 96).</li>
-          <li>Además, alterar un registro civil es un delito, y el que más pierde es el jugador: compite con niños menores, aprende menos y queda con un documento falso.</li>
+          <li>Lugar, fecha y hora; quién convocó, cómo y cuándo.</li>
+          <li>Asistentes y quórum, con la lista de asistencia firmada como anexo.</li>
+          <li>Cada punto del orden del día, lo que se decidió y con cuántos votos a favor y en contra.</li>
+          <li>Firmas de quien presidió y de quien fue secretario de la asamblea.</li>
         </ul>
-        <p class="tip">Si una familia te propone “arreglar” la edad de un jugador, la respuesta es no. Explícale que el jugador puede quedar sancionado y el club también.</p>`
+        <p class="tip">Escribe el acta durante la reunión o el mismo día, y guárdala con su lista de asistencia y la prueba de la convocatoria. Las actas de la junta también se guardan: con ellas se prueban las ausencias de un directivo (lección L3.2) y las decisiones de gasto.</p>`
     },
     {
-      titulo: 'Traslados durante la temporada',
-      html: `<ul>
-          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y en máximo dos clubes por temporada (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), art. 6).</li>
-          <li>No se puede pedir la transferencia mientras se juega un campeonato oficial. Si el jugador es menor de 18, la solicitud la firma su representante legal (Estatuto, anexo D).</li>
-          <li>Ojo con una diferencia entre normas: la Resolución 1286 de 2024 pide paz y salvo para la carta de libertad (art. 26), pero el Estatuto del Jugador (anexo D) dice que las deudas de cuotas con el club <b>no impiden la transferencia</b> en la Federación. Con un menor, prima su interés superior: la deuda no se cobra reteniéndolo (lección L3.2).</li>
-        </ul>`
-    },
-    {
-      titulo: 'Jugadores extranjeros menores de edad',
-      html: `<p>En La Guajira es común entrenar a niños venezolanos. El Reglamento de la FIFA sobre el Estatuto y la Transferencia de Jugadores (art. 19) protege a los menores: prohíbe su transferencia internacional y también la <b>primera inscripción de un menor extranjero</b>, aunque nunca haya jugado federado en su país, salvo excepciones. Las que más aplican aquí:</p>
-        <div class="cards">
-          <div><h4>Los padres se trasladaron</h4><p>La familia llegó a Colombia por razones ajenas al fútbol, como trabajo o protección. Es la excepción típica de las familias migrantes.</p></div>
-          <div><h4>Zona de frontera</h4><p>El jugador vive a máximo 50 km de la frontera, el club está a máximo 50 km del otro lado, entre la casa y el club no hay más de 100 km y el jugador sigue viviendo con sus padres.</p></div>
-          <div><h4>Cinco años en el país</h4><p>Si el menor ha vivido al menos cinco años seguidos en Colombia, la restricción de primera inscripción no aplica.</p></div>
+      titulo: 'Después de elegir una junta: trámites y empalme',
+      html: `<div class="cards">
+          <div><h4>El mismo día</h4><p>Cartas de aceptación de cada persona elegida. Si hay junta, su primera reunión reparte los cargos y nombra el tercer miembro de la comisión disciplinaria, con acta (art. 13).</p></div>
+          <div><h4>En las semanas siguientes</h4><p>Actualización del reconocimiento ante la oficina de deportes (art. 36; lección L2.2) y aviso a la liga (capítulo L4). Si hay personería: registro ante la Gobernación, RUT actualizado dentro del mes siguiente y cambio de firmas en el banco (lección L2.3).</p></div>
+          <div><h4>El empalme</h4><p>La junta saliente entrega: libros y soportes de cuentas, actas, carpeta de afiliados, inventario y las claves de las redes y del correo del club (bloque Administrativo, A8.1). Que quede en un acta de entrega firmada por las dos juntas.</p></div>
         </div>
-        <p>Hay también una excepción humanitaria para menores que salieron de su país sin sus padres y están protegidos. Si el jugador tiene <b>menos de 10 años</b>, la Federación verifica la excepción sin pedir aprobación a la FIFA; desde los 10 años, por regla general, se necesita aprobación de la FIFA.</p>
-        <p><b>Antes de inscribirlo en un torneo oficial:</b></p>
-        <ol class="docs">
-          <li>Confirma con la liga si necesita aprobación de la Federación o de la FIFA.</li>
-          <li>Reúne los documentos que prueban por qué vive en Colombia y su documento migratorio.</li>
-          <li>No lo inscribas sin la aprobación: el equipo puede perder los puntos.</li>
-        </ol>
-        <p class="tip">Mientras tanto, <b>el niño puede entrenar y jugar amistosos con el club</b>. La regla de la FIFA limita la inscripción en competencias oficiales, no su derecho a hacer deporte.</p>`
+        <p class="tip">La carpeta de afiliados tiene datos de menores. Se entrega completa a quien la va a custodiar, no se reparte por WhatsApp.</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'categorias',
-    titulo: 'Revisa la planilla de tu categoría',
-    intro: 'Escribe tus jugadores con su fecha de nacimiento. La herramienta te dice quiénes pueden jugar la categoría y te deja la lista de documentos por revisar.'
+    tipo: 'asamblea',
+    titulo: 'Prepara tu próxima asamblea',
+    intro: 'Llena los datos de la asamblea. La herramienta arma el borrador de la resolución de convocatoria con el orden del día, te recuerda qué debe decir el acta y, si es electiva, la lista de tareas después de la elección.'
   },
 
   quiz: [
     {
-      q: 'Temporada 2026, categoría Sub-15. Un jugador nació el 20 de diciembre de 2010 y cumple 15 años a fin de año. ¿Puede jugar?',
+      q: 'Los estatutos del club de Rosa piden 15 días de anticipación. ¿Qué habría hecho que la elección se sostuviera?',
       o: [
-        ['Sí, porque durante casi toda la temporada tiene 14 años.', 0, 'La categoría no se define por la edad durante la temporada, sino por el año de nacimiento.'],
-        ['No: la Sub-15 de 2026 es para nacidos a partir del 1 de enero de 2011.', 1, 'Correcto. 2026 − 15 = 2011 (Reglamento Interclubes 2026 de Difútbol, art. 12).'],
-        ['Sí, si el club presenta una carta explicando que nació en diciembre.', 0, 'No hay excepción por el mes de nacimiento.']
+        ['Convocar con 15 días por los medios de los estatutos, guardar la prueba del envío y llevar la lista de afiliados con derecho a voto.', 1, 'Correcto. Una elección se sostiene cuando se puede probar que se convocó como dicen los estatutos.'],
+        ['Que asistiera más de la mitad de las familias: con eso cualquier convocatoria vale.', 0, 'Un buen número de asistentes ayuda, pero no corrige una convocatoria que no cumplió los estatutos.'],
+        ['Hacer la elección con voto secreto.', 0, 'El voto secreto puede ser una buena práctica, pero no resuelve el problema de la convocatoria.']
       ]
     },
     {
-      q: 'Un jugador de tu club quiere irse a otro club a mitad del torneo oficial, que todavía se está jugando. ¿Qué es correcto?',
+      q: 'Una familia que debe tres mensualidades quiere votar en la asamblea. Los estatutos dicen que la mora empieza a los 30 días sin acuerdo de pago. ¿Qué es correcto?',
       o: [
-        ['Puede irse cuando quiera, porque la carta de libertad no tiene costo.', 0, 'La carta no tiene costo, pero el Estatuto del Jugador de la FCF no permite pedir la transferencia mientras se juega un campeonato oficial.'],
-        ['Puede irse si su nuevo club paga los derechos de formación.', 0, 'Los derechos de formación aplican en otros momentos, como cuando un jugador firma como profesional (capítulo L9). No resuelven el problema del campeonato en curso.'],
-        ['Debe esperar a que termine el campeonato para pedir la transferencia.', 1, 'Así es (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo D).']
+        ['Puede votar, porque nadie puede quedar por fuera de las decisiones del club.', 0, 'La norma dice que la asamblea la integran los afiliados a paz y salvo (art. 10). En este curso nadie se queda sin entrenar por deudas, pero votar es otra cosa.'],
+        ['No vota mientras esté en mora, salvo que tenga un acuerdo de pago o una beca aprobada; si paga, recupera el derecho de inmediato.', 1, 'Así es. La desafiliación por no pago es automática y se recupera al pagar (arts. 7 y 10). Por eso conviene ofrecer acuerdos de pago antes de la asamblea.'],
+        ['No vota, y además el jugador queda por fuera de los entrenamientos hasta que paguen.', 0, 'Una cosa es el derecho a voto y otra el derecho del jugador a entrenar. En este curso, nadie se queda sin entrenar por deudas (A4.2).']
       ]
     },
     {
-      q: 'En una reclamación, se demuestra que un club inscribió a un jugador con el registro civil alterado. ¿Qué puede pasar?',
+      q: 'La asamblea eligió una junta nueva. El club tiene personería jurídica. ¿Qué trámite tiene el plazo más corto?',
       o: [
-        ['Solo una amonestación al club, porque fue la familia la que alteró el documento.', 0, 'El presidente del club responde por la veracidad de los datos y debe verificar los documentos.'],
-        ['Pérdida de los puntos, posible expulsión del equipo del campeonato y suspensión de hasta cinco años para quien falsificó.', 1, 'Correcto (Reglamento Interclubes 2026 de Difútbol, arts. 82, 84 y 96).'],
-        ['Nada, si el jugador se retira antes de que termine el campeonato.', 0, 'Los partidos donde jugó pueden anularse igual.']
-      ]
-    },
-    {
-      q: 'Un niño venezolano de 11 años llegó a Maicao hace dos años con sus padres, que trabajan en el comercio. Nunca jugó federado. Quieres inscribirlo en el torneo de la liga. ¿Qué es lo correcto?',
-      o: [
-        ['Inscribirlo de una vez: como nunca jugó federado, no hay transferencia y la regla de la FIFA no aplica.', 0, 'La regla también cubre la primera inscripción de un menor extranjero que no lleva cinco años en el país.'],
-        ['No dejarlo entrenar con el club hasta que la FIFA lo apruebe.', 0, 'La regla limita la inscripción en competencias oficiales, no su derecho a entrenar y jugar amistosos.'],
-        ['Reunir las pruebas de que la familia llegó por razones ajenas al fútbol y pedir a la liga que tramite la aprobación antes de inscribirlo.', 1, 'Correcto. Es la excepción por traslado de los padres; como tiene más de 10 años, por regla general se necesita aprobación de la FIFA (art. 19).']
+        ['La actualización del RUT ante la DIAN, que se hace dentro del mes siguiente al cambio de representante legal.', 1, 'Correcto. Si no se actualiza a tiempo, hay sanción por cada día de retraso (Estatuto Tributario, art. 658-3).'],
+        ['La renovación del reconocimiento deportivo.', 0, 'Un cambio de junta no renueva el reconocimiento: se pide la actualización, que no cambia la vigencia.'],
+        ['El aviso a la liga, que debe hacerse antes de la elección.', 0, 'El aviso a la liga va después, con el acta de elección.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Revisa tu planilla',
-    texto: 'Revisar antes de inscribir es más fácil que defenderse de una reclamación.',
+    titulo: 'Pon en el calendario la próxima asamblea',
+    texto: 'Las asambleas que se improvisan son las que se impugnan.',
     tareas: [
-      'Pide a la liga el reglamento del próximo torneo y confirma los años de nacimiento de tu categoría.',
-      'Pasa tu lista de jugadores por la herramienta y revisa a los que salgan con alerta.',
-      'Verifica el registro civil original de los jugadores que llegaron este año.'
+      'Busca en los estatutos quién convoca, con cuánta anticipación, por qué medio y con qué quórum.',
+      'Llena la herramienta para la próxima asamblea del club.',
+      'Si es electiva, asigna desde ya quién se encarga de cada trámite de la lista de después.'
     ]
   }
 };

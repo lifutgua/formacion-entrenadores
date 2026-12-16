@@ -1,150 +1,103 @@
-/** Bloque Legal · L3. Afiliación e inscripción · Lección 2: Afiliar jugadores al club. */
+/** Bloque Legal · L3. Estatutos y gobierno del club · Lección 2: Los órganos del club y la verificación de los adultos. */
 export default {
   id: 'L3.2',
-  lead: 'Un jugador que entrena con tu club no siempre está afiliado. Aquí ves qué pide la norma para afiliarlo, qué hacer si viene de otro club y qué pasa después. Al final te llevas el expediente de afiliación que puedes usar con cada jugador nuevo.',
+  lead: 'Muchos clubes tienen una junta que solo existe en el papel. Aquí ves qué órganos exige la norma, quién puede estar en cada uno, qué hacer con el directivo que desaparece y qué le exige la ley a la junta para proteger a los jugadores. Al final te llevas la estructura de tu club con alertas de lo que falta.',
   momentos: { situacion: 1, clave: 7, herramienta: 3, comprueba: 2 },
 
   situacion: {
-    titulo: 'El jugador que “ya era nuestro”',
+    titulo: 'La sanción que nadie podía decidir',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'A mitad de año llegó a la sub-15 de Wilmer un jugador de otro club del municipio. La familia pagó la mensualidad, el jugador empezó a entrenar y a la semana ya jugaba los partidos amistosos.',
-      'Cuando Wilmer quiso inscribirlo en el torneo, el otro club dijo que el jugador seguía afiliado allá y no le daba la carta de libertad. Además, en la carpeta no había certificado médico ni constancia de EPS. Y la semana anterior el jugador se había torcido un tobillo en un amistoso.'
+      'En el club de Hernán, un jugador de la sub-17 insultó a un árbitro y la liga pidió que el club tomara medidas. Hernán buscó a la comisión disciplinaria: uno de sus miembros era el papá del jugador, otro era el tesorero del club y el tercero nunca se nombró.',
+      'Sin una comisión que pudiera decidir, la sanción la puso el entrenador “a dedo”. La familia reclamó que era injusta, y tenía un punto: el club no había seguido su propio procedimiento. Para completar, el vicepresidente llevaba seis meses sin ir a una reunión y nadie sabía si seguía en el cargo.'
     ],
     pregunta: {
-      titulo: '¿Qué faltó?',
-      texto: 'El jugador entrenaba y pagaba, pero piensa si de verdad estaba afiliado a tu club y qué riesgo corrió el club mientras tanto.'
+      titulo: '¿Qué habría cambiado una estructura bien conformada?',
+      texto: 'Piensa en quién debería decidir una sanción, quién no debería estar en esa decisión y qué se hace con un directivo que dejó de ir.'
     }
   },
 
-  tituloClave: 'Afiliar a un jugador paso a paso',
+  tituloClave: 'Los órganos del club y sus reglas',
   ideas: [
     {
-      titulo: 'Dos clases de afiliados',
+      titulo: 'Cuatro órganos, cada uno con su papel',
+      html: `<p>La Resolución 410 de 2026 del Ministerio del Deporte (arts. 9 a 27) fija la estructura mínima:</p>
+        <ol class="ladder">
+          <li><div><h4>Asamblea de afiliados</h4><p>Es el máximo órgano del club. La integran los afiliados a paz y salvo y sin suspensión de la comisión disciplinaria (art. 10). Aprueba los estatutos y elige a los demás órganos.</p></div></li>
+          <li><div><h4>Administración</h4><p>Un <b>presidente</b> o una <b>junta de mínimo 3 miembros</b>, elegidos por votación uninominal; en la junta, las decisiones se toman por resolución, quedan en actas y el quórum es la mitad más uno (arts. 11 a 13). Período de 4 años, reelección hasta por dos períodos seguidos, y nadie puede tener cargo de elección en más de un organismo deportivo (arts. 14 y 15). Sus miembros acreditan la capacitación en administración deportiva (art. 18).</p></div></li>
+          <li><div><h4>Comisión disciplinaria</h4><p><b>Tres miembros</b>: dos los elige la asamblea y uno la administración, con el mismo período de 4 años (arts. 24 y 25). No pueden integrarla los afiliados ni los miembros de la administración o del control (art. 27). Decide con base en la Ley 49 de 1993 y en un código disciplinario acorde con el de la Federación (art. 26).</p></div></li>
+          <li><div><h4>Control (revisor fiscal)</h4><p>No se exige, salvo que el club tenga personería jurídica (arts. 19 y 23). Si lo hay, lo integran uno o dos contadores públicos con tarjeta vigente (art. 20).</p></div></li>
+        </ol>`
+    },
+    {
+      titulo: 'Una junta que funciona de verdad',
+      html: `<ul>
+          <li><b>Pocos cargos, pero reales.</b> Un club pequeño puede funcionar con un presidente. Es mejor uno que trabaja que siete cargos vacíos.</li>
+          <li><b>El directivo que desaparece.</b> Si un miembro de la junta renuncia, o falta sin justa causa a <b>5 reuniones seguidas o 7 no seguidas</b>, los demás nombran su reemplazo, siempre que conserven la mayoría elegida por la asamblea; si no, la asamblea elige los reemplazos (art. 16). Por eso cada reunión necesita su lista de asistencia. Si el club tiene un presidente y falta, lo reemplaza la asamblea (art. 12).</li>
+          <li><b>Cada reemplazo completa el período</b>: no empieza uno nuevo (art. 14). Y cada cambio en la administración obliga a actualizar el reconocimiento (lección L2.2).</li>
+          <li><b>La comisión disciplinaria, fuera del club.</b> Personas respetadas que no sean afiliadas ni directivas: un profesor, un líder comunal, un abogado conocido.</li>
+        </ul>`
+    },
+    {
+      titulo: 'La junta responde por los adultos que trabajan con los jugadores',
       html: `<div class="cards">
-          <div><h4>Afiliados constituyentes</h4><p>Los que fundaron el club y firmaron el acta de constitución (Resolución 1286 de 2024, art. 5).</p></div>
-          <div><h4>Afiliados posteriores</h4><p>Todos los que entran después. Necesitan una <b>resolución de afiliación</b> del club, después de cumplir los requisitos de la ley y de los estatutos (art. 5). Esa resolución se informa a la alcaldía dentro de los <b>cinco días</b> siguientes (art. 18).</p></div>
+          <div><h4>A quién se verifica</h4><p>La Ley 1918 de 2018, modificada por la Ley 2375 de 2024, inhabilita para trabajar con niños a las personas condenadas por delitos sexuales contra menores, e incluye expresamente a los <b>clubes deportivos</b>. Cubre a quien tenga contacto directo con los jugadores, con pago o sin pago: entrenadores, asistentes, utileros, conductores y voluntarios, y también a los directivos.</p></div>
+          <div><h4>Cómo y cada cuánto</h4><p>Con la <b>autorización previa</b> de la persona, el club consulta el registro de inhabilidades de la Policía Nacional antes de que empiece, y actualiza la consulta <b>cada cuatro meses</b> (Ley 1918 de 2018, art. 4). La constancia es reservada: la guarda el responsable de protección.</p></div>
+          <div><h4>Lo que cuesta no hacerlo</h4><p>No verificar, o vincular a una persona inhabilitada, se sanciona con multas de 50 a 500 salarios mínimos (Ley 2375 de 2024). Si el club no tiene personería jurídica, pueden responder los directivos.</p></div>
         </div>
-        <p class="tip">Entrenar con el club no es estar afiliado. Hasta que exista la resolución, el jugador no hace parte del club y no lo puedes inscribir a su nombre.</p>`
+        <p class="tip">La consulta pide datos de la entidad. Si tu club no tiene NIT, pregunta en la liga o en la oficina de deportes del municipio cómo hacerla. Y recuerda que el registro solo muestra condenas: el código de conducta (inducción I2) y las reglas de los dos adultos siguen siendo necesarios.</p>`
     },
     {
-      titulo: 'Los requisitos para afiliar a un jugador',
-      html: `<p>El artículo 6 de la Resolución 1286 de 2024 pide:</p>
-        <ol class="docs">
-          <li>Solicitud escrita con nombres, documento, domicilio, fecha y lugar de nacimiento. Si el jugador es menor de edad, la presenta <b>su representante legal</b>.</li>
-          <li>Copia del documento de identidad.</li>
-          <li>Certificado de afiliación a <b>seguridad social en salud</b>.</li>
-          <li>Certificado médico de <b>aptitud físico-deportiva</b>.</li>
-          <li>Autorización de transferencia del club anterior, si venía de otro club.</li>
-          <li>Compromiso de cumplir la Ley 181 de 1995 y el Decreto Ley 1228 de 1995.</li>
-          <li>Aceptación de las normas antidopaje.</li>
-          <li>Pago de la cuota de afiliación, si la asamblea la aprobó.</li>
-          <li>Los demás requisitos de los estatutos del club.</li>
-        </ol>
-        <p class="tip">Sin EPS y sin certificado médico, el jugador no cumple los requisitos. Si se lesiona en un partido, el club queda expuesto. Si una familia no tiene EPS, oriéntala para afiliarse al régimen subsidiado en la secretaría de salud de la alcaldía. Una carta en la que la familia “asume las lesiones” no exonera al club de su deber de cuidado.</p>`
-    },
-    {
-      titulo: 'Si el jugador viene de otro club',
-      html: `<ul>
-          <li>Necesita la <b>autorización del club anterior</b> (carta de libertad). Para pedirla, el jugador presenta paz y salvo y renuncia por escrito; si es menor, la firma su representante legal (art. 26).</li>
-          <li>El club anterior <b>no puede cobrar por la carta</b>. Puede abstenerse de darla si el retiro afecta su participación en competencias del calendario oficial (art. 26). Pide que cualquier negativa sea por escrito y con el motivo; si no hay razón válida, la familia puede acudir a la entidad de deportes del municipio.</li>
-          <li>¿Y si el jugador debe cuotas? La Resolución 1286 pide paz y salvo, pero el Estatuto del Jugador de la FCF dice que las deudas de cuotas <b>no impiden la transferencia</b> en la Federación. La Resolución es norma del Estado y rige la afiliación al club; el Estatuto es reglamento de la FCF y rige la inscripción federativa. Cuando el jugador es menor, prima su <b>interés superior</b> (Ley 1098 de 2006, art. 8). Si hay conflicto, consulta a la liga.</li>
-          <li>Si el club anterior no tiene reconocimiento vigente ni estructura que funcione, y lleva más de <b>seis meses inactivo</b>, el jugador puede hacer una declaración extrajudicial ante notaría, con copia a la entidad de deportes del municipio, y afiliarse a otro club (art. 6, parágrafo).</li>
-        </ul>
-        <p class="tip">La deuda es de la familia, no del niño: cóbrala por las vías normales, pero no la uses para impedir que juegue. Y no inscribas en torneos a un jugador que viene de otro club hasta tener la carta.</p>`
-    },
-    {
-      titulo: 'Después de la afiliación',
-      html: `<ul>
-          <li>Informa la afiliación a la entidad de deportes del municipio dentro de los cinco días siguientes.</li>
-          <li>Inscribe al jugador en la liga para los torneos (lección L3.3).</li>
-          <li>Guarda el expediente de cada jugador: tiene datos de un menor, así que necesitas la autorización de la familia para tratarlos y debes guardarlos con cuidado (Ley 1581 de 2012).</li>
-          <li>La desafiliación por no pagar cuotas puede ser automática, pero los estatutos deben decir cuándo (art. 5). Aun así, avisa por escrito y da un plazo antes de aplicarla (debido proceso), y con menores ofrece primero un acuerdo de pago. Otras sanciones las decide la comisión disciplinaria.</li>
-        </ul>
-      `
-    },
-    {
-      titulo: 'Jugadores migrantes y salud',
-      html: `<ul>
-          <li>Un niño venezolano puede afiliarse a una EPS cuando tiene un documento migratorio válido, como el <b>Permiso por Protección Temporal (PPT)</b>. Orienta a la familia a Migración Colombia y luego a la secretaría de salud.</li>
-          <li>La <b>atención de urgencias no se le puede negar a ningún niño</b>, tenga o no EPS.</li>
-          <li>Mientras la familia regulariza la situación, el niño no se puede afiliar al club, pero eso no le quita su derecho a la recreación y al deporte (Ley 1098 de 2006, art. 30). Si el club decide dejarlo participar en los entrenamientos, que sea con una <b>póliza de accidentes</b> y sin inscribirlo en torneos.</li>
-          <li>Una póliza de accidentes deportivos es buena práctica para todos los jugadores, y muchos torneos la exigen (capítulo L5).</li>
+      titulo: 'Lo que la comisión disciplinaria no decide',
+      html: `<p>La comisión resuelve las faltas deportivas y de convivencia del club. Pero <b>un caso de abuso o violencia contra un jugador no se “arregla internamente”</b>:</p>
+        <ul>
+          <li>Se sigue la ruta de protección y se denuncia ante las autoridades (inducción I3). El entrenador tiene el deber legal de denunciar los hechos que puedan ser delito (Ley 2521 de 2025, art. 6).</li>
+          <li>En los casos de explotación sexual de menores, quien lo sabe por su oficio y no lo informa comete un delito (Código Penal, art. 219-B).</li>
+          <li>La comisión puede tomar medidas internas, como separar a un adulto mientras se investiga, pero no reemplaza a la autoridad.</li>
         </ul>`
     }
   ],
 
   herramienta: {
-    tipo: 'checklist',
-    titulo: 'Expediente de afiliación de un jugador',
-    intro: 'Úsalo con cada jugador nuevo. Copia el resultado y guárdalo con sus documentos.',
-    tituloSalida: 'EXPEDIENTE DE AFILIACIÓN DEL JUGADOR',
-    campos: [
-      { id: 'jugador', etiqueta: 'Nombre del jugador', placeholder: 'Nombres y apellidos' },
-      { id: 'nacimiento', etiqueta: 'Fecha de nacimiento', tipo: 'date' },
-      { id: 'acudiente', etiqueta: 'Representante legal (si es menor)', placeholder: 'Nombre y parentesco' },
-      { id: 'clubAnterior', etiqueta: 'Club anterior', placeholder: 'Escribe “ninguno” si es su primer club' }
-    ],
-    requeridos: ['jugador', 'clubAnterior'],
-    grupos: [
-      { nombre: 'Solicitud e identidad', items: [
-        { t: 'Solicitud escrita firmada por el representante legal.', nota: 'Con nombres, documento, domicilio, fecha y lugar de nacimiento.' },
-        { t: 'Copia del documento de identidad (registro civil o tarjeta de identidad).', nota: 'Verifica que la fecha de nacimiento coincida con la solicitud.' },
-        { t: 'Autorización firmada para el tratamiento de datos e imagen.', nota: 'Ley 1581 de 2012: la firma el representante legal.' }
-      ] },
-      { nombre: 'Salud', items: [
-        { t: 'Certificado de afiliación a EPS.', nota: 'Si no tiene, orienta a la familia a la secretaría de salud de la alcaldía para afiliarse al régimen subsidiado.' },
-        { t: 'Certificado médico de aptitud físico-deportiva.', nota: 'Pregunta en el puesto de salud o en la EPS.' }
-      ] },
-      { nombre: 'Compromisos y cuota', items: [
-        { t: 'Compromiso de cumplir la Ley 181 de 1995 y el Decreto Ley 1228 de 1995, y aceptación de las normas antidopaje.', nota: 'Pueden ir en el mismo formato de solicitud.' },
-        { t: 'Cuota de afiliación pagada (solo si la aprobó la asamblea).', nota: 'Si no hay cuota aprobada, marca “Listo”: no aplica.' }
-      ] },
-      { nombre: 'Si viene de otro club', items: [
-        { t: 'Carta de libertad o autorización del club anterior (o declaración extrajudicial si ese club lleva más de 6 meses inactivo).', nota: 'Si es su primer club, marca “Listo”: no aplica.' }
-      ] },
-      { nombre: 'Cierre', items: [
-        { t: 'Resolución de afiliación expedida por el club.', nota: 'La firma el órgano de administración, según los estatutos.' },
-        { t: 'Afiliación informada a la entidad de deportes del municipio (dentro de 5 días).', nota: 'Guarda la constancia de envío.' }
-      ] }
-    ],
-    veredicto: r => r.si === r.total ? 'El jugador está afiliado y su expediente está completo.' : 'Todavía no está afiliado: no lo inscribas en torneos hasta completar lo pendiente.'
+    tipo: 'estructura',
+    titulo: 'Revisa la estructura de tu club',
+    intro: 'Llena cómo está organizado tu club, con cargos y sin nombres. La herramienta te avisa si algo no cumple la norma y calcula cuándo termina el período de la administración.'
   },
 
   quiz: [
     {
-      q: 'El club anterior de un jugador le pide $50.000 “por la carta de libertad”. ¿Qué es correcto?',
+      q: 'Hernán quiere arreglar la comisión disciplinaria. ¿Cuál de estas personas SÍ puede integrarla?',
       o: [
-        ['Es válido si la asamblea de ese club aprobó el cobro.', 0, 'La asamblea solo aprueba cuotas de afiliación, de sostenimiento y para competencias (art. 27). La carta de libertad no tiene costo (art. 26).'],
-        ['Es válido porque el club invirtió en la formación del jugador.', 0, 'Los derechos de formación aplican en otros momentos, como cuando un jugador firma como profesional (capítulo L9). No se cobran en una carta de libertad.'],
-        ['La carta no tiene costo. Si el jugador debe cuotas aprobadas, esa es otra cuenta.', 1, 'Correcto (Resolución 1286 de 2024, art. 26, parágrafo).']
+        ['El papá del jugador sancionado, porque conoce el caso mejor que nadie.', 0, 'Aunque no esté afiliado, tiene interés directo en la decisión: la comisión pierde toda credibilidad. Y si actúa como afiliado, la norma no lo permite.'],
+        ['El tesorero, porque ya está comprometido con el club.', 0, 'Los miembros de la administración no pueden estar en la comisión disciplinaria (art. 27).'],
+        ['Una profesora del barrio que no es afiliada ni directiva del club.', 1, 'Correcto. La comisión no puede tener afiliados ni miembros de la administración o del control.']
       ]
     },
     {
-      q: 'Un jugador de 14 años viene de un club que no entrena desde hace ocho meses y no tiene reconocimiento vigente. Nadie de ese club responde. ¿Qué puede hacer?',
+      q: 'El vicepresidente de una junta de 5 lleva seis reuniones seguidas sin asistir y no ha dado explicaciones. Los otros cuatro siguen activos. ¿Qué puede hacer el club?',
       o: [
-        ['Esperar a que el club anterior se reactive y le dé la carta de libertad.', 0, 'La norma prevé una salida para no dejar al jugador sin club.'],
-        ['Afiliarse a tu club sin ningún documento, porque el club anterior ya no existe.', 0, 'Necesita dejar constancia de la situación del club anterior.'],
-        ['Hacer, por medio de su representante legal, una declaración extrajudicial ante notaría, con copia a la entidad de deportes del municipio.', 1, 'Así es (Resolución 1286 de 2024, art. 6, parágrafo).']
+        ['Esperar a la próxima asamblea electiva, porque solo la asamblea puede cambiar a un directivo.', 0, 'La norma permite algo más ágil: si conservan la mayoría elegida por la asamblea, los demás miembros nombran el reemplazo (art. 16).'],
+        ['Los otros cuatro miembros nombran su reemplazo, que completa el período, y el club pide la actualización del reconocimiento.', 1, 'Así es. Faltar sin justa causa a 5 reuniones seguidas permite el reemplazo (art. 16); quien entra completa el período (art. 14) y el cambio se reporta (art. 36). Dejen todo en actas, con las listas de asistencia.'],
+        ['Nombrar el reemplazo por un período nuevo de 4 años.', 0, 'Cualquier reemplazo dentro del período es para completarlo (art. 14).']
       ]
     },
     {
-      q: 'Una familia quiere afiliar a su hijo, pero no tiene EPS. Propone firmar una carta en la que asume cualquier lesión. ¿Qué haces?',
+      q: 'Un papá que ayuda como utilero los fines de semana, sin cobrar, empieza a acompañar a la sub-11 en los viajes. ¿Qué debe hacer el club?',
       o: [
-        ['La aceptas: con la carta firmada el club queda protegido.', 0, 'Una carta así no reemplaza un requisito de la norma, no garantiza la atención del jugador y no exonera al club de su deber de cuidado frente a un menor.'],
-        ['Lo afilias igual, porque el niño tiene derecho al deporte.', 0, 'El derecho al deporte no elimina el requisito: sin EPS no se puede afiliar (art. 6). Lo que sí puedes es buscar cómo participe mientras tanto.'],
-        ['Le explicas que la EPS es requisito para afiliarlo y la orientas al régimen subsidiado. Mientras tanto, si el club lo deja participar, que sea con póliza de accidentes y sin inscribirlo en torneos.', 1, 'Correcto. El certificado de seguridad social es requisito de afiliación (art. 6), pero no hay que dejar al niño por fuera del deporte mientras se regulariza.']
+        ['Nada: la verificación de inhabilidades es solo para quienes tienen contrato o reciben pago.', 0, 'La Ley 2375 de 2024 aplica también a quienes trabajan con los jugadores sin remuneración.'],
+        ['Pedirle autorización, consultar el registro de inhabilidades antes de que empiece y repetir la consulta cada cuatro meses.', 1, 'Correcto. Todo adulto con contacto directo con los jugadores se verifica, sea pagado o voluntario.'],
+        ['Pedirle que firme el código de conducta; con eso es suficiente, porque lo conocen hace años.', 0, 'El código de conducta ayuda, pero no reemplaza la consulta. “Lo conocemos hace años” no es una verificación.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Revisa los expedientes',
-    texto: 'Un jugador que entrena sin estar afiliado es un riesgo para él y para el club.',
+    titulo: 'Revisa la junta de tu club',
+    texto: 'Una estructura que cumple en el papel y funciona en la práctica evita la mayoría de los conflictos.',
     tareas: [
-      'Haz la lista de los jugadores de tu categoría y marca cuáles tienen resolución de afiliación.',
-      'Revisa con la herramienta el expediente de un jugador que haya llegado este año.',
-      'Para los que no tienen EPS o certificado médico, acuerda con las familias una fecha para traerlos.'
+      'Llena la herramienta con la estructura real del club.',
+      'Si la comisión disciplinaria está incompleta o tiene afiliados, propón en la junta dos o tres personas que podrían integrarla.',
+      'Haz la lista, por cargo, de todos los adultos que tienen contacto con los jugadores y verifica la fecha de la última consulta de inhabilidades de cada uno.'
     ]
   }
 };
