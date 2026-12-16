@@ -1,121 +1,110 @@
-/** Bloque Legal · L4. Protección del menor · Lección 2: Entrenar sin maltrato. */
+/** Bloque Legal · L4. Afiliaciones · Lección 2: Afiliar jugadores al club y pedir la autorización de datos. */
 export default {
   id: 'L4.2',
-  lead: '“Así me entrenaron a mí” no es un argumento. Aquí ves dónde pone la ley el límite entre exigir y maltratar, y qué hacer con las prácticas que todavía se ven en muchas canchas. Al final te llevas la revisión de las prácticas de tu equipo.',
-  momentos: { situacion: 1, clave: 6, herramienta: 3, comprueba: 2 },
+  lead: 'Entrenar con el club no es estar afiliado. Aquí ves cómo se afilia un jugador, qué hacer si viene de otro club y cómo pedir bien la autorización para tratar sus datos y su imagen. Al final te llevas el formato de autorización de tu club.',
+  momentos: { situacion: 1, clave: 7, herramienta: 3, comprueba: 2 },
 
   situacion: {
-    titulo: 'Las ranas por perder',
+    titulo: 'El jugador que “ya era nuestro”',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'La sub-11 de Fredy perdió 4-0 el sábado. El lunes, el entrenamiento empezó con veinte minutos de ranas y flexiones “por la vergüenza”. Un jugador dijo que le dolía la rodilla; Fredy le respondió que “los flojos se quedan en la casa” y lo puso a seguir.',
-      'Esa noche, la mamá del jugador escribió en el grupo de familias. Varios papás defendieron a Fredy: “así se forman los campeones”. Otros dijeron que no iban a volver a llevar a sus hijos.'
+      'Kevin, de 13 años, llevaba un año entrenando en el club de Orlando, en Riohacha. Nadie le había pedido documentos: “ya es de los nuestros”. Cuando Orlando quiso inscribirlo en el torneo, la liga encontró que Kevin seguía registrado en su club anterior, que no le había dado la autorización de transferencia.',
+      'Además, la familia de Kevin se enteró de que su foto estaba en la página del club, con nombre y colegio, y en una hoja de cálculo que el entrenador compartía con los papás estaban la dirección y la EPS de todos los jugadores. La mamá preguntó quién había autorizado eso.'
     ],
     pregunta: {
-      titulo: '¿Exigencia o maltrato?',
-      texto: 'Piensa en dos cosas por separado: el castigo con ejercicio y lo que pasó cuando el jugador dijo que le dolía.'
+      titulo: '¿Qué faltó?',
+      texto: 'Piensa en dos cosas distintas: lo que hace falta para que un jugador pertenezca al club, y lo que hace falta para usar sus datos y su imagen.'
     }
   },
 
-  tituloClave: 'Dónde está el límite',
+  tituloClave: 'Afiliar bien y cuidar los datos',
   ideas: [
     {
-      titulo: 'Lo que dice la ley',
+      titulo: 'Cómo se afilia un jugador',
+      html: `<p>Quien entra después de la fundación se afilia con un <b>documento de afiliación</b> que expide la administración del club (Resolución 410 de 2026 del Ministerio del Deporte, arts. 6 y 7). El jugador, o su representante legal si es menor, presenta (art. 8):</p>
+        <ol class="docs">
+          <li>Petición escrita con nombre, documento, dirección, fecha y lugar de nacimiento, y el deporte.</li>
+          <li>Copia del documento de identidad.</li>
+          <li>Certificado de afiliación a salud.</li>
+          <li>Certificado médico de salud general y aptitud físico-deportiva.</li>
+          <li>Si viene de otro club, la autorización de transferencia de ese club.</li>
+          <li>Compromiso de participación y de cumplir las normas del deporte.</li>
+          <li>Aceptación de las normas antidopaje.</li>
+          <li>Cuota de afiliación, si la asamblea la aprobó.</li>
+          <li>Los demás requisitos de los estatutos.</li>
+        </ol>
+        <p class="tip">Hasta que exista el documento de afiliación, el jugador no hace parte del club y no lo puedes inscribir a su nombre. Si una familia no tiene EPS, oriéntala antes (lección L2.1): un niño migrante con Permiso por Protección Temporal puede afiliarse, y la atención de urgencias no se le niega a ningún niño. Una carta en la que la familia “asume las lesiones” no libera al club de su deber de cuidado.</p>`
+    },
+    {
+      titulo: 'Si el jugador viene de otro club',
       html: `<ul>
-          <li><b>El castigo físico está prohibido</b> como método de corrección, sanción o disciplina, también para las personas encargadas del cuidado de los niños, no solo para los padres (Ley 2089 de 2021, arts. 1 y 3).</li>
-          <li><b>Castigo físico</b> es usar la fuerza física con el objetivo de causar dolor. <b>Trato cruel, humillante o degradante</b> es herir la dignidad, menospreciar, denigrar, estigmatizar o amenazar (Ley 2089 de 2021, art. 2).</li>
-          <li>Los niños tienen derecho al buen trato: “en ningún caso serán admitidos los castigos físicos” (Ley 1098 de 2006, art. 18A). El maltrato infantil incluye toda forma de castigo, humillación o abuso físico o psicológico, venga de quien venga (art. 18).</li>
-          <li>Para el entrenador, cualquier maltrato o abuso contra un deportista es <b>falta gravísima</b> (Ley 2521 de 2025, art. 21).</li>
-        </ul>`
+          <li>Necesita la <b>autorización de transferencia</b> (renuncia a la afiliación) que expide la administración del club anterior (art. 8, num. 5). Pídela por escrito; si es menor, la firma su representante legal.</li>
+          <li>La Resolución 410 no fija condiciones para darla. En el fútbol, además, la transferencia queda registrada en la Federación por medio de la liga, y el Estatuto del Jugador de la FCF tiene sus propias reglas. Lo vemos a fondo en el capítulo L5.</li>
+          <li>Si el club anterior se niega o no responde, pide la respuesta por escrito y consulta a la liga.</li>
+        </ul>
+        <p class="tip">Si la familia debe cuotas al club anterior, la deuda es de la familia, no del jugador: se cobra por las vías normales, pero no se usa para impedir que juegue. Con un menor prima su interés superior (Ley 1098 de 2006, art. 8). Y no inscribas en torneos a un jugador que viene de otro club hasta tener la autorización.</p>`
     },
     {
-      titulo: 'El dolor en el deporte: el concepto del ICBF',
-      html: `<p>En julio de 2026, la Oficina Jurídica del ICBF respondió una consulta sobre lesiones causadas a niños en un curso deportivo (Concepto 10 de 2026). Sus ideas centrales sirven para cualquier entrenador:</p>
-        <ol class="ladder">
-          <li><div><h4>No todo esfuerzo es maltrato</h4><p>El cansancio y el dolor pasajero propios del deporte no violan derechos. Pero una práctica no se vuelve aceptable por ser deportiva o “tradicional”.</p></div></li>
-          <li><div><h4>Hay un umbral</h4><p>Causar lesiones a propósito, provocar dolor innecesario o ignorar el sufrimiento del niño <b>no se justifica</b> por disciplina, tradición, rendimiento ni preparación.</p></div></li>
-          <li><div><h4>Si el niño dice que le duele, se escucha</h4><p>El jugador puede detener una práctica que considera lesiva. El entrenador debe escuchar y ajustar, no obligarlo a seguir.</p></div></li>
-          <li><div><h4>El entrenador está en posición de poder</h4><p>Por eso su límite es la dignidad del jugador, y el club comparte la responsabilidad de prevenir.</p></div></li>
-        </ol>`
-    },
-    {
-      titulo: 'Prácticas que hay que cambiar',
+      titulo: 'Los datos de un menor se pueden tratar, con condiciones',
       html: `<div class="cards">
-          <div><h4>Ejercicio como castigo</h4><p>Ranas, flexiones o vueltas por perder, por llegar tarde o por equivocarse. Cámbialo por consecuencias que enseñen: hablar del error, repetir la acción bien, perder un turno en un juego.</p></div>
-          <div><h4>Gritos e insultos</h4><p>Apodos, burlas, comparaciones humillantes. Corrige la acción, no a la persona, y en privado cuando sea algo serio.</p></div>
-          <div><h4>Jugar con dolor</h4><p>“Los flojos se quedan en la casa”. Si un jugador dice que le duele, para, revisa y avisa a la familia.</p></div>
-          <div><h4>Negar el agua o las pausas</h4><p>Como castigo o para “endurecer”. Con el calor de La Guajira es un riesgo real para la salud. El agua y las pausas se programan en cada entrenamiento.</p></div>
-          <div><h4>Contacto para “endurecer”</h4><p>Golpes, empujones o choques que el entrenador provoca para “quitar el miedo”. No hacen parte de ningún método.</p></div>
+          <div><h4>La regla</h4><p>La Ley 1581 de 2012 protege especialmente los datos de niños y adolescentes (art. 7). Se pueden tratar cuando el uso responde a su interés superior y respeta sus derechos, con la <b>autorización del representante legal</b>, después de escuchar la opinión del jugador según su madurez (Decreto 1377 de 2013, art. 12).</p></div>
+          <div><h4>Lo que se informa</h4><p>Qué datos y para qué (todas las finalidades, concretas), qué respuestas son voluntarias, los derechos de la familia (conocer, actualizar, rectificar, revocar, quejarse ante la Superintendencia de Industria y Comercio) y quién responde por el club (Ley 1581, arts. 8 y 12).</p></div>
+          <div><h4>Datos sensibles</h4><p>Los datos de salud, como el certificado médico o una ficha de alergias, son sensibles (art. 5): se piden con autorización expresa y se guardan con acceso restringido.</p></div>
         </div>
-        <p>Y si notas señales de maltrato que vienen de la casa, también activas la ruta de protección (lecciones I3 y L4.3).</p>
-        <p class="tip">Exigir es poner metas altas y ayudar a alcanzarlas. Maltratar es usar el dolor o la humillación para conseguir obediencia. Si dudas, pregúntate si lo harías delante de la familia del jugador.</p>`
+        <p class="tip">La autorización se pide al recoger los datos, es decir, en la afiliación, y el club debe poder probarla: guarda la copia firmada (Decreto 1377, art. 5; Ley 1581, art. 17).</p>`
+    },
+    {
+      titulo: 'Lo necesario y lo opcional, por separado',
+      html: `<ul>
+          <li><b>Necesario:</b> los datos para afiliar e inscribir al jugador y comunicarse con la familia. Si la familia no los entrega, el club no puede afiliarlo, porque la norma deportiva los exige.</li>
+          <li><b>Opcional:</b> la ficha de salud, las fotos para uso interno, las fotos en redes, el nombre junto a la foto. Cada uso se autoriza por separado, con un “sí” o un “no”, y <b>el jugador juega igual</b> si la familia dice que no.</li>
+          <li><b>Revocable:</b> la familia puede retirar cuando quiera la autorización de lo opcional, y el club deja de usarlo desde ese momento.</li>
+          <li><b>La imagen:</b> una autorización general no permite cualquier uso. Nada de fotos con nombre completo, colegio o barrio, y nada de uso comercial (un patrocinador) sin autorización expresa. Si el jugador no quiere que publiquen su foto, aunque su familia lo haya autorizado, lo prudente es no publicarla.</li>
+        </ul>
+        <p class="tip"><b>Las cinco reglas prácticas:</b> pide solo lo que necesitas; guárdalo en un lugar con acceso restringido; no compartas listas con datos en grupos; borra lo que ya no necesitas; y si los datos se filtran, avisa a las familias y corrige de inmediato. Cómo manejar las redes del club, en el bloque Administrativo (A8.1).</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'checklist',
-    titulo: 'Revisa las prácticas de tu equipo',
-    intro: 'Esta revisión es para que mejores. Como los demás productos de la plataforma, la ve el equipo de seguimiento de la liga, con un solo fin: acompañar tu formación. Marca “Listo” si ya lo cumples, “En trámite” si lo estás cambiando y “Falta” si todavía no.',
-    tituloSalida: 'REVISIÓN DE PRÁCTICAS DEL ENTRENAMIENTO',
-    campos: [
-      { id: 'categoria', etiqueta: 'Categoría que entrenas', placeholder: 'Ej.: Sub-11' }
-    ],
-    requeridos: ['categoria'],
-    grupos: [
-      { nombre: 'Disciplina', items: [
-        { t: 'No uso el ejercicio físico como castigo (ranas, flexiones, vueltas).', nota: 'Escoge dos consecuencias que enseñen y úsalas en lugar del castigo.' },
-        { t: 'No grito insultos, apodos ni comparaciones humillantes.', nota: 'Pide a tu asistente que te avise cuando pase.' },
-        { t: 'Las normas del equipo están acordadas y escritas, y los jugadores las conocen.', nota: 'Acuérdenlas en una charla al inicio de la temporada.' }
-      ] },
-      { nombre: 'Dolor y lesiones', items: [
-        { t: 'Si un jugador dice que le duele, lo saco de la práctica y lo reviso.', nota: 'Nunca le digas que siga “para que se haga fuerte”.' },
-        { t: 'Aviso a la familia cuando un jugador se lastima, aunque parezca leve.', nota: 'El mismo día, por el canal acordado con la familia.' },
-        { t: 'Dejo registro escrito de cada lesión: fecha, qué pasó y qué se hizo.', nota: 'Protege al jugador y al club.' },
-        { t: 'Nunca niego el agua ni las pausas como castigo o para “endurecer”.', nota: 'Programa pausas de hidratación en cada entrenamiento.' },
-        { t: 'Las cargas y los ejercicios son adecuados a la edad.', nota: 'Lo verás a fondo en el bloque Deportivo.' }
-      ] },
-      { nombre: 'Equipo y familias', items: [
-        { t: 'Mi asistente y yo sabemos que el maltrato es falta gravísima para el entrenador.', nota: 'Repasa la lección con tu cuerpo técnico.' },
-        { t: 'Las familias saben a quién acudir si algo les preocupa.', nota: 'Comparte la ruta de protección de la lección I3.' }
-      ] }
-    ],
-    veredicto: r => r.si === r.total ? 'Tus prácticas respetan el buen trato. Sigue revisándolas cada temporada.' : r.no ? 'Hay prácticas por cambiar. Empieza por la primera que marcaste como “Falta”.' : 'Vas bien: termina los cambios que tienes en trámite.'
+    tipo: 'autorizacion',
+    titulo: 'Arma el formato de autorización de tu club',
+    intro: 'Completa los datos del club y escoge las finalidades. Las necesarias van fijas; las opcionales quedan con casillas de “sí” y “no” para que cada familia decida.'
   },
 
   quiz: [
     {
-      q: 'Después de una derrota, un entrenador pone a su equipo a hacer veinte minutos de ranas “por la vergüenza”. ¿Qué es?',
+      q: 'Kevin entrena hace un año con el club de Orlando, pero sigue registrado en su club anterior. ¿Qué debe hacer Orlando?',
       o: [
-        ['Exigencia normal: el ejercicio no le hace daño a nadie.', 0, 'El problema no es el ejercicio sino su uso como castigo para causar malestar y corregir.'],
-        ['Una sanción que busca causar malestar y vergüenza, y que la ley no admite como método de disciplina.', 1, 'Correcto. La Ley 2089 de 2021 prohíbe el castigo físico y los tratos humillantes como método de sanción, también para quienes cuidan a los niños fuera de la casa. Y el ICBF advierte que el dolor innecesario no se justifica por disciplina (Concepto 10 de 2026).'],
-        ['Está bien si las familias lo aprueban en una reunión.', 0, 'Las familias no pueden autorizar una práctica que la ley prohíbe.']
+        ['Inscribirlo de todas formas: si entrena con el club, ya es del club.', 0, 'Entrenar no es estar afiliado. Sin documento de afiliación y sin la autorización del club anterior, no se puede inscribir.'],
+        ['Pedir, con la familia, la autorización de transferencia del club anterior, completar los requisitos del artículo 8 y expedirle el documento de afiliación.', 1, 'Correcto. Primero la transferencia y la afiliación; después la inscripción en el torneo.'],
+        ['Pedirle a la familia que firme una carta diciendo que el jugador quiere cambiarse; con eso basta.', 0, 'La voluntad de la familia es necesaria, pero la norma pide la autorización que expide el club anterior (art. 8).']
       ]
     },
     {
-      q: 'En medio de un ejercicio, un jugador de 10 años dice que le duele el tobillo. ¿Qué es lo correcto?',
+      q: 'Una familia no autoriza que publiquen fotos de su hija en las redes del club. ¿Qué es correcto?',
       o: [
-        ['Lo sacas del ejercicio, lo revisas y avisas a la familia.', 1, 'Así es. Según el Concepto 10 de 2026 del ICBF, ignorar el dolor del niño cruza el límite, y él puede detener una práctica que considera lesiva.'],
-        ['Le pides que termine el ejercicio y después lo revisas.', 0, 'Seguir con dolor puede agravar una lesión y es justo lo que el ICBF advierte.'],
-        ['Lo dejas seguir si ya se ha quejado otras veces sin tener nada.', 0, 'Cada vez que dice que le duele, se escucha. Si se queja seguido, habla con la familia.']
+        ['La jugadora no puede ser convocada a los partidos, porque en los partidos se toman fotos.', 0, 'Condicionar la participación a la autorización de fotos la vuelve obligatoria, y la autorización debe ser libre.'],
+        ['La jugadora participa igual y el club no publica fotos en las que se la reconozca.', 1, 'Así es. Las finalidades opcionales se autorizan por separado y no condicionan la participación.'],
+        ['El club puede publicar fotos grupales con su nombre, porque no son individuales.', 0, 'Si se la reconoce, y más con su nombre, se está usando su imagen sin autorización.']
       ]
     },
     {
-      q: 'Un papá dice: “A mi hijo póngale mano dura, que yo lo autorizo”. ¿Qué haces?',
+      q: 'El entrenador quiere guardar en su celular la ficha de salud de cada jugador para actuar en una emergencia. ¿Qué debe tener en cuenta?',
       o: [
-        ['Aceptas, porque el papá tiene derecho a corregir a su hijo.', 0, 'Ni siquiera los padres pueden usar el castigo físico, y menos pueden autorizarlo a otra persona.'],
-        ['Le explicas que puedes ser exigente, pero que no usas castigos físicos ni humillaciones, y le cuentas cómo trabajas.', 1, 'Correcto. La exigencia y el buen trato van juntos; el castigo físico está prohibido (Ley 2089 de 2021).'],
-        ['Aceptas solo para los ejercicios, nunca para golpes.', 0, 'Usar el ejercicio para castigar también busca causar malestar o vergüenza: no es un método de disciplina aceptable.']
+        ['Es un dato sensible: necesita autorización expresa y separada de la familia, y debe guardarse con acceso restringido.', 1, 'Correcto. Los datos de salud son sensibles (Ley 1581, art. 5); su entrega es voluntaria y su cuidado, mayor.'],
+        ['Nada especial: si es para una emergencia, no hace falta autorización.', 0, 'La finalidad es buena, pero igual se necesita la autorización de la familia y un buen cuidado del dato.'],
+        ['Que lo comparta con todos los papás, para que cualquiera pueda ayudar.', 0, 'Compartir datos de salud en un grupo es justo lo que no se debe hacer.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Cambia una práctica',
-    texto: 'Las costumbres de cancha cambian una por una.',
+    titulo: 'Revisa los expedientes y el formato',
+    texto: 'La afiliación y la autorización se prueban con papeles, no con la palabra.',
     tareas: [
-      'Llena la revisión pensando en tus últimos cinco entrenamientos.',
-      'Escoge una práctica que marcaste como “Falta” y cámbiala esta semana.',
-      'Cuéntale a tu equipo y a las familias cómo vas a manejar la disciplina de ahora en adelante.'
+      'Revisa que cada jugador tenga su documento de afiliación y los requisitos del artículo 8.',
+      'Arma el formato de autorización con la herramienta y pídelo a las familias que no lo han firmado.',
+      'Busca listas con datos de jugadores en grupos o carpetas compartidas y retíralas.'
     ]
   }
 };

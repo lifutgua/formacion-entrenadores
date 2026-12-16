@@ -1,5 +1,5 @@
 /**
- * Herramienta L3.3: planilla de inscripción por categoría.
+ * Herramienta L4.3: planilla de inscripción por categoría. No pide nombres: cada jugador va con un código (dorsal o iniciales).
  * Revisa, con la regla de los reglamentos de Difútbol (Sub-N: nacidos a partir del 1 de enero del año temporada − N),
  * qué jugadores de una lista pueden inscribirse en la categoría, y deja la lista de documentos por revisar.
  */
@@ -40,7 +40,7 @@ function revisar(d) {
 const DOCS = [
   ['docRegistro', 'Registro civil original de cada jugador, verificado en la fuente (la registraduría o notaría que lo expidió)'],
   ['docIdentidad', 'Copia del documento de identidad (tarjeta de identidad o cédula) de cada jugador'],
-  ['docAfiliacion', 'Cada jugador está afiliado al club (lección L3.2) y tiene certificado médico'],
+  ['docAfiliacion', 'Cada jugador está afiliado al club (lección L4.2) y tiene certificado médico'],
   ['docPlanilla', 'Planilla o autorización firmada por uno de los padres o el representante legal de cada menor']
 ];
 
@@ -49,6 +49,7 @@ export function texto(d, usuario) {
   const r = revisar(d);
   const ok = r.jugadores.filter(j => j.estado === 'si' || j.estado === 'menor');
   const cupo = Number(d.cupo) || 0;
+  const minimo = Number(d.minimo) || 0;
   const linea = j => {
     if (j.error) return `[?] ${j.nombre}: ${j.error}`;
     if (!r.temporada || !r.cat) return `[?] ${j.nombre} (${j.ano})`;
@@ -65,7 +66,7 @@ ${r.cat && r.temporada ? `Pueden jugar los nacidos a partir del 1 de ${MESES[0]}
 
 JUGADORES (${ok.length} pueden inscribirse${cupo ? ` de un cupo de ${cupo}` : ''})
 ${r.jugadores.length ? r.jugadores.map(linea).join('\n') : '[escribe la lista de jugadores]'}
-${cupo && ok.length > cupo ? `\n! Hay ${ok.length} jugadores habilitados y el cupo es de ${cupo}: escoge a quiénes inscribes.` : ''}
+${cupo && ok.length > cupo ? `\n! Hay ${ok.length} jugadores habilitados y el cupo es de ${cupo}: escoge a quiénes inscribes.` : ''}${minimo && ok.length < minimo ? `\n! Hay ${ok.length} jugadores habilitados y el reglamento pide mínimo ${minimo}: el equipo no se puede inscribir así.` : ''}${minimo && ok.length >= minimo && ok.length < minimo + 3 ? `\n! Llegas al mínimo justo: con dos lesiones o ausencias el equipo se queda corto.` : ''}
 DOCUMENTOS
 ${docs.join('\n')}
 
@@ -91,8 +92,11 @@ export function montar(el, ctx) {
         ${campo('temporada', 'Año de la temporada', d.temporada, { tipo: 'number', max: 4 })}
         <label for="h_categoria">Categoría<select id="h_categoria" data-campo="categoria">${cats.map(c => `<option value="${c}" ${String(d.categoria) === String(c) ? 'selected' : ''}>Sub-${c}</option>`).join('')}</select></label>
       </div>
-      ${campo('cupo', 'Cupo máximo de jugadores por equipo (si el reglamento lo fija)', d.cupo, { tipo: 'number', max: 3 })}
-      ${campo('jugadores', 'Jugadores: uno por línea, con nombre y fecha de nacimiento separados por punto y coma', d.jugadores, { area: true, max: 3000, placeholder: 'Juan Pérez Gómez; 14/03/2013\nAna Ipuana; 2012-11-02' })}
+      <div class="pair">
+        ${campo('minimo', 'Mínimo de jugadores inscritos que pide el reglamento', d.minimo, { tipo: 'number', max: 3 })}
+        ${campo('cupo', 'Cupo máximo de jugadores por equipo (si el reglamento lo fija)', d.cupo, { tipo: 'number', max: 3 })}
+      </div>
+      ${campo('jugadores', 'Jugadores: uno por línea, con un código (dorsal o iniciales, no el nombre) y la fecha de nacimiento separados por punto y coma', d.jugadores, { area: true, max: 3000, placeholder: 'Dorsal 7; 14/03/2013\nDorsal 10; 2012-11-02' })}
       <fieldset><legend>Documentos</legend>
         ${DOCS.map(([id, t]) => `<label class="confirma"><input type="checkbox" id="${id}" ${d[id] === 'si' ? 'checked' : ''}><span>${t}</span></label>`).join('')}
       </fieldset>

@@ -1,109 +1,130 @@
-/** Bloque Legal · L4. Protección del menor · Lección 1: Adultos de confianza: verificar a quien trabaja con los jugadores. */
+/** Bloque Legal · L4. Afiliaciones · Lección 1: Afiliar el club a la liga. */
 export default {
   id: 'L4.1',
-  lead: 'Las reglas de oro de la inducción cuidan a los jugadores durante el entrenamiento. Esta lección va un paso antes: quién puede estar con ellos. Al final te llevas el registro de los adultos de tu club, con las fechas de consulta al día.',
-  momentos: { situacion: 1, clave: 8, herramienta: 3, comprueba: 2 },
+  lead: 'La liga es la puerta de entrada al fútbol oficial. Aquí ves qué documentos pide la norma para afiliar el club, qué puede pedir la liga además y cómo mantener la afiliación al día. Al final te llevas la carpeta de afiliación de tu club.',
+  momentos: { situacion: 1, clave: 6, herramienta: 4, comprueba: 2 },
 
   situacion: {
-    titulo: 'El voluntario que todos conocían',
+    titulo: 'Un mes antes del torneo',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'Hace dos años, don Álvaro empezó a ayudar en el club de Yolanda, en Riohacha: cargaba los balones, llevaba a los jugadores en su camioneta a los partidos y a veces se quedaba con la sub-9 cuando el entrenador llegaba tarde. Nadie le pagaba y todos lo apreciaban.',
-      'Un día, el papá de un jugador nuevo preguntó si al señor de la camioneta lo habían verificado. Yolanda se dio cuenta de que el club nunca había consultado a nadie: ni a don Álvaro, ni a los entrenadores, ni a la señora que vendía en la cancha y a veces cuidaba a los niños.'
+      'El club de Carmen, en Manaure, sacó su reconocimiento deportivo en enero. En marzo, cuando la liga abrió las inscripciones del torneo departamental, Carmen llegó con la lista de jugadores para inscribir la sub-13.',
+      'En la secretaría le explicaron que el club no estaba afiliado: tenía reconocimiento, pero nunca había pedido la afiliación a la liga. La carpeta pedía el acta de elección, los estatutos, la constancia de que conocían los reglamentos de la liga y el pago de la cuota de afiliación. Faltaban tres semanas para el cierre de inscripciones.'
     ],
     pregunta: {
       titulo: 'Antes de seguir',
-      texto: 'Haz la cuenta: ¿cuántos adultos tienen contacto con tus jugadores en una semana normal? ¿A cuántos ha verificado el club?'
+      texto: '¿Tu club está afiliado a la liga, o solo ha inscrito equipos en sus torneos? ¿Tienes copia de la resolución o la constancia de afiliación?'
     }
   },
 
-  tituloClave: 'Lo que exige la ley sobre los adultos del club',
+  tituloClave: 'La afiliación, según la Resolución 410 de 2026',
   ideas: [
     {
-      titulo: 'A quién hay que verificar',
-      html: `<p>La Ley 1918 de 2018, modificada por la Ley 2375 de 2024, inhabilita para trabajar con niños a las personas condenadas por delitos sexuales contra menores. La Ley 2375 incluye expresamente a los <b>clubes deportivos</b> y al personal de atención directa en recreación y deporte.</p>
-        <div class="cards">
-          <div><h4>Con pago o sin pago</h4><p>La regla cubre relaciones remuneradas y no remuneradas: entrenadores, asistentes, preparadores, utileros, conductores y voluntarios.</p></div>
-          <div><h4>También la junta</h4><p>Incluye a representantes legales y miembros de juntas directivas de entidades que atienden a niños.</p></div>
-          <div><h4>Contacto directo</h4><p>El criterio es el trato directo con los jugadores, no el cargo. Quien vende en la cancha y no cuida a los niños no está obligado; si los cuida o los transporta, sí se verifica.</p></div>
-        </div>
-        <p class="tip">“Lo conocemos hace años” no es una verificación. La consulta protege a los jugadores y también al adulto, que queda libre de sospechas.</p>`
-    },
-    {
-      titulo: 'Cómo y cada cuánto se consulta',
+      titulo: 'Reconocimiento, afiliación e inscripción: tres pasos distintos',
       html: `<ol class="ladder">
-          <li><div><h4>Pide autorización por escrito</h4><p>La consulta se hace con la <b>autorización previa</b> de la persona (Ley 1918 de 2018, art. 4).</p></div></li>
-          <li><div><h4>Consulta en la plataforma de la Policía Nacional</h4><p>La consulta de inhabilidades la hace la entidad, con el tipo y número de documento de la persona, la fecha de expedición del documento y los datos de la entidad, incluido el NIT. Si tu club no tiene NIT, pregunta en la liga o en la entidad de deportes del municipio cómo hacerla.</p></div></li>
-          <li><div><h4>Antes de empezar y cada cuatro meses</h4><p>Se verifica antes de que la persona empiece y se actualiza <b>cada cuatro meses</b> mientras siga en el club (art. 4).</p></div></li>
-          <li><div><h4>Guarda la constancia con reserva</h4><p>El resultado es reservado y solo sirve para decidir si la persona puede trabajar con los jugadores. Lo guarda el responsable de protección, no se comparte.</p></div></li>
+          <li><div><h4>Reconocimiento deportivo</h4><p>Lo da la alcaldía (lección L2.2). Sin reconocimiento vigente, la liga no puede afiliar al club: es el segundo documento de la lista (Resolución 410 de 2026 del Ministerio del Deporte, art. 39).</p></div></li>
+          <li><div><h4>Afiliación a la liga</h4><p>En el fútbol, la Federación está conformada por ligas, así que el club se afilia a la <b>liga de su departamento</b> (art. 38). Se pide una vez y se mantiene: cuotas al día, datos actualizados y cumplimiento de los reglamentos.</p></div></li>
+          <li><div><h4>Inscripción en cada torneo</h4><p>Cada temporada se inscriben los equipos y los jugadores, con las fechas y los documentos del reglamento del torneo (lección L4.3).</p></div></li>
         </ol>
-        <p class="tip">No verificar o contratar a una persona inhabilitada se sanciona con multas de <b>50 a 500 salarios mínimos</b>, que impone el ICBF (Ley 2375 de 2024, art. 4). Si el club no tiene personería jurídica, la multa puede recaer sobre los directivos como personas (lección L2.1).</p>`
+        <p class="tip">Afiliación e inscripción no son lo mismo. Un club afiliado que no inscribe a tiempo sus equipos se queda por fuera de ese torneo, y un club sin afiliación no puede inscribirlos.</p>`
     },
     {
-      titulo: 'El entrenador también tiene reglas propias',
+      titulo: 'Los documentos que pide la norma',
+      html: `<p>El artículo 39 de la Resolución 410 de 2026 pide al club:</p>
+        <ol class="docs">
+          <li>Solicitud del presidente o representante legal.</li>
+          <li>Copia de la resolución de reconocimiento deportivo <b>vigente</b>.</li>
+          <li>Listado de deportistas afiliados con <b>fecha de nacimiento, sexo, dirección y teléfono</b>, con el mínimo de deportistas del club.</li>
+          <li>Copia del acta de la asamblea que eligió la administración y la comisión disciplinaria (y el control, si lo hay).</li>
+          <li>Documento con el nombramiento del tercer miembro de la comisión disciplinaria (si hay junta, el acta donde se reparten los cargos).</li>
+          <li>Copia de los estatutos aprobados por la asamblea; si el club tiene personería, con su inscripción ante la autoridad competente.</li>
+          <li>Constancia de que el club conoce los estatutos, las reformas y los reglamentos de la liga, y de su voluntad de cumplirlos.</li>
+          <li>Si tiene personería: copia de la personería y certificado de existencia y representación legal de <b>no más de tres meses</b>.</li>
+          <li>Dirección, teléfono y correo de la parte administrativa del club.</li>
+          <li>Los demás requisitos de los estatutos y reglamentos de la liga.</li>
+        </ol>
+        <p class="tip">El listado tiene datos de menores. Entrégalo solo a la liga, por el canal que ella indique, nunca por grupos de WhatsApp. En el teléfono puedes poner el del representante legal (lección L4.2). Los clubes de colegios y otras entidades no deportivas presentan además el certificado de su entidad o el nombramiento del rector (art. 39).</p>`
+    },
+    {
+      titulo: 'Lo que puede pedir la liga, y qué hacer si no responde',
       html: `<ul>
-          <li>Para ejercer como entrenador deportivo hay que estar inscrito en el Registro de Entrenadores Deportivos del <b>Colegio Colombiano de Entrenamiento Deportivo (COCED)</b>, con tarjeta o registro provisional (Ley 2210 de 2022, art. 7). Quien entrena sin cumplir los requisitos ejerce ilegalmente la actividad (art. 10).</li>
-          <li>La Ley 2521 de 2025 dio un año de transición para inscribirse. <b>Ese plazo terminó el 5 de agosto de 2026.</b> El club debe verificar que cada entrenador esté inscrito.</li>
-          <li>La misma Ley 2521 es el código deontológico y ético del entrenador. No puede ejercer quien tenga sanciones penales o disciplinarias por delitos contra la libertad sexual (art. 7).</li>
-          <li>Un abuso o maltrato a un deportista es <b>falta gravísima</b> y puede llevar a la cancelación de la tarjeta o del registro (art. 21).</li>
+          <li>La liga puede pedir requisitos propios de sus estatutos y reglamentos, como una <b>cuota de afiliación</b> o un formato de solicitud (art. 39, num. 12). Pídelos por escrito antes de armar la carpeta.</li>
+          <li>Radica la solicitud por escrito y con sello de recibido. Si la liga no responde, puedes presentar un <b>derecho de petición</b> para que te informe en qué va el trámite (Ley 1755 de 2015).</li>
+          <li>Si la liga niega la afiliación, pide que te expliquen por escrito el motivo. Si crees que no hay razón válida, puedes acudir al Ministerio del Deporte, que ejerce inspección, vigilancia y control sobre los organismos deportivos.</li>
         </ul>
-        <p>Cómo entrenar sin maltrato lo vemos en la lección L4.2.</p>`
-    },
-    {
-      titulo: 'Lo que la consulta no muestra',
-      html: `<p>El registro solo muestra <b>condenas</b>. No detecta a quien nunca ha sido denunciado. Por eso el club necesita además reglas de conducta para todos los adultos, que también le permiten actuar si alguien no las cumple:</p>
-        <div class="cards">
-          <div><h4>Dos adultos</h4><p>Ningún adulto se queda a solas con un jugador en un espacio cerrado.</p></div>
-          <div><h4>Mensajes por los canales del equipo</h4><p>Nada de chats privados entre adultos y jugadores. Si hace falta escribirle a uno, con copia a su familia.</p></div>
-          <div><h4>Transporte</h4><p>Solo con autorización escrita de la familia, con conductor verificado y nunca un solo niño con un adulto.</p></div>
-          <div><h4>Vestuarios y viajes</h4><p>Reglas claras de supervisión y de alojamiento, acordadas antes de salir.</p></div>
-          <div><h4>Fotos y redes</h4><p>Solo con la autorización de datos e imagen de la familia (lección L3.2).</p></div>
-        </div>
-        <p class="tip">La herramienta de esta lección te deja un compromiso de conducta para que lo firme cada adulto del club, y un modelo de autorización para la consulta.</p>`
+        <p class="tip"><b>Para mantener la afiliación:</b> cuotas al día, aviso a la liga cada vez que cambie la junta (con el acta de elección y las cartas de aceptación, lección L3.3) y el reconocimiento siempre vigente. Si el reconocimiento vence, la afiliación queda en el aire.</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'adultos',
-    titulo: 'Registro de adultos de tu club',
-    intro: 'Escribe a cada adulto que tiene contacto con los jugadores, su rol, la fecha de la última consulta y, si es entrenador, si está inscrito en el COCED. La herramienta te dice quién está al día y te deja el compromiso de conducta y el modelo de autorización. No anotes aquí el resultado de la consulta: guárdalo con reserva.'
+    tipo: 'checklist',
+    titulo: 'Tu carpeta de afiliación a la liga',
+    intro: 'Marca cada documento. Si el club ya está afiliado, úsala para revisar que la liga tenga los datos al día.',
+    tituloSalida: 'CARPETA DE AFILIACIÓN A LA LIGA',
+    campos: [
+      { id: 'estado', etiqueta: 'Situación del club', placeholder: 'Afiliación nueva o club ya afiliado' },
+      { id: 'radicado', etiqueta: 'Fecha de radicación en la liga', tipo: 'date' },
+      { id: 'cierre', etiqueta: 'Fecha de cierre de inscripciones del próximo torneo', tipo: 'date' }
+    ],
+    requeridos: ['estado'],
+    grupos: [
+      { nombre: 'Documentos del club (art. 39)', items: [
+        { t: '1. Solicitud de afiliación firmada por el presidente o representante legal.', nota: 'Pregunta si la liga tiene un formato.' },
+        { t: '2. Copia de la resolución de reconocimiento deportivo vigente.', nota: 'Si venció o está por vencer, renuévala primero (lección L2.2).' },
+        { t: '3. Listado de afiliados con fecha de nacimiento, sexo, dirección y teléfono.', nota: 'Revisa el mínimo de deportistas. Entrégalo solo a la liga, por un canal seguro.' },
+        { t: '4. Acta de la asamblea que eligió la administración y la comisión disciplinaria.', nota: 'Si fue la asamblea de constitución, es el acta de constitución (lección L2.1).' },
+        { t: '5. Nombramiento del tercer miembro de la comisión disciplinaria.', nota: 'Lo hace el presidente o, si hay junta, consta en el acta de reparto de cargos.' },
+        { t: '6. Estatutos aprobados (inscritos, si hay personería).', nota: 'Revisa que estén actualizados a la Resolución 410 de 2026 (lección L3.1).' },
+        { t: '7. Constancia de que el club conoce y cumplirá los estatutos y reglamentos de la liga.', nota: 'Pide a la liga sus estatutos y reglamentos antes de firmarla.' },
+        { t: '8. Personería y certificado de existencia de no más de 3 meses (si aplica).', nota: 'Si el club no tiene personería, marca “Listo”: no aplica.' },
+        { t: '9. Dirección, teléfono y correo de la parte administrativa.', nota: 'Usa un correo del club, no uno personal.' }
+      ] },
+      { nombre: 'Requisitos de la liga', items: [
+        { t: 'Tenemos por escrito la lista de requisitos propios de la liga.', nota: 'Pídela en la secretaría de la liga.' },
+        { t: 'Pagamos la cuota de afiliación (si la hay) y guardamos el recibo.', nota: 'Pregunta el valor y la forma de pago.' }
+      ] },
+      { nombre: 'Después de radicar', items: [
+        { t: 'Tenemos copia de lo radicado con sello de recibido.', nota: 'Es tu prueba si hay demoras.' },
+        { t: 'Recibimos la resolución o constancia de afiliación y la guardamos.', nota: 'Si pasan semanas sin respuesta, presenta un derecho de petición.' }
+      ] }
+    ],
+    veredicto: r => r.si === r.total ? 'La afiliación está completa. Mantén las cuotas al día y avisa a la liga cada cambio de junta.' : 'Termina la carpeta antes de la fecha de cierre del torneo: sin afiliación no se inscriben equipos.'
   },
 
   quiz: [
     {
-      q: 'Don Álvaro ayuda en el club sin cobrar y lleva a los jugadores a los partidos. ¿Hay que consultarlo en el registro de inhabilidades?',
+      q: 'El club de Carmen tiene reconocimiento deportivo vigente. ¿Puede inscribir su sub-13 en el torneo de la liga?',
       o: [
-        ['No, porque la ley es para empleados y contratistas.', 0, 'La Ley 2375 de 2024 aplica también a relaciones no remuneradas.'],
-        ['Sí, con su autorización, antes de que siga teniendo contacto con los jugadores.', 1, 'Correcto. Es personal con contacto directo con niños en un club deportivo, con pago o sin pago.'],
-        ['Solo si algún papá lo pide.', 0, 'La verificación es un deber del club, no algo que se hace solo cuando alguien lo pide.']
+        ['Sí: el reconocimiento ya lo vincula al Sistema Nacional del Deporte.', 0, 'El reconocimiento es necesario, pero no reemplaza la afiliación a la liga.'],
+        ['No hasta que la liga apruebe su afiliación; después inscribe el equipo y los jugadores según el reglamento del torneo.', 1, 'Correcto. Son tres pasos distintos: reconocimiento, afiliación e inscripción.'],
+        ['Sí, si paga la inscripción del torneo, porque eso equivale a afiliarse.', 0, 'Pagar la inscripción de un torneo no es afiliarse. La afiliación tiene sus propios documentos (art. 39).']
       ]
     },
     {
-      q: 'El club consultó a sus entrenadores en enero, cuando empezaron. Estamos en julio. ¿Qué es correcto?',
+      q: 'Un club con personería jurídica presenta un certificado de existencia y representación de hace cinco meses. ¿Qué pasa?',
       o: [
-        ['Ya está: la consulta se hace una vez, al empezar.', 0, 'La ley pide actualizar la verificación periódicamente mientras dure la relación.'],
-        ['Toca consultar de nuevo: la verificación se actualiza cada cuatro meses.', 1, 'Así es (Ley 1918 de 2018, art. 4). En julio ya pasaron más de cuatro meses desde enero.'],
-        ['Se vuelve a consultar cuando renueven el reconocimiento deportivo, cada cinco años.', 0, 'El reconocimiento y la verificación de inhabilidades son obligaciones distintas, con plazos distintos.']
+        ['Sirve, porque la personería sigue vigente.', 0, 'La personería puede estar vigente, pero la norma pide un certificado de no más de tres meses (art. 39).'],
+        ['No sirve: debe presentar un certificado de no más de tres meses.', 1, 'Así es. El certificado reciente prueba quién es hoy el representante legal.'],
+        ['No importa, porque el certificado solo lo piden a los clubes de colegios.', 0, 'Lo piden a todo club que tenga personería jurídica.']
       ]
     },
     {
-      q: 'Un entrenador nuevo dice que no quiere firmar la autorización para la consulta, porque “es una ofensa”. ¿Qué hace el club?',
+      q: 'El club cambió de presidente en la asamblea electiva. Ya actualizó el reconocimiento en la alcaldía. ¿Qué le falta?',
       o: [
-        ['Le explica que es una obligación legal para todos y que, sin la consulta, no puede trabajar con los jugadores.', 1, 'Correcto. Se aplica igual a todos, sin excepciones; eso evita que alguien lo tome como algo personal.'],
-        ['Lo consulta igual, sin su autorización, para no generar conflicto.', 0, 'La consulta requiere autorización previa de la persona (Ley 1918 de 2018, art. 4).'],
-        ['Lo deja trabajar y le pide la autorización más adelante.', 0, 'La verificación va antes de que empiece el contacto con los jugadores.']
+        ['Nada: la alcaldía le avisa a la liga.', 0, 'Son entidades distintas. El club debe avisar directamente a la liga.'],
+        ['Volver a pedir la afiliación desde cero.', 0, 'La afiliación se mantiene; lo que se actualiza es la información.'],
+        ['Avisar a la liga con el acta de elección y las cartas de aceptación, para que sepa quién firma por el club.', 1, 'Correcto. La liga necesita saber quién representa al club para inscripciones, reclamaciones y comunicaciones.']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Haz la lista completa',
-    texto: 'No se puede verificar a quien no está en la lista.',
+    titulo: 'Confirma la afiliación de tu club',
+    texto: 'Muchos clubes creen que están afiliados porque juegan los torneos.',
     tareas: [
-      'Escribe en la herramienta a todos los adultos que tienen contacto con tus jugadores, incluidos los voluntarios.',
-      'Usa el modelo de autorización de la herramienta y pídelo a quienes falten.',
-      'Verifica que cada entrenador esté inscrito en el COCED y que todos los adultos firmen el compromiso de conducta.',
-      'Acuerda con el responsable de protección del club las fechas de las próximas consultas.'
+      'Pide en la secretaría de la liga una constancia de afiliación del club y la lista de requisitos propios.',
+      'Marca la herramienta con lo que el club tiene.',
+      'Anota en el calendario del club la fecha de cierre de inscripciones del próximo torneo.'
     ]
   }
 };

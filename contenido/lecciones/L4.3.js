@@ -1,135 +1,128 @@
-/** Bloque Legal · L4. Protección del menor · Lección 3: Cuando hay un caso: denunciar, proteger y no revictimizar. */
+/** Bloque Legal · L4. Afiliaciones · Lección 3: Inscribir jugadores en los torneos. */
 export default {
   id: 'L4.3',
-  lead: 'En la inducción viste cómo escuchar a un jugador y a quién llamar. Esta lección es para el club: qué obliga la ley, qué errores agravan el daño y qué protocolo debe tener listo. Al final te llevas el protocolo de tu club ante un caso.',
-  momentos: { situacion: 1, clave: 6, herramienta: 4, comprueba: 2 },
+  lead: 'Un jugador mal inscrito le puede costar al equipo los puntos o el campeonato. Aquí ves cómo se inscribe un jugador, cuántos jugadores pide cada torneo, cómo se define la categoría y qué pasa con los traslados durante la temporada. Al final te llevas la planilla de tu categoría revisada.',
+  momentos: { situacion: 1, clave: 8, herramienta: 3, comprueba: 3 },
 
   situacion: {
-    titulo: '“Esto lo arreglamos en casa”',
+    titulo: 'Los puntos que se perdieron en la mesa',
     nota: 'Caso ilustrativo; los nombres son ficticios.',
     parrafos: [
-      'Una jugadora de 14 años le mostró a la entrenadora de arqueras unos mensajes de contenido sexual que le enviaba el preparador físico del club. La entrenadora se lo contó al presidente un viernes en la noche.',
-      'El presidente decidió esperar a la reunión de junta del lunes “para no hacer escándalo”. En la reunión, alguien propuso citar a la jugadora con el preparador “para aclarar las cosas”, y otro directivo dijo que había que sancionarla a ella si estaba “dañando el nombre del club”.'
+      'La sub-13 de Orlando ganó los tres primeros partidos del torneo. En el cuarto, el club rival presentó una reclamación: uno de sus jugadores había nacido en diciembre de 2012, y la categoría era para nacidos a partir de 2013. “Pero si cumplió 13 apenas en diciembre pasado”, se defendió Orlando.',
+      'El equipo perdió los puntos de los partidos donde jugó ese jugador. Y el papá de otro jugador le contó a Orlando que en otro club le habían ofrecido “arreglarle” el registro civil a su hijo para que jugara una categoría menor.'
     ],
     pregunta: {
-      titulo: '¿Cuántos errores ves?',
-      texto: 'Cuéntalos antes de seguir: hay por lo menos cuatro, empezando por quién debía denunciar. Cada uno tiene que ver con una regla de esta lección.'
+      titulo: '¿Qué debió revisar Orlando?',
+      texto: 'Piensa cómo se define una categoría: ¿por la edad que el jugador cumple o por el año en que nació?'
     }
   },
 
-  tituloClave: 'Lo que obliga la ley y lo que nunca se hace',
+  tituloClave: 'Inscripción, categorías y traslados',
   ideas: [
     {
-      titulo: 'Denunciar es un deber, y tiene plazo',
-      html: `<ul>
-          <li>Toda persona y toda asociación debe <b>dar aviso o denunciar</b> los delitos o acciones que vulneren los derechos de los niños (Ley 1098 de 2006, art. 40).</li>
-          <li>Ante cualquier indicio o caso de <b>abuso sexual</b>, la denuncia se hace <b>dentro de las 24 horas</b> siguientes a conocerlo (Ley 1146 de 2007, art. 15).</li>
-          <li>El entrenador tiene además el deber de denunciar los hechos que puedan ser delito (Ley 2521 de 2025, art. 6).</li>
-          <li>El deber es de <b>quien conoce el hecho</b>: no basta con contárselo al presidente.</li>
-          <li>No denunciar también puede tener consecuencias penales. Por ejemplo, quien por su oficio o actividad sabe que se usan medios de comunicación para buscar contacto sexual con menores y no lo informa, comete el delito de omisión de denuncia (Código Penal, arts. 219-A y 219-B).</li>
-        </ul>
-        <div class="cards">
-          <div><h4>ICBF · 141</h4><p>Línea gratuita nacional, las 24 horas, para denunciar maltrato, violencia sexual y otras vulneraciones.</p></div>
-          <div><h4>Fiscalía · 122</h4><p>Denuncias por cualquier delito, las 24 horas. También se puede denunciar de forma anónima.</p></div>
-          <div><h4>Policía · 123</h4><p>Si hay peligro inmediato. La Policía de Infancia y Adolescencia también recibe denuncias.</p></div>
-          <div><h4>Comisaría o Defensoría de Familia</h4><p>Para pedir medidas de protección para el niño (Ley 1098 de 2006, art. 99).</p></div>
-        </div>
-        <p class="tip">Esperar a la reunión de junta no es prudencia: es incumplir el plazo. El que conoce el caso avisa a las autoridades, y después informa a la junta.</p>`
-    },
-    {
-      titulo: 'Lo que el club nunca debe hacer',
-      html: `<div class="cards">
-          <div><h4>Investigar o “aclarar”</h4><p>Ni la junta ni la comisión disciplinaria investigan un posible delito. Eso es trabajo de la Fiscalía.</p></div>
-          <div><h4>Confrontar o hacer repetir</h4><p>Nunca se cita a la víctima con la persona señalada ni se le pide contar su historia una y otra vez. Ni siquiera en un juicio se expone a un menor frente a su agresor (Ley 1098 de 2006, art. 194), y la víctima de un delito sexual se entrevista, preferiblemente, una sola vez y por personal entrenado (Ley 1652 de 2013).</p></div>
-          <div><h4>Sancionar a quien denuncia</h4><p>Una queja de violencia sexual no puede ser, bajo ningún supuesto, el fundamento para iniciar de manera inmediata un proceso disciplinario contra la presunta víctima (Corte Constitucional, Sentencia T-525 de 2025).</p></div>
-          <div><h4>Divulgar</h4><p>Nada de grupos de WhatsApp, rumores ni comunicados con nombres. La reserva protege al niño y a la investigación.</p></div>
-        </div>
-        <div class="oscuro"><h4>Las pruebas no se copian</h4><ul>
-          <li><b>No copies, no tomes capturas de pantalla y no reenvíes</b> mensajes, fotos o videos de contenido sexual de un menor, aunque sea para tener pruebas. Guardar ese material puede ser delito (Código Penal, art. 218) y daña la cadena de custodia.</li>
-          <li>Anota solo lo básico: fecha, hora, número o cuenta que envió los mensajes y quién te los mostró.</li>
-          <li>Pide a la familia que <b>no borre nada</b> y que lleve el celular tal como está. Las pruebas las recoge la Fiscalía.</li>
-        </ul></div>`
-    },
-    {
-      titulo: 'Lo que el club sí hace',
+      titulo: 'Cómo se inscribe un jugador',
       html: `<ol class="ladder">
-          <li><div><h4>Proteger de inmediato</h4><p>Asegura que el jugador no quede en contacto con la persona señalada. Como <b>medida preventiva</b>, no como sanción, aparta a esa persona del contacto con los jugadores mientras actúan las autoridades. La presunción de inocencia se respeta con reserva, no exponiendo al niño. Si la persona tiene contrato de trabajo, hazlo según el contrato o el reglamento (por ejemplo, con reasignación o suspensión), no con un despido sin proceso.</p></div></li>
-          <li><div><h4>Creer y acompañar</h4><p>Dale credibilidad a quien cuenta, evita que repita su historia muchas veces y ofrece orientación sobre la denuncia y apoyo psicosocial.</p></div></li>
-          <li><div><h4>Avisar a la familia</h4><p>Salvo que el riesgo venga de la casa: en ese caso, las autoridades deciden cómo hacerlo.</p></div></li>
-          <li><div><h4>Dejar registro y evitar represalias</h4><p>Anota fechas y hechos, sin copiar ni capturar ningún material, y vigila que el jugador no sufra represalias en el equipo.</p></div></li>
+          <li><div><h4>El club inscribe al jugador en la liga</h4><p>Solo se inscriben jugadores afiliados al club (lección L4.2). Con la solicitud, el documento de identidad, la foto y el certificado médico (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo B). El Estatuto pide autorización de los padres para los menores de 16, pero en la ley colombiana todo menor de 18 actúa por medio de su representante legal: <b>pide su firma para todos los menores</b>.</p></div></li>
+          <li><div><h4>La liga lo registra en el sistema de la Federación</h4><p>El registro se hace en <b>COMET</b>, el sistema de la Federación Colombiana de Fútbol que exige el Reglamento Interclubes 2026 de Difútbol (art. 14); confirma en la liga que es el que usa para sus torneos. Allí queda la ficha del jugador, que lo acompaña si cambia de club.</p></div></li>
+          <li><div><h4>Se inscribe en cada torneo</h4><p>Cada torneo tiene su reglamento, con fechas, cupos y documentos. En los campeonatos nacionales de Difútbol (Reglamento Interclubes 2026, Res. 06125 de 2025), por ejemplo, <b>sin carné no se juega</b> y el árbitro puede pedir además el documento de identidad (Reglamento Interclubes 2026, art. 19).</p></div></li>
         </ol>
-        <p class="tip">En la Sentencia T-525 de 2025, la Corte ordenó que las organizaciones deportivas del caso adoptaran protocolos con rutas de prevención y atención, sin represalias ni desincentivos para denunciar. La Corte encontró que el manejo de estas denuncias en el deporte era desarticulado. Aunque fue una orden para un caso concreto, marca el estándar que se espera de cualquier club.</p>
-        <p class="tip">Incluye en los contratos y en el código del club una cláusula de <b>separación preventiva</b> ante denuncias de violencia contra menores. Así el club puede actuar rápido y sin violar derechos laborales.</p>`
+        <p><b>¿Cuántos jugadores?</b> Para constituir el club bastan 10 deportistas (lección L1.2), pero cada torneo fija en su reglamento cuántos jugadores debe tener inscritos cada equipo, como mínimo y como máximo, y cuántos se pueden inscribir o cambiar durante el torneo. Pide el reglamento antes de abrir una categoría: un equipo con el mínimo justo se queda sin jugar si dos jugadores se enferman o se lesionan.</p>
+        <p class="tip">El presidente del club responde por la veracidad de los datos y debe verificar los documentos en la fuente que los expidió (Reglamento Interclubes 2026, art. 20). El registro civil se verifica con la Registraduría o la notaría que lo expidió: es la mejor defensa ante una reclamación. Firmar una planilla sin revisarla no es un trámite menor.</p>`
+    },
+    {
+      titulo: 'La categoría se define por el año de nacimiento',
+      html: `<p>Los reglamentos de Difútbol definen cada categoría por el <b>año de nacimiento</b>, no por la edad que el jugador cumple. Para la temporada 2026 (Reglamento Interclubes 2026, art. 12):</p>
+        <div class="cards">
+          <div><h4>Sub-13</h4><p>Nacidos a partir del 1 de enero de 2013.</p></div>
+          <div><h4>Sub-15</h4><p>Nacidos a partir del 1 de enero de 2011.</p></div>
+          <div><h4>Sub-17</h4><p>Nacidos a partir del 1 de enero de 2009.</p></div>
+        </div>
+        <p class="tip">Regla práctica: <b>año de la temporada menos el número de la categoría</b>. Sub-13 en 2026: 2026 − 13 = 2013. Pero cada torneo de la liga fija sus propias categorías: confírmalas en su reglamento.</p>`
+    },
+    {
+      titulo: 'La edad no se negocia',
+      html: `<ul>
+          <li>En los nacionales, el registro civil debe tener <b>al menos tres años de expedido</b> antes del inicio del campeonato, y en Sub-13, Sub-15 y Sub-17 otro club puede pedir una <b>resonancia magnética</b> para verificar la edad; la paga quien la pide (Reglamento Interclubes 2026, arts. 14 a 16). Es un procedimiento médico sobre un menor: requiere el consentimiento informado de su representante legal, y sus resultados son datos de salud que se guardan con reserva (Ley 1581 de 2012).</li>
+          <li>La falsedad en la edad, la adulteración del registro civil y la suplantación de jugadores son <b>faltas graves</b>: el equipo pierde los puntos y puede ser expulsado del campeonato (arts. 82 y 84). Quien falsifica documentos puede ser suspendido <b>hasta por cinco años</b> (art. 96).</li>
+          <li>Además, alterar un registro civil es un delito, y el que más pierde es el jugador: compite con jugadores menores, aprende menos y queda con un documento falso.</li>
+        </ul>
+        <p class="tip">Si una familia te propone “arreglar” la edad de un jugador, la respuesta es no. Explícale que el jugador puede quedar sancionado y el club también.</p>`
+    },
+    {
+      titulo: 'Traslados durante la temporada',
+      html: `<ul>
+          <li>Un jugador solo puede estar inscrito en <b>un club a la vez</b>, y en máximo dos clubes por temporada (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), art. 6).</li>
+          <li>No se puede pedir la transferencia mientras se juega un campeonato oficial. Si el jugador es menor de 18, la solicitud la firma su representante legal (Estatuto, anexo D).</li>
+          <li>Ojo con las deudas: el Estatuto del Jugador (anexo D) dice que las deudas de cuotas con el club <b>no impiden la transferencia</b> en la Federación. Con un menor, prima su interés superior: la deuda no se cobra reteniéndolo (lección L4.2). Las reglas completas de la transferencia, en el capítulo L5.</li>
+        </ul>`
+    },
+    {
+      titulo: 'Jugadores extranjeros menores de edad',
+      html: `<p>En La Guajira es común entrenar a jugadores venezolanos. El Reglamento de la FIFA sobre el Estatuto y la Transferencia de Jugadores (art. 19) protege a los menores: prohíbe su transferencia internacional y también la <b>primera inscripción de un menor extranjero</b>, aunque nunca haya jugado federado en su país, salvo excepciones. Las que más aplican aquí:</p>
+        <div class="cards">
+          <div><h4>Los padres se trasladaron</h4><p>La familia llegó a Colombia por razones ajenas al fútbol, como trabajo o protección. Es la excepción típica de las familias migrantes.</p></div>
+          <div><h4>Zona de frontera</h4><p>El jugador vive a máximo 50 km de la frontera, el club está a máximo 50 km del otro lado, entre la casa y el club no hay más de 100 km y el jugador sigue viviendo con sus padres.</p></div>
+          <div><h4>Cinco años en el país</h4><p>Si el menor ha vivido al menos cinco años seguidos en Colombia, la restricción de primera inscripción no aplica.</p></div>
+        </div>
+        <p>Hay también una excepción humanitaria para menores que salieron de su país sin sus padres y están protegidos. Si el jugador tiene <b>menos de 10 años</b>, la Federación verifica la excepción sin pedir aprobación a la FIFA; desde los 10 años, por regla general, se necesita aprobación de la FIFA.</p>
+        <p><b>Antes de inscribirlo en un torneo oficial:</b></p>
+        <ol class="docs">
+          <li>Confirma con la liga si necesita aprobación de la Federación o de la FIFA.</li>
+          <li>Reúne los documentos que prueban por qué vive en Colombia y su documento migratorio.</li>
+          <li>No lo inscribas sin la aprobación: el equipo puede perder los puntos.</li>
+        </ol>
+        <p class="tip">Mientras tanto, <b>el jugador puede entrenar y jugar amistosos con el club</b>. La regla de la FIFA limita la inscripción en competencias oficiales, no su derecho a hacer deporte.</p>`
     }
   ],
 
   herramienta: {
-    tipo: 'checklist',
-    titulo: 'El protocolo de tu club ante un caso',
-    intro: 'Llena los datos y marca qué tiene listo tu club. El resultado es un protocolo corto para compartir con la junta y el cuerpo técnico.',
-    tituloSalida: 'PROTOCOLO DEL CLUB ANTE UN CASO DE MALTRATO O ABUSO',
-    campos: [
-      { id: 'responsable', etiqueta: 'Responsable de protección', placeholder: 'Nombre y teléfono' },
-      { id: 'suplente', etiqueta: 'Suplente (si el responsable no está o es el señalado)', placeholder: 'Nombre y teléfono' },
-      { id: 'comisaria', etiqueta: 'Comisaría de Familia del municipio', placeholder: 'Dirección y teléfono' },
-      { id: 'policia', etiqueta: 'Policía de Infancia y Adolescencia', placeholder: 'Teléfono del cuadrante o la estación' }
-    ],
-    requeridos: ['responsable', 'suplente'],
-    grupos: [
-      { nombre: 'Antes de que pase', items: [
-        { t: 'El protocolo está escrito y lo conocen la junta, los entrenadores y las familias.', nota: 'Compártelo al inicio de cada temporada.' },
-        { t: 'Todos los adultos del club están verificados en el registro de inhabilidades.', nota: 'Usa el registro de la lección L4.1.' },
-        { t: 'Los estatutos o el código disciplinario incluyen la violencia basada en género y prohíben las represalias contra quien denuncia.', nota: 'Revísalos con la lista de la lección L2.3.' }
-      ] },
-      { nombre: 'Cuando se conoce un caso', items: [
-        { t: 'Quien lo conoce denuncia en menos de 24 horas (141, 122 o 123) y avisa al responsable.', nota: 'Primero las autoridades; la junta se informa después.' },
-        { t: 'La persona señalada se aparta del contacto con los jugadores como medida preventiva.', nota: 'Con reserva y sin anunciarlo en grupos.' },
-        { t: 'Nunca se confronta al jugador con la persona señalada ni se le pide repetir su relato.', nota: 'Ley 1098 de 2006, art. 194, y Ley 1652 de 2013.' },
-        { t: 'Los contratos y el código del club permiten la separación preventiva ante una denuncia.', nota: 'Revísalo con la junta y, si puedes, con un abogado.' },
-        { t: 'Se deja registro escrito de fechas y hechos, sin copiar ni capturar el material, y se le pide a la familia que no borre nada.', nota: 'Las pruebas las recoge la Fiscalía. Solo el responsable tiene acceso al registro.' }
-      ] },
-      { nombre: 'Después', items: [
-        { t: 'El jugador y su familia reciben orientación y acompañamiento.', nota: 'La Comisaría o el ICBF pueden orientar sobre apoyo psicosocial.' },
-        { t: 'El club vigila que no haya represalias contra el jugador ni contra quien denunció.', nota: 'Una queja nunca es motivo de sanción para la víctima.' }
-      ] }
-    ],
-    veredicto: r => r.si === r.total ? 'El protocolo está completo. Repásalo cada temporada con el cuerpo técnico.' : 'Completa lo pendiente: el día del caso no hay tiempo para improvisar.'
+    tipo: 'categorias',
+    titulo: 'Revisa la planilla de tu categoría',
+    intro: 'Escribe a cada jugador con un código (el dorsal o sus iniciales, no su nombre) y su fecha de nacimiento. La herramienta te dice quiénes pueden jugar la categoría, si llegas al mínimo del reglamento y qué documentos faltan.'
   },
 
   quiz: [
     {
-      q: 'El viernes en la noche, una entrenadora le cuenta al presidente que un preparador envía mensajes sexuales a una jugadora de 14 años. ¿Qué debe pasar?',
+      q: 'Temporada 2026, categoría Sub-15. Un jugador nació el 20 de diciembre de 2010 y cumple 15 años a fin de año. ¿Puede jugar?',
       o: [
-        ['Esperar a la reunión de junta del lunes para decidir juntos.', 0, 'La ley da 24 horas para denunciar un indicio de abuso sexual (Ley 1146 de 2007, art. 15).'],
-        ['Denunciar en menos de 24 horas (141 o Fiscalía 122) y apartar al preparador del contacto con los jugadores mientras actúan las autoridades.', 1, 'Correcto. Primero se denuncia y se protege; la junta se informa después.'],
-        ['Pedirle al preparador que explique los mensajes antes de denunciar, por si es un malentendido.', 0, 'El club no investiga ni pide explicaciones: eso puede alertar al señalado y dañar la investigación.']
+        ['Sí, porque durante casi toda la temporada tiene 14 años.', 0, 'La categoría no se define por la edad durante la temporada, sino por el año de nacimiento.'],
+        ['No: la Sub-15 de 2026 es para nacidos a partir del 1 de enero de 2011.', 1, 'Correcto. 2026 − 15 = 2011 (Reglamento Interclubes 2026 de Difútbol, art. 12).'],
+        ['Sí, si el club presenta una carta explicando que nació en diciembre.', 0, 'No hay excepción por el mes de nacimiento.']
       ]
     },
     {
-      q: 'Un directivo propone abrir un proceso disciplinario a la jugadora por “dañar el nombre del club” con su queja. ¿Qué es correcto?',
+      q: 'Un jugador de tu club quiere irse a otro club a mitad del torneo oficial, que todavía se está jugando. ¿Qué es correcto?',
       o: [
-        ['Se puede, si se demuestra que la queja no era cierta.', 0, 'Que la queja sea o no cierta lo deciden las autoridades, no el club.'],
-        ['Se puede, siempre que se respete su debido proceso.', 0, 'El problema no es el procedimiento: la queja misma no puede ser motivo de sanción.'],
-        ['No: una queja de violencia sexual no puede ser el fundamento para abrir un proceso disciplinario contra la presunta víctima.', 1, 'Así es. La Corte dijo que la queja “no puede ser, bajo ningún supuesto, el fundamento para iniciar de manera inmediata un proceso disciplinario contra la presunta víctima” (Sentencia T-525 de 2025).']
+        ['Puede irse cuando quiera, porque es aficionado y no tiene contrato.', 0, 'Ser aficionado no cambia la regla: el Estatuto del Jugador de la FCF no permite pedir la transferencia mientras se juega un campeonato oficial.'],
+        ['Puede irse si su nuevo club paga los derechos de formación.', 0, 'Los derechos de formación aplican en otros momentos, como cuando un jugador firma como profesional (capítulo L5). No resuelven el problema del campeonato en curso.'],
+        ['Debe esperar a que termine el campeonato para pedir la transferencia.', 1, 'Así es (Estatuto del Jugador de la FCF (Res. 2798 de 2011, versión 2018), anexo D).']
       ]
     },
     {
-      q: 'Mientras la Fiscalía investiga al preparador, ¿qué hace el club con él?',
+      q: 'En una reclamación, se demuestra que un club inscribió a un jugador con el registro civil alterado. ¿Qué puede pasar?',
       o: [
-        ['Lo despide y lo cuenta en el grupo de familias, para que todos estén tranquilos.', 0, 'Divulgarlo rompe la reserva, puede exponer a la jugadora y desconoce la presunción de inocencia.'],
-        ['Lo aparta del contacto con los jugadores como medida preventiva, con reserva, mientras actúan las autoridades.', 1, 'Correcto. Protege a los jugadores sin anticipar una condena.'],
-        ['Lo deja trabajar normal hasta que haya una condena, para respetar la presunción de inocencia.', 0, 'La presunción de inocencia no obliga a mantenerlo en contacto con los niños durante la investigación.']
+        ['Solo una amonestación al club, porque fue la familia la que alteró el documento.', 0, 'El presidente del club responde por la veracidad de los datos y debe verificar los documentos.'],
+        ['Pérdida de los puntos, posible expulsión del equipo del campeonato y suspensión de hasta cinco años para quien falsificó.', 1, 'Correcto (Reglamento Interclubes 2026 de Difútbol, arts. 82, 84 y 96).'],
+        ['Nada, si el jugador se retira antes de que termine el campeonato.', 0, 'Los partidos donde jugó pueden anularse igual.']
+      ]
+    },
+    {
+      q: 'Un jugador venezolano de 11 años llegó a Maicao hace dos años con sus padres, que trabajan en el comercio. Nunca jugó federado. Quieres inscribirlo en el torneo de la liga. ¿Qué es lo correcto?',
+      o: [
+        ['Inscribirlo de una vez: como nunca jugó federado, no hay transferencia y la regla de la FIFA no aplica.', 0, 'La regla también cubre la primera inscripción de un menor extranjero que no lleva cinco años en el país.'],
+        ['No dejarlo entrenar con el club hasta que la FIFA lo apruebe.', 0, 'La regla limita la inscripción en competencias oficiales, no su derecho a entrenar y jugar amistosos.'],
+        ['Reunir las pruebas de que la familia llegó por razones ajenas al fútbol y pedir a la liga que tramite la aprobación antes de inscribirlo.', 1, 'Correcto. Es la excepción por traslado de los padres; como tiene más de 10 años, por regla general se necesita aprobación de la FIFA (art. 19).']
       ]
     }
   ],
 
   reto: {
-    titulo: 'Deja listo el protocolo',
-    texto: 'El protocolo sirve si todos saben que existe antes de que haga falta.',
+    titulo: 'Revisa tu planilla',
+    texto: 'Revisar antes de inscribir es más fácil que defenderse de una reclamación.',
     tareas: [
-      'Llena el protocolo con los datos reales de tu municipio.',
-      'Preséntalo a la junta y acuerden quiénes son el responsable y el suplente.',
-      'Guarda en tu celular las líneas 141, 122 y 123, y el teléfono de la Comisaría de Familia.'
+      'Pide a la liga el reglamento del próximo torneo y confirma los años de nacimiento de tu categoría y el mínimo de jugadores inscritos.',
+      'Pasa tu lista de jugadores por la herramienta y revisa a los que salgan con alerta.',
+      'Verifica el registro civil original de los jugadores que llegaron este año.'
     ]
   }
 };

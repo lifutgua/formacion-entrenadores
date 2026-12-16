@@ -37,7 +37,10 @@ export const BLOQUES = [
       { id: 'L2.3', cap: 2, titulo: 'Personería jurídica, RUT y cuenta bancaria', minutos: 12, producto: 'Decisión y ruta de la personería jurídica' },
       { id: 'L3.1', cap: 3, titulo: 'Qué deben decir los estatutos', minutos: 13, producto: 'Revisión de los estatutos del club' },
       { id: 'L3.2', cap: 3, titulo: 'Los órganos del club y la verificación de los adultos', minutos: 13, producto: 'Estructura del club con alertas' },
-      { id: 'L3.3', cap: 3, titulo: 'Asambleas, actas y cambio de junta', minutos: 13, producto: 'Convocatoria y tareas de la próxima asamblea' }
+      { id: 'L3.3', cap: 3, titulo: 'Asambleas, actas y cambio de junta', minutos: 13, producto: 'Convocatoria y tareas de la próxima asamblea' },
+      { id: 'L4.1', cap: 4, titulo: 'Afiliar el club a la liga', minutos: 13, producto: 'Carpeta de afiliación a la liga' },
+      { id: 'L4.2', cap: 4, titulo: 'Afiliar jugadores y cuidar sus datos', minutos: 13, producto: 'Formato de autorización de datos e imagen' },
+      { id: 'L4.3', cap: 4, titulo: 'Inscribir jugadores en los torneos', minutos: 15, producto: 'Planilla de la categoría revisada' }
     ]
   },
   {

@@ -1,5 +1,5 @@
 /**
- * Herramienta L6.2: genera el formato de autorización de datos e imagen que firma la familia
+ * Herramienta L4.2: genera el formato de autorización de datos e imagen que firma la familia
  * (Ley 1581 de 2012; Decreto 1377 de 2013). Cada finalidad opcional se autoriza por separado.
  */
 import { campo, leerCampos, salida, montarCopiar, v } from './base.js';
