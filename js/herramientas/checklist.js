@@ -5,7 +5,7 @@
  *   campos        [{ id, etiqueta, tipo?, placeholder?, ayuda? }]  datos generales (opcional)
  *   requeridos    ids de campos que deben estar llenos para dar el producto por listo (opcional)
  *   grupos        [{ nombre, items: [{ t, nota? }] }]  nota: qué hacer si falta
- *   vence         { campo, anos, etiqueta }  calcula una fecha de vencimiento a partir de un campo fecha (opcional)
+ *   vence         { campo, anos, meses, etiqueta } o una lista de ellos: calcula fechas a partir de un campo fecha (opcional; meses puede ser negativo)
  *   veredicto     función (resumen) → texto final (opcional). resumen: { si, tramite, no, sinMarcar, total }
  *   anexo         texto fijo que se agrega al final del producto, por ejemplo un formato para imprimir (opcional)
  */
@@ -18,10 +18,10 @@ const MARCA = { si: '[✓]', tramite: '[~]', no: '[ ]' };
 const clave = (g, i) => `${g}-${i}`;
 
 /** Suma años a una fecha AAAA-MM-DD y la devuelve legible. */
-export function sumarAnos(fecha, anos) {
+export function sumarAnos(fecha, anos, meses = 0) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(fecha || '');
   if (!m) return '';
-  const f = new Date(Number(m[1]) + anos, Number(m[2]) - 1, Number(m[3]));
+  const f = new Date(Number(m[1]) + anos, Number(m[2]) - 1 + meses, Number(m[3]));
   return f.toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 
@@ -41,7 +41,7 @@ export function texto(d, usuario, config) {
   const r = resumen(d, config);
   const lineas = [config.tituloSalida || 'LISTA DE VERIFICACIÓN', `Club: ${v(d.club || (usuario && usuario.club))}`];
   (config.campos || []).forEach(c => { if (c.tipo !== 'date') lineas.push(`${c.etiqueta}: ${v(d[c.id])}`); else if (d[c.id]) lineas.push(`${c.etiqueta}: ${sumarAnos(d[c.id], 0)}`); });
-  if (config.vence && d[config.vence.campo]) lineas.push(`${config.vence.etiqueta}: ${sumarAnos(d[config.vence.campo], config.vence.anos)}`);
+  [].concat(config.vence || []).forEach(x => { if (d[x.campo]) lineas.push(`${x.etiqueta}: ${sumarAnos(d[x.campo], x.anos || 0, x.meses || 0)}`); });
   (config.grupos || []).forEach((g, gi) => {
     lineas.push('', g.nombre.toUpperCase());
     g.items.forEach((it, i) => {

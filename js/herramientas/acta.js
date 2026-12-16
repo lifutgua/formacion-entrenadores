@@ -7,7 +7,8 @@ import { esc } from '../ui.js';
 
 const PREPARA = [
   { id: 'pEstatutos', t: 'Tenemos el borrador de estatutos impreso para leerlo y votarlo (capítulo L3).' },
-  { id: 'pCapacitacion', t: 'Quienes se postulan a la administración tienen certificado de capacitación en administración deportiva, o lo tendrán antes de radicar.' },
+  { id: 'pCapacitacion', t: 'Quienes se postulan a la administración ya tienen el certificado de capacitación en administración deportiva.' },
+  { id: 'pDoble', t: 'Ningún candidato tiene ya un cargo de elección en la liga o en otro club.' },
   { id: 'pDisciplina', t: 'Tenemos dos personas para la comisión disciplinaria que no son afiliadas al club ni se postulan a la administración.' },
   { id: 'pConvocatoria', t: 'Avisamos a todas las familias con anticipación: fecha, hora, lugar y orden del día.' },
   { id: 'pDatos', t: 'Tenemos el formato de autorización de datos para las familias (Ley 1581 de 2012).' }
@@ -33,10 +34,11 @@ function alertas(d) {
   if (d.adm === 'colegiado' && num(d.miembros) > 0 && num(d.miembros) < 3) a.push('Un órgano de administración colegiado tiene mínimo 3 miembros (art. 13).');
   if (d.control === 'si') a.push('El revisor fiscal debe ser contador público con tarjeta profesional vigente (art. 20).');
   if (d.cuotas !== 'si' && d.cuotas !== 'no') a.push('Decidan qué pasa con las cuotas: la norma pide que el acta apruebe su valor (art. 29). Si no van a cobrar, que el acta lo diga.');
-  if (d.pCapacitacion !== 'si') a.push('Sin el certificado de capacitación de los directivos, la alcaldía no otorga el reconocimiento (art. 34). Elijan a quien lo tenga o se comprometa a sacarlo ya.');
+  if (d.pCapacitacion !== 'si') a.push('Sin el certificado de capacitación de los directivos, la alcaldía no otorga el reconocimiento (art. 34). Si nadie lo tiene, hagan primero el curso y después la asamblea.');
+  if (d.pDoble !== 'si') a.push('Nadie puede tener cargo de elección en más de un organismo deportivo (art. 15). Confírmenlo con cada candidato.');
   if (d.pDisciplina !== 'si') a.push('La comisión disciplinaria no puede tener afiliados ni miembros de la administración o del control (art. 27). Busquen dos personas de fuera.');
   if (d.pEstatutos !== 'si') a.push('Sin estatutos no hay constitución: el acta debe registrar que se aprobaron (art. 29).');
-  if (d.pConvocatoria !== 'si') a.push('Avisen a todas las familias. Una asamblea a la que no se invitó a todos se presta a reclamos.');
+  if (d.pConvocatoria !== 'si') a.push('Avisen a todas las familias y guarden la prueba de la convocatoria con el acta: la piden para la renovación (art. 35).');
   if (d.pDatos !== 'si') a.push('La lista de asistencia y la de deportistas tienen datos de menores: pidan la autorización de las familias y guárdenlas con acceso restringido.');
   if (!d.fecha) a.push('Pongan fecha a la asamblea.');
   return a;
@@ -52,7 +54,7 @@ export function texto(d, usuario) {
     ? 'el fomento, la protección, el apoyo y el patrocinio del fútbol, la recreación y el aprovechamiento del tiempo libre en el municipio, e impulsar programas de interés público y social'
     : 'fomentar y patrocinar varias disciplinas deportivas [escribir cuáles], la recreación y el aprovechamiento del tiempo libre, e impulsar programas de interés público y social';
   const adm = d.adm === 'colegiado'
-    ? `Se elige un órgano de administración colegiado de ${num(d.miembros) || '[número, mínimo 3]'} miembros, por votación uninominal:\n   ${Array.from({ length: Math.min(Math.max(num(d.miembros), 3), 15) }, (_, i) => `${i + 1}. [nombre y documento]`).join('\n   ')}\n   En su primera reunión se asignarán los cargos, uno de ellos el de presidente, y se nombrará el tercer miembro de la comisión disciplinaria.`
+    ? `Se elige un órgano de administración colegiado de ${num(d.miembros) || '[número, mínimo 3]'} miembros, por votación uninominal (se vota por personas, no por planchas):\n   ${Array.from({ length: Math.min(Math.max(num(d.miembros), 3), 15) }, (_, i) => `${i + 1}. [nombre y documento]`).join('\n   ')}\n   En su primera reunión se asignarán los cargos, uno de ellos el de presidente, y se nombrará el tercer miembro de la comisión disciplinaria.`
     : 'Se elige como presidente (órgano de administración unipersonal) a [nombre y documento]. El presidente nombrará el tercer miembro de la comisión disciplinaria.';
   const control = d.control === 'si'
     ? 'Los estatutos aprobados contemplan revisor fiscal. Se elige a [nombre, documento y tarjeta profesional de contador público].'
@@ -79,7 +81,7 @@ ORDEN DEL DÍA
 8. Cierre.
 
 DESARROLLO
-1. Asisten ${f || '[número]'} fundadores, afiliados deportistas, identificados en la lista anexa con nombre, documento y firma. Por cada deportista menor de edad actúa su representante legal. Presiden la reunión [nombre] y, como secretario, [nombre].
+1. Asisten ${f || '[número]'} fundadores, afiliados deportistas, identificados en la lista anexa con nombre y documento. Por cada deportista menor de edad actúa y firma su representante legal, identificado en la lista en esa calidad. Presiden la reunión [nombre] y, como secretario, [nombre].
 2. Nombre: ${club}. Objeto: ${objeto}. Domicilio: ${muni}.
 3. Se leen los estatutos y se aprueban con [ ] votos a favor de [ ] asistentes.
 4. ${adm} Período: cuatro (4) años.
@@ -88,13 +90,13 @@ DESARROLLO
 7. ${cuotas}
 8. Siendo las [hora] se cierra la reunión. Firman el presidente y el secretario de la reunión.
 
-ANEXOS: lista de asistencia firmada · estatutos aprobados · cartas de aceptación de cargos firmadas por cada persona elegida.
+ANEXOS: prueba de la convocatoria · lista de asistencia firmada · estatutos aprobados · cartas de aceptación de cargos firmadas por cada persona elegida.
 
 La lista de asistencia se llena en papel y se guarda con acceso restringido: no escribas aquí nombres ni documentos.${a.length ? '\n\nPARA REVISAR\n' + a.map(x => '! ' + x).join('\n') : ''}`;
 }
 
 export const listo = d => Boolean(d && d.club && d.fecha && num(d.fundadores) >= (d.tipo === 'promotor' ? 2 : 10)
-  && d.pEstatutos === 'si' && d.pCapacitacion === 'si' && d.pDisciplina === 'si');
+  && d.pEstatutos === 'si' && d.pCapacitacion === 'si' && d.pDoble === 'si' && d.pDisciplina === 'si');
 
 export function montar(el, ctx) {
   const d = Object.assign({ club: ctx.usuario.club || '', municipio: ctx.usuario.municipio || '', tipo: 'deportivo', adm: 'unipersonal', control: 'no' }, ctx.datos);

@@ -22,20 +22,20 @@ export default {
     {
       titulo: 'Antes de la asamblea: lo que se prepara',
       html: `<ol class="ladder">
-          <li><div><h4>Los deportistas</h4><p>Mínimo 10 para un club deportivo; en fútbol, mira además lo que reglamente la Federación (Resolución 410 de 2026 del Ministerio del Deporte, art. 3). Los fundadores son deportistas: quedan como <b>afiliados constituyentes</b> y su calidad la prueba el acta (art. 6). Por cada menor de edad actúa su papá, mamá o representante legal.</p></div></li>
+          <li><div><h4>Los deportistas</h4><p>Mínimo 10 para un club deportivo; en fútbol, mira además lo que reglamente la Federación (Resolución 410 de 2026 del Ministerio del Deporte, art. 3). Los fundadores son deportistas: quedan como <b>afiliados constituyentes</b> y su calidad la prueba el acta (art. 6). Por cada menor de edad actúa su papá, mamá o representante legal: el acta identifica al jugador como afiliado constituyente y al adulto que actúa por él, en calidad de representante legal.</p></div></li>
           <li><div><h4>El nombre y el domicilio</h4><p>El nombre debe decir qué tipo de club es: “Club Deportivo …” o “Club Promotor …” (art. 4). El club funciona en el municipio donde tiene su domicilio (art. 5).</p></div></li>
           <li><div><h4>El borrador de estatutos</h4><p>Se lleva escrito para leerlo y votarlo. Qué deben decir, en la lección L3.1.</p></div></li>
-          <li><div><h4>Los candidatos</h4><p>Para la administración, personas con el certificado de capacitación en administración deportiva o que lo saquen antes de radicar (art. 18). Para la comisión disciplinaria, dos personas que <b>no sean afiliadas</b> ni estén en la administración o el control (art. 27): un profesor, un líder comunal.</p></div></li>
+          <li><div><h4>Los candidatos</h4><p>Para la administración, personas que <b>ya tengan</b> el certificado de capacitación en administración deportiva (art. 18; lección L2.2). Si nadie lo tiene, primero hagan el curso y después la asamblea: una junta elegida sin capacitación es un problema al radicar. Nadie puede tener cargo de elección en más de un organismo deportivo (art. 15): si un candidato ya es directivo de la liga o de otro club, tiene que escoger. Para la comisión disciplinaria, dos personas que <b>no sean afiliadas</b> ni estén en la administración o el control (art. 27): un profesor, un líder comunal.</p></div></li>
           <li><div><h4>La propuesta de cuotas</h4><p>El acta debe aprobar el valor de las cuotas de afiliación y de sostenimiento (art. 29). Si el club no va a cobrar, que el acta lo diga.</p></div></li>
         </ol>
-        <p class="tip">Avisa a todas las familias con anticipación: fecha, hora, lugar y orden del día. Una asamblea a la que no se invitó a todos se presta a reclamos después.</p>`
+        <p class="tip">Avisa a todas las familias con anticipación: fecha, hora, lugar y orden del día. Guarda la <b>prueba de la convocatoria</b> (el mensaje enviado o una lista firmada) junto al acta: la piden para la renovación del reconocimiento (art. 35) y es tu mejor defensa si alguien reclama.</p>`
     },
     {
       titulo: 'El acta de constitución: lo que debe decir',
       html: `<p>El artículo 29 pide como mínimo:</p>
         <div class="cards">
           <div><h4>1 a 3 · La reunión y el club</h4><p>Lugar, fecha y hora; los fundadores identificados, indicando que son afiliados deportistas; nombre, objeto y domicilio del club.</p></div>
-          <div><h4>4 a 6 · Estatutos y órganos</h4><p>La aprobación de los estatutos, la elección del órgano de administración (un presidente o una junta de mínimo 3) y la del órgano de control, si los estatutos lo prevén.</p></div>
+          <div><h4>4 a 6 · Estatutos y órganos</h4><p>La aprobación de los estatutos, la elección del órgano de administración (un presidente o una junta de mínimo 3) y la del órgano de control, si los estatutos lo prevén. La junta se elige por <b>votación uninominal</b>: se vota por personas, no por planchas, y después los elegidos se reparten los cargos (art. 13).</p></div>
           <div><h4>7 a 9 · Disciplina y cuotas</h4><p>La elección de dos miembros de la comisión disciplinaria (el tercero lo nombra la administración), la de la comisión especializada si aplica, y el valor de las cuotas.</p></div>
         </div>
         <p>Al acta se anexan la lista de asistencia firmada, los estatutos aprobados y una <b>carta de aceptación del cargo</b> firmada por cada persona elegida: la alcaldía la pide para el reconocimiento (art. 34).</p>
@@ -47,12 +47,12 @@ export default {
         <ul>
           <li>Una petición escrita con nombre, documento, dirección, fecha y lugar de nacimiento, y el deporte.</li>
           <li>Copia del documento de identidad y el <b>certificado de afiliación a salud</b>.</li>
-          <li>Un <b>certificado médico</b> de salud general y aptitud deportiva.</li>
+          <li>Un <b>certificado médico</b> de salud general y aptitud deportiva. Si una familia no puede pagarlo, pregunta en la EPS o en la secretaría de salud si lo expiden en una consulta de rutina o si hay jornadas de valoración para escuelas deportivas.</li>
           <li>Si viene de otro club, la autorización de transferencia de ese club (capítulo L5).</li>
           <li>El compromiso de participación, la aceptación de las normas antidopaje y la cuota de afiliación, si la hay.</li>
         </ul>
         <p class="tip"><b>Si un jugador no tiene EPS</b>, oriéntalo antes de afiliarlo: un migrante con Permiso por Protección Temporal puede afiliarse a salud, y los jugadores wayuu pueden estar en una EPS indígena. Pregunta en la secretaría de salud del municipio.</p>
-        <p class="tip"><b>La plata y la afiliación.</b> Si un afiliado no paga, la desafiliación es automática, y vuelve a ser afiliado cuando paga (art. 7). Si el club da becas o exonera cuotas, que lo apruebe la asamblea y quede escrito, para que ningún jugador becado figure en mora (bloque Administrativo, A4.2).</p>
+        <p class="tip"><b>La plata y la afiliación.</b> Si un afiliado no paga, la desafiliación es automática y se recupera al pagar (art. 7). Por eso conviene que los estatutos digan <b>desde cuándo se considera que alguien no pagó</b>: por ejemplo, después de un plazo o de un acuerdo de pago incumplido. La desafiliación afecta derechos como votar en la asamblea o competir, pero el club decide si el jugador sigue entrenando: en este curso, nadie se queda por fuera de los entrenamientos por deudas (bloque Administrativo, A4.2). Si el club da becas o exonera cuotas, que lo apruebe la asamblea y quede escrito, para que ningún jugador becado figure en mora.</p>
         <p>El certificado médico es un dato de salud: es un <b>dato sensible</b> (Ley 1581 de 2012, art. 5). Guárdalo con la autorización de la familia, en una carpeta con acceso restringido. Cómo afiliar e inscribir jugadores ante la liga lo vemos en el capítulo L4.</p>`
     }
   ],
